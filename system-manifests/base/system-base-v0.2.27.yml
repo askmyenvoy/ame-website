@@ -12,6 +12,7 @@ notes: |
     - Restored the wider `/how-it-works` steps: the first step at 1152px and the conversation step at the 1280px pricing width
     - Changed the `/connect` title to "Connect your agent in few minutes." and removed the Claude and Grok cards
     - Switched the `/connect` closing button to the dark primary color
+    - Updated titles and descriptions for Home, Connect, Trust & Control, How it works, Pricing, About, and the 404 page
 
   Release Notes 0.2.26
     - Replaced the homepage with the agent and Trust Center story: hero, how it works, trust, who it is for, and a closing call to connect an agent

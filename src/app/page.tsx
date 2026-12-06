@@ -10,9 +10,11 @@ import Link from 'next/link';
 import LoginButton from './components/LoginButton';
 
 export const metadata: Metadata = {
-  title: 'AI Meeting Coordination Software | Ask My Envoy',
+  title: {
+    absolute: 'Ask My Envoy: trusted coordination for your agent',
+  },
   description:
-    'Ask My Envoy is AI meeting coordination software that handles the back-and-forth across calendars, participants and organizations so you don’t have to.',
+    "Your agent can see when you're free, not when others are. Your Envoy coordinates with your network through each person's Trust Center. Connect your agent.",
   alternates: {
     canonical: 'https://askmyenvoy.com/',
   },

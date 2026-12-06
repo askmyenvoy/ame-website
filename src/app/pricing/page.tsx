@@ -4,9 +4,9 @@ import LoginButton from '../components/LoginButton';
 import ContactButton from '../components/ContactButton';
 
 export const metadata: Metadata = {
-  title: 'Pricing for AI meeting coordination',
+  title: 'Pricing',
   description:
-    'Explore Ask My Envoy pricing for meeting coordination across calendars and organizations, with plans designed to reduce scheduling back-and-forth.',
+    'Connect your calendar for free, or get your own Envoy and pay per booking or monthly. Your first 5 bookings are free, no credit card required.',
   alternates: {
     canonical: 'https://askmyenvoy.com/pricing',
   },

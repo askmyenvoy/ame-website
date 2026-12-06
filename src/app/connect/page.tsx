@@ -8,16 +8,16 @@ import InlineContactLink from './InlineContactLink';
 const connectorAddress = 'https://connect.askmyenvoy.com/mcp';
 
 export const metadata: Metadata = {
-  title: 'Connect your agent | Ask My Envoy',
+  title: 'Connect your agent',
   description:
-    'Add Ask My Envoy to your agent as a connector. Your agent asks your Envoy to coordinate meetings with the people in your network, through their Trust Centers.',
+    'Add Ask My Envoy to your agent as a connector, answer three questions and connect your calendar once. Then just ask your agent to book the meeting.',
   alternates: {
     canonical: 'https://askmyenvoy.com/connect',
   },
   openGraph: {
     title: 'Connect your agent | Ask My Envoy',
     description:
-      'Add Ask My Envoy to your agent as a connector. Your agent asks your Envoy to coordinate meetings with the people in your network, through their Trust Centers.',
+      'Add Ask My Envoy to your agent as a connector, answer three questions and connect your calendar once. Then just ask your agent to book the meeting.',
     images: ['/og-card.png'],
   },
 };

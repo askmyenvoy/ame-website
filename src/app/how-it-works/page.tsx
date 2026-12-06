@@ -3,9 +3,9 @@ import Image from 'next/image';
 import Button from '../components/Button';
 
 export const metadata: Metadata = {
-  title: 'How AI meeting coordination works',
+  title: 'How it works',
   description:
-    'See how Ask My Envoy coordinates meetings across calendars and organizations, from understanding the request to finding a time and keeping everyone aligned.',
+    'Ask your Envoy to set up a meeting in the app. It coordinates with each person through their Trust Center and books the time that works.',
   alternates: {
     canonical: 'https://askmyenvoy.com/how-it-works',
   },

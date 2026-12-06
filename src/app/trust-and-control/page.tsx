@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import Card from '../components/Card';
 
 export const metadata: Metadata = {
-  title: 'Private meeting coordination with built-in access control',
+  title: 'Trust & Control',
   description:
-    'See how Ask My Envoy limits calendar access, controls what others can discover, and coordinates meetings without exposing more information than necessary.',
+    "Each person decides in their Trust Center which Envoys can coordinate with them. Envoys get only what they need, such as whether you're free.",
   alternates: {
     canonical: 'https://askmyenvoy.com/trust-and-control',
   },
