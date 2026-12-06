@@ -29,11 +29,11 @@ export default function TrustAndControlPage() {
       </section>
 
       <section className="section-standard bg-surface-soft">
-        <div className="container-5xl">
+        <div className="container-4xl">
           <div className="flow-xl items-center">
             <h2 className="section-heading text-ink-primary text-center">What each Envoy can access</h2>
 
-            <div className="w-full max-w-5xl grid-two">
+            <div className="w-full max-w-4xl grid-two">
               <Card className="rounded-xl p-6 md:p-8">
                 <p className="item-heading text-ink-primary mb-3">
                   If someone else&apos;s Envoy needs your availability
@@ -53,7 +53,7 @@ export default function TrustAndControlPage() {
               </Card>
             </div>
 
-            <p className="max-w-4xl text-lead font-medium text-ink-primary text-center">
+            <p className="max-w-4xl text-lead text-center">
               In both cases, you decide who gets access and what they&apos;re allowed to do.
             </p>
           </div>

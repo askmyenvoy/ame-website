@@ -40,7 +40,7 @@ export default function AboutPage() {
 
       {/* Founder Story Section */}
       <section className="section-standard bg-surface-soft">
-        <div className="container-6xl">
+        <div className="container-4xl">
           <div className="split-layout">
             {/* Founder Image */}
             <div className="w-full lg:w-1/2 flex justify-center">

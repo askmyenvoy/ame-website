@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import { CheckIcon } from '@heroicons/react/24/solid';
-import Card from '../components/Card';
 import LoginButton from '../components/LoginButton';
 import ContactButton from '../components/ContactButton';
 
@@ -194,13 +193,13 @@ export default function PricingPage() {
       {/* FAQ Section */}
       <section className="section-standard bg-surface-base">
         <div className="container-4xl">
-          <h2 className="section-heading text-center text-ink-primary mb-12">
+          <h2 className="section-heading text-center text-ink-primary">
             Frequently asked questions
           </h2>
 
-          <div className="flow-md">
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+          <div className="mt-7 w-full divide-y divide-line-default border-y border-line-default text-left">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 Is there a special offer for{' '}
                 <a
                   href="https://websummit.com/appearances/lis26/93d5c8e6-1afa-4f7a-afc4-548ec7738710/ask-my-envoy-/"
@@ -210,7 +209,7 @@ export default function PricingPage() {
                 </a>
                 ?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 Yes! To celebrate our participation in{' '}
                 <a
                   href="https://websummit.com/appearances/lis26/93d5c8e6-1afa-4f7a-afc4-548ec7738710/ask-my-envoy-/"
@@ -220,118 +219,118 @@ export default function PricingPage() {
                 </a>
                 , we&apos;re offering Pay Per Completion at €0.30 instead of €0.50 per completed booking.
               </p>
-              <p className="text-body text-copy-primary mt-3">
+              <p className="text-body mt-2 text-copy-primary">
                 Sign up before December 31, 2026, and keep this discounted rate permanently.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 Can I try Ask My Envoy for free?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 Yes. Your first 5 completed bookings are free. No credit card or billing information is required to get started.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 What happens after my 5 free bookings?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 After your first 5 free bookings, you can continue with Pay Per Completion or choose a monthly subscription. With Pay Per Completion, simply add credit to your account, starting at €5. Each completed booking is deducted from your balance. You can top up your credit whenever you need.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 How does Pay Per Completion work?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 With Pay Per Completion, you pay €0.50 each time your Envoy successfully completes a booking. No subscription required, and no charge for unsuccessful attempts.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 What&apos;s the difference between Pay Per Completion and a subscription?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 Pay Per Completion charges you for each completed booking, while a subscription gives you unlimited bookings for €29/month.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 Can I cancel anytime?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 Yes. There is no long-term commitment. If you cancel your subscription, it remains active until the end of your current billing period. With Pay Per Completion, there is no subscription to cancel.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 What if I only want to connect my calendar?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 You can connect your calendar for free so approved Envoys can take your availability into account when coordinating with you. You don&apos;t need a subscription or an Envoy of your own.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 Who can see what&apos;s in my calendar once I connect it?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 Connecting your calendar does not make its contents visible to other people. Approved Envoys only get the information they need to coordinate with you, such as whether you are available at a given time. You control who can coordinate with you through your Trust Center.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 Do people I schedule with need their own Envoy?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 No. They can connect their calendar to Ask My Envoy for free, without having an Envoy of their own. This lets approved Envoys take their availability into account when coordinating meetings with them.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 How does my Envoy get access to someone else&apos;s availability?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 You can invite people you work with through the Trust Center. They connect their calendar and explicitly choose to share their availability with your Envoy. They don&apos;t need an Envoy of their own, and your Envoy only gets the access they approve.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 Can I get more than one Envoy?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 Yes. You can have multiple Envoys, each with its own Pay Per Completion or subscription plan.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 Can I add more Envoys?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 Yes. You can start with one Envoy and add more as your needs grow. Each Envoy can coordinate meetings on behalf of a different person.
               </p>
-            </Card>
+            </div>
 
-            <Card className="rounded-xl p-6 md:p-8">
-              <h3 className="item-heading text-ink-primary mb-3">
+            <div className="py-6">
+              <h3 className="item-heading text-ink-primary">
                 Which calendars does Ask My Envoy support?
               </h3>
-              <p className="text-body text-copy-primary">
+              <p className="text-body mt-2 text-copy-primary">
                 Ask My Envoy works across Google Calendar and Microsoft Outlook.
               </p>
-            </Card>
+            </div>
           </div>
         </div>
       </section>

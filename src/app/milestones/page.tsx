@@ -112,7 +112,7 @@ export default function MilestonesPage() {
       </section>
 
       <section className="section-standard bg-surface-soft">
-        <div className="container-5xl">
+        <div className="container-4xl">
           <article className="mx-auto mb-14 max-w-4xl stack-sm text-body text-copy-primary">
             <p>
               The first working prototype dates back to June 2025, built on top of the TsunAImi platform. It already connected Google and Microsoft calendars through MCP and could coordinate a basic booking across multiple calendars.
