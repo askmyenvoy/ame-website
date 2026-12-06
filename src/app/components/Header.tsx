@@ -38,6 +38,22 @@ export default function Header() {
     );
   }
 
+  const getNavLinkClassName = (href: string) => {
+    const baseClassName = 'nav-text transition-colors';
+    const isActive = pathname === href;
+    return isActive
+      ? `${baseClassName} text-ink-primary`
+      : `${baseClassName} text-copy-primary hover:text-ink-primary`;
+  };
+
+  const getMobileNavLinkClassName = (href: string) => {
+    const baseClassName = 'block nav-text';
+    const isActive = pathname === href;
+    return isActive
+      ? `${baseClassName} text-ink-primary`
+      : `${baseClassName} text-copy-primary hover:text-ink-primary`;
+  };
+
   return (
     <header className="w-full bg-surface-base border-b border-line-default shadow-[0_3px_10px_rgba(15,23,42,0.08)] sticky top-0 z-50">
       <div className="container">
@@ -59,38 +75,44 @@ export default function Header() {
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
             <Link 
-              href="/how-it-works" 
-              className="nav-text text-copy-primary hover:text-ink-primary transition-colors"
-            >
-              How it works
-            </Link>
-            <Link 
               href="/trust-and-control" 
-              className="nav-text text-copy-primary hover:text-ink-primary transition-colors"
+              className={getNavLinkClassName('/trust-and-control')}
             >
               Trust &amp; Control
             </Link>
             <Link 
+              href="/connect" 
+              className={getNavLinkClassName('/connect')}
+            >
+              Connect your agent
+            </Link>
+            <Link 
+              href="/how-it-works" 
+              className={getNavLinkClassName('/how-it-works')}
+            >
+              How it works
+            </Link>
+            <Link 
               href="/pricing" 
-              className="nav-text text-copy-primary hover:text-ink-primary transition-colors"
+              className={getNavLinkClassName('/pricing')}
             >
               Pricing
             </Link>
             <Link 
               href="/getting-started" 
-              className="nav-text text-copy-primary hover:text-ink-primary transition-colors"
+              className={getNavLinkClassName('/getting-started')}
             >
               Getting started
             </Link>
             <Link 
               href="/about" 
-              className="nav-text text-copy-primary hover:text-ink-primary transition-colors"
+              className={getNavLinkClassName('/about')}
             >
               About
             </Link>
             <Link 
               href="/milestones" 
-              className="nav-text text-copy-primary hover:text-ink-primary transition-colors"
+              className={getNavLinkClassName('/milestones')}
             >
               Milestones
             </Link>
@@ -127,43 +149,50 @@ export default function Header() {
           <div className="md:hidden border-t border-line-default">
             <div className="px-4 py-4 stack-tight">
               <Link 
-                href="/how-it-works" 
-                className="block nav-text text-copy-primary hover:text-ink-primary"
-                onClick={closeMobileMenu}
-              >
-                How it works
-              </Link>
-              <Link 
                 href="/trust-and-control" 
-                className="block nav-text text-copy-primary hover:text-ink-primary"
+                className={getMobileNavLinkClassName('/trust-and-control')}
                 onClick={closeMobileMenu}
               >
                 Trust &amp; Control
               </Link>
               <Link 
+                href="/connect" 
+                className={getMobileNavLinkClassName('/connect')}
+                onClick={closeMobileMenu}
+              >
+                Connect your agent
+              </Link>
+              <Link 
+                href="/how-it-works" 
+                className={getMobileNavLinkClassName('/how-it-works')}
+                onClick={closeMobileMenu}
+              >
+                How it works
+              </Link>
+              <Link 
                 href="/pricing" 
-                className="block nav-text text-copy-primary hover:text-ink-primary"
+                className={getMobileNavLinkClassName('/pricing')}
                 onClick={closeMobileMenu}
               >
                 Pricing
               </Link>
               <Link 
                 href="/getting-started" 
-                className="block nav-text text-copy-primary hover:text-ink-primary"
+                className={getMobileNavLinkClassName('/getting-started')}
                 onClick={closeMobileMenu}
               >
                 Getting started
               </Link>
               <Link 
                 href="/about" 
-                className="block nav-text text-copy-primary hover:text-ink-primary"
+                className={getMobileNavLinkClassName('/about')}
                 onClick={closeMobileMenu}
               >
                 About
               </Link>
               <Link 
                 href="/milestones" 
-                className="block nav-text text-copy-primary hover:text-ink-primary"
+                className={getMobileNavLinkClassName('/milestones')}
                 onClick={closeMobileMenu}
               >
                 Milestones
