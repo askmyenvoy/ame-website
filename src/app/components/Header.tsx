@@ -98,24 +98,6 @@ export default function Header() {
             >
               Pricing
             </Link>
-            <Link 
-              href="/getting-started" 
-              className={getNavLinkClassName('/getting-started')}
-            >
-              Getting started
-            </Link>
-            <Link 
-              href="/about" 
-              className={getNavLinkClassName('/about')}
-            >
-              About
-            </Link>
-            <Link 
-              href="/milestones" 
-              className={getNavLinkClassName('/milestones')}
-            >
-              Milestones
-            </Link>
           </nav>
 
           {/* CTA Button */}
@@ -175,27 +157,6 @@ export default function Header() {
                 onClick={closeMobileMenu}
               >
                 Pricing
-              </Link>
-              <Link 
-                href="/getting-started" 
-                className={getMobileNavLinkClassName('/getting-started')}
-                onClick={closeMobileMenu}
-              >
-                Getting started
-              </Link>
-              <Link 
-                href="/about" 
-                className={getMobileNavLinkClassName('/about')}
-                onClick={closeMobileMenu}
-              >
-                About
-              </Link>
-              <Link 
-                href="/milestones" 
-                className={getMobileNavLinkClassName('/milestones')}
-                onClick={closeMobileMenu}
-              >
-                Milestones
               </Link>
               <div className="pt-3 border-t border-line-default">
                 <LoginButton 

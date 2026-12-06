@@ -88,7 +88,7 @@ export default function Home() {
       </section>
 
       {/* The bottleneck */}
-      <section className="section-standard w-full border-t border-line-default bg-surface-base">
+      <section className="section-standard w-full border-t border-line-default bg-surface-soft">
         <div className="container-4xl">
           <div className="text-center">
             <h2 className="mx-auto max-w-[720px] text-balance text-[28px] font-bold leading-[1.2] text-ink-primary md:text-[32px]">
@@ -111,7 +111,7 @@ export default function Home() {
       </section>
 
       {/* How it works */}
-      <section className="section-standard w-full border-t border-line-default bg-surface-soft">
+      <section className="section-standard w-full border-t border-line-default bg-surface-base">
         <div className="container-4xl">
           <h2 className="text-center text-[28px] font-bold leading-[1.2] text-ink-primary md:text-[36px]">
             How it works
@@ -190,7 +190,7 @@ export default function Home() {
       </section>
 
       {/* Trust & Control */}
-      <section className="section-loose w-full bg-surface-base">
+      <section className="section-loose w-full bg-surface-soft">
         <div className="container-4xl">
           <div className="text-center">
             <p className="text-sm font-semibold uppercase tracking-[0.08em] text-action-primary">
@@ -234,7 +234,7 @@ export default function Home() {
       </section>
 
       {/* Who it's for */}
-      <section className="section-standard w-full border-t border-line-default bg-surface-soft">
+      <section className="section-standard w-full border-t border-line-default bg-surface-base">
         <div className="container-3xl text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.08em] text-action-primary">
             Who it&apos;s for
@@ -252,7 +252,7 @@ export default function Home() {
       </section>
 
       {/* Closing */}
-      <section className="section-standard w-full border-t border-line-default bg-surface-base">
+      <section className="section-standard w-full border-t border-line-default bg-surface-soft">
         <div className="container-3xl text-center">
           <h2 className="mx-auto max-w-[760px] text-[30px] font-bold leading-[1.2] text-ink-primary md:text-[38px]">
             Ask your agent to book a meeting.

@@ -46,6 +46,12 @@ export default function Footer({ versionLabel }: FooterProps) {
               >
                 Contact
               </a>
+              <Link href="/about" className="block text-meta text-action-primary hover:text-ink-primary transition-colors">
+                About
+              </Link>
+              <Link href="/milestones" className="block text-meta text-action-primary hover:text-ink-primary transition-colors">
+                Milestones
+              </Link>
               <Link href="/privacy" className="block text-meta text-action-primary hover:text-ink-primary transition-colors">
                 Privacy Policy
               </Link>
