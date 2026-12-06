@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { referenceArticleSitemapEntries } from '@/lib/reference-article';
+import { isSearchIndexingDisabled } from '@/lib/search-indexing';
 import { referenceArticle as bookingLinksAndMeetingCoordinationArticle } from './booking-links-and-meeting-coordination/reference-article.config';
 import { referenceArticle as developerArticle } from './developer/reference-article.config';
 import { referenceArticle as costOfMeetingCoordinationArticle } from './cost-of-meeting-coordination/reference-article.config';
@@ -19,11 +20,11 @@ const referenceArticlePages = referenceArticleSitemapEntries([
 ]);
 
 const staticPages: Array<{ path: string; lastModified: string }> = [
-  { path: '/', lastModified: '2026-09-23' },
-  { path: '/connect', lastModified: '2026-12-05' },
+  { path: '/', lastModified: '2026-12-06' },
+  { path: '/connect', lastModified: '2026-12-06' },
   { path: '/how-it-works', lastModified: '2026-09-03' },
   { path: '/trust-and-control', lastModified: '2026-09-03' },
-  { path: '/pricing', lastModified: '2026-09-16' },
+  { path: '/pricing', lastModified: '2026-12-06' },
   { path: '/getting-started', lastModified: '2026-09-03' },
   { path: '/about', lastModified: '2026-09-03' },
   { path: '/milestones', lastModified: '2026-09-03' },
@@ -33,7 +34,13 @@ const staticPages: Array<{ path: string; lastModified: string }> = [
 
 const pages = [...staticPages.slice(0, 7), ...referenceArticlePages, ...staticPages.slice(7)];
 
+export const dynamic = 'force-dynamic';
+
 export default function sitemap(): MetadataRoute.Sitemap {
+  if (isSearchIndexingDisabled()) {
+    return [];
+  }
+
   return pages.map(({ path, lastModified }) => ({
     url: `${BASE_URL}${path}`,
     lastModified: new Date(lastModified),

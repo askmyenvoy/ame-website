@@ -32,7 +32,7 @@ export default function HowItWorksPage() {
 
       {/* Step 1 */}
       <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+        <div className="container-6xl">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="w-full rounded-2xl border border-line-default bg-surface-base p-2 shadow-sm">
@@ -63,7 +63,7 @@ export default function HowItWorksPage() {
 
       {/* Step 2 */}
       <section className="section-standard bg-surface-base">
-        <div className="container-4xl">
+        <div className="container-7xl">
           <div className="split-layout-wide">
             <div className="w-full xl:w-1/3">
               <div className="rounded-2xl border border-line-default bg-surface-soft p-6 md:p-8">
