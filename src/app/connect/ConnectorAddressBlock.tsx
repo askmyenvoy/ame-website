@@ -29,7 +29,7 @@ export default function ConnectorAddressBlock({ address }: ConnectorAddressBlock
   };
 
   return (
-    <div className="mx-auto mt-7 w-full max-w-[704px] rounded-2xl border border-line-default bg-surface-soft px-5 py-5 md:px-7 md:py-7">
+    <div className="mt-7 w-full rounded-2xl border border-line-default bg-surface-soft px-5 py-5 md:px-7 md:py-7">
       <p className="text-center text-sm font-semibold uppercase tracking-[0.08em] text-action-primary">
         Connector address
       </p>

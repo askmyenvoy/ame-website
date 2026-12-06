@@ -20,11 +20,7 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  const innerWidths = {
-    heading: 'mx-auto max-w-3xl',
-    body: 'mx-auto max-w-2xl',
-    row: 'mx-auto w-full max-w-3xl',
-  };
+  const textColumn = 'mx-auto max-w-3xl';
 
   const trustRows = [
     {
@@ -55,13 +51,13 @@ export default function Home() {
       <section className="section-hero-main bg-surface-base !py-10 md:!py-24">
         <div className="container-4xl">
           <div className="text-center">
-            <h1 className={`${innerWidths.heading} text-balance text-[32px] font-bold leading-[1.15] tracking-[-0.02em] text-ink-primary md:text-[44px] md:leading-[1.12]`}>
+            <h1 className="text-balance text-[32px] font-bold leading-[1.15] tracking-[-0.02em] text-ink-primary md:text-[44px] md:leading-[1.12]">
               The trusted coordination layer between your agent and your network.
             </h1>
-            <p className={`${innerWidths.body} mt-5 text-[18px] leading-[1.6] text-copy-primary md:text-[22px] md:leading-[1.55]`}>
+            <p className={`${textColumn} mt-5 text-[18px] leading-[1.6] text-copy-primary md:text-[22px] md:leading-[1.55]`}>
               Your agent doesn&apos;t need everyone&apos;s calendar. It needs your Envoy.
             </p>
-            <div className={`${innerWidths.row} mt-8 flex flex-col items-center justify-center gap-3 md:flex-row md:gap-4`}>
+            <div className="mt-8 flex flex-col items-center justify-center gap-3 md:flex-row md:gap-4">
               <Link
                 href="/connect"
                 className="inline-flex w-full items-center justify-center rounded-md bg-action-primary px-8 py-4 button-text text-copy-inverse transition-colors hover:bg-action-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-base md:w-auto"
@@ -85,7 +81,7 @@ export default function Home() {
                 alt="Your agent asks Your Envoy to book a meeting with Alex and Sam. Your Envoy reaches each person's calendar through their own Trust Center."
                 width={720}
                 height={500}
-                className="mx-auto h-auto w-full max-w-3xl"
+                className="mx-auto h-auto w-full"
                 priority
               />
             </div>
@@ -97,10 +93,10 @@ export default function Home() {
       <section className="section-standard w-full border-t border-line-default bg-surface-soft">
         <div className="container-4xl">
           <div className="text-center">
-            <h2 className={`${innerWidths.heading} text-balance text-[28px] font-bold leading-[1.2] text-ink-primary md:text-[32px]`}>
+            <h2 className="text-balance text-[28px] font-bold leading-[1.2] text-ink-primary md:text-[32px]">
               You already ask your agent to do most things. Scheduling is where it gets stuck.
             </h2>
-            <div className={`${innerWidths.body} mt-8 text-[17px] leading-[1.65] text-copy-primary md:text-[18px] md:leading-[1.7]`}>
+            <div className={`${textColumn} mt-8 text-[17px] leading-[1.65] text-copy-primary md:text-[18px] md:leading-[1.7]`}>
               <p>
                 To book a meeting, your agent needs to know when the other people are free. They won&apos;t connect their calendar to every agent that asks, and they shouldn&apos;t have to.
               </p>
@@ -202,10 +198,10 @@ export default function Home() {
             <p className="text-sm font-semibold uppercase tracking-[0.08em] text-action-primary">
               Trust &amp; Control
             </p>
-            <h2 className={`${innerWidths.body} mt-4 text-[30px] font-bold leading-[1.2] text-ink-primary md:text-[40px]`}>
+            <h2 className="mt-4 text-[30px] font-bold leading-[1.2] text-ink-primary md:text-[40px]">
               Each person owns access to their calendar.
             </h2>
-            <p className={`${innerWidths.body} mt-6 text-[17px] leading-[1.65] text-copy-primary md:text-[18px] md:leading-[1.7]`}>
+            <p className={`${textColumn} mt-6 text-[17px] leading-[1.65] text-copy-primary md:text-[18px] md:leading-[1.7]`}>
               Your agent doesn&apos;t see their calendar. It goes through your Envoy, and your Envoy goes through their Trust Center.
             </p>
             <p className="mt-8">
@@ -218,7 +214,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mx-auto mt-12 w-full max-w-3xl divide-y divide-line-default border-y border-line-default text-left">
+          <div className="mt-12 w-full divide-y divide-line-default border-y border-line-default text-left">
             {trustRows.map((row) => {
               const Icon = row.icon;
               return (
@@ -228,7 +224,7 @@ export default function Home() {
                     <p className="text-[19px] font-semibold leading-[1.35] text-ink-primary md:text-[22px]">
                       {row.title}
                     </p>
-                    <p className="mt-2 max-w-[520px] text-[16px] leading-[1.65] text-copy-primary md:text-[17px]">
+                    <p className="mt-2 text-[16px] leading-[1.65] text-copy-primary md:text-[17px]">
                       {row.body}
                     </p>
                   </div>
@@ -245,10 +241,10 @@ export default function Home() {
           <p className="text-sm font-semibold uppercase tracking-[0.08em] text-action-primary">
             Who it&apos;s for
           </p>
-          <h2 className={`${innerWidths.heading} mt-4 text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[36px]`}>
+          <h2 className="mt-4 text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[36px]">
             Built for people who work through their AI agent first.
           </h2>
-          <p className={`${innerWidths.heading} mt-5 text-[18px] leading-[1.6] text-copy-primary`}>
+          <p className={`${textColumn} mt-5 text-[18px] leading-[1.6] text-copy-primary`}>
             You&apos;d rather say &ldquo;book it&rdquo; than open another app.
           </p>
           <p className="mt-8 text-sm leading-[1.5] text-copy-primary">
@@ -260,7 +256,7 @@ export default function Home() {
       {/* Closing */}
       <section className="section-standard w-full border-t border-line-default bg-surface-soft">
         <div className="container-4xl text-center">
-          <h2 className={`${innerWidths.heading} text-[30px] font-bold leading-[1.2] text-ink-primary md:text-[38px]`}>
+          <h2 className="text-[30px] font-bold leading-[1.2] text-ink-primary md:text-[38px]">
             Ask your agent to book a meeting.
           </h2>
           <Link

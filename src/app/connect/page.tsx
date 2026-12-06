@@ -23,11 +23,7 @@ export const metadata: Metadata = {
 };
 
 export default function ConnectPage() {
-  const innerWidths = {
-    heading: 'mx-auto max-w-3xl',
-    body: 'mx-auto max-w-2xl',
-    row: 'mx-auto w-full max-w-3xl',
-  };
+  const textColumn = 'mx-auto max-w-3xl';
 
   return (
     <div className="min-h-screen bg-surface-base">
@@ -36,10 +32,10 @@ export default function ConnectPage() {
           <p className="text-sm font-semibold uppercase tracking-[0.08em] text-action-primary">
             Connect your agent
           </p>
-          <h1 className={`${innerWidths.heading} mt-4 text-balance text-[32px] font-bold leading-[1.15] tracking-[-0.02em] text-ink-primary md:text-[44px] md:leading-[1.12]`}>
+          <h1 className="mt-4 text-balance text-[32px] font-bold leading-[1.15] tracking-[-0.02em] text-ink-primary md:text-[44px] md:leading-[1.12]">
             Connect your agent in about three minutes.
           </h1>
-          <p className={`${innerWidths.body} mt-5 text-[18px] leading-[1.65] text-copy-primary md:text-[20px]`}>
+          <p className={`${textColumn} mt-5 text-[18px] leading-[1.65] text-copy-primary md:text-[20px]`}>
             Add Ask My Envoy as a connector. Once the people in your network have established the trust
             connection, your agent can ask your Envoy to coordinate with them.
           </p>
@@ -58,7 +54,7 @@ export default function ConnectPage() {
             Set up in three steps
           </h2>
 
-          <div className="mx-auto mt-9 w-full max-w-3xl border-t border-line-default">
+          <div className="mt-9 w-full border-t border-line-default">
             <div className="flex gap-6 border-b border-line-default py-6">
               <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-[1.5px] border-action-primary bg-surface-base text-base font-semibold text-action-primary">
                 1
@@ -104,7 +100,7 @@ export default function ConnectPage() {
             </div>
           </div>
 
-          <div className="mx-auto mt-7 grid w-full max-w-3xl grid-cols-1 gap-6 md:grid-cols-2">
+          <div className="mt-7 grid w-full grid-cols-1 gap-6 md:grid-cols-2">
             <article className="rounded-xl border border-line-default bg-surface-base px-6 py-7">
               <h3 className="item-heading text-ink-primary">Claude</h3>
               <p className="mt-2 text-[16px] leading-[1.65] text-copy-primary md:text-[17px]">
@@ -126,7 +122,7 @@ export default function ConnectPage() {
             </article>
           </div>
 
-          <p className="mx-auto mt-6 max-w-[640px] text-center text-[16px] leading-[1.5] text-copy-primary">
+          <p className={`${textColumn} mt-6 text-center text-[16px] leading-[1.5] text-copy-primary`}>
             Other agents that support MCP connectors can use the same address. Some agents limit which
             connectors you can add.
           </p>
@@ -135,15 +131,15 @@ export default function ConnectPage() {
 
       <section className="w-full border-t border-line-default bg-surface-base py-12 md:py-16">
         <div className="container-4xl text-center">
-          <h2 className={`${innerWidths.heading} text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[30px]`}>
+          <h2 className="text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[30px]">
             Then ask your agent to book a meeting
           </h2>
-          <p className={`${innerWidths.body} mt-3 text-[18px] leading-[1.65] text-copy-primary`}>
+          <p className={`${textColumn} mt-3 text-[18px] leading-[1.65] text-copy-primary`}>
             Your agent asks your Envoy. Once the people in your network have established the trust
             connection, your Envoy coordinates with each person through their Trust Center. Your agent
             confirms with you before anything is booked.
           </p>
-          <p className={`${innerWidths.body} mt-4 text-[18px] leading-[1.65] text-copy-primary`}>
+          <p className={`${textColumn} mt-4 text-[18px] leading-[1.65] text-copy-primary`}>
             If someone hasn&apos;t approved your Envoy yet, your Envoy sends them an access request.
             You&apos;ll get times once they accept.
           </p>
@@ -152,11 +148,11 @@ export default function ConnectPage() {
 
       <section className="w-full border-t border-line-default bg-surface-soft py-12 md:py-16">
         <div className="container-4xl">
-          <h2 className={`${innerWidths.heading} text-center text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[30px]`}>
+          <h2 className="text-center text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[30px]">
             What your agent can and can&apos;t do
           </h2>
 
-          <div className="mx-auto mt-8 grid w-full max-w-3xl grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+          <div className="mt-8 grid w-full grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
             <div>
               <h3 className="text-[19px] font-semibold leading-[1.35] text-ink-primary md:text-[20px]">
                 It can
@@ -223,11 +219,11 @@ export default function ConnectPage() {
 
       <section className="w-full border-t border-line-default bg-surface-base py-12 md:py-16">
         <div className="container-4xl">
-          <h2 className={`${innerWidths.heading} text-center text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[30px]`}>
+          <h2 className="text-center text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[30px]">
             If something looks off
           </h2>
 
-          <div className="mx-auto mt-7 w-full max-w-3xl divide-y divide-line-default border-y border-line-default text-left">
+          <div className="mt-7 w-full divide-y divide-line-default border-y border-line-default text-left">
             <div className="py-6">
               <h3 className="text-[18px] font-semibold leading-[1.35] text-ink-primary">
                 I opened the address in my browser and saw code.
@@ -280,10 +276,10 @@ export default function ConnectPage() {
 
       <section className="w-full border-t border-line-default bg-surface-soft py-12 md:py-16">
         <div className="container-4xl text-center">
-          <h2 className={`${innerWidths.heading} text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[30px]`}>
+          <h2 className="text-[26px] font-bold leading-[1.2] text-ink-primary md:text-[30px]">
             No agent? Use your Envoy in the app.
           </h2>
-          <p className={`${innerWidths.body} mt-2 text-[18px] leading-[1.6] text-copy-primary`}>Same Envoy, same rules.</p>
+          <p className={`${textColumn} mt-2 text-[18px] leading-[1.6] text-copy-primary`}>Same Envoy, same rules.</p>
           <div className="mt-6">
             <LoginButton
               variant="light"
