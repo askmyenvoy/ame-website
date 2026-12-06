@@ -27,12 +27,25 @@ const staticPages: Array<{ path: string; lastModified: string }> = [
   { path: '/pricing', lastModified: '2026-12-06' },
   { path: '/getting-started', lastModified: '2026-09-03' },
   { path: '/about', lastModified: '2026-09-03' },
+  { path: '/guides', lastModified: '2026-12-06' },
   { path: '/milestones', lastModified: '2026-09-03' },
   { path: '/privacy', lastModified: '2026-08-30' },
   { path: '/terms', lastModified: '2026-10-19' },
 ];
 
-const pages = [...staticPages.slice(0, 7), ...referenceArticlePages, ...staticPages.slice(7)];
+const guideArticles: Array<{ path: string; lastModified: string }> = [
+  { path: '/ai-agents-calendar-access', lastModified: '2026-12-06' },
+  { path: '/can-chatgpt-schedule-meetings', lastModified: '2026-12-06' },
+  { path: '/chatgpt-google-calendar-safety', lastModified: '2026-12-06' },
+  { path: '/google-calendar-mcp-for-scheduling', lastModified: '2026-12-06' },
+];
+
+const pages = [
+  ...staticPages.slice(0, 8),
+  ...guideArticles,
+  ...referenceArticlePages,
+  ...staticPages.slice(8),
+];
 
 export const dynamic = 'force-dynamic';
 

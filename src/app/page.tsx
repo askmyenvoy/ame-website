@@ -79,7 +79,7 @@ export default function Home() {
             </p>
             <div className="mt-9 md:mt-14">
               <Image
-                src="/assets/images/homepage/hero-one-envoy.png"
+                src="/assets/images/homepage/ame-hero.svg"
                 alt="Your agent asks Your Envoy to book a meeting with Alex and Sam. Your Envoy reaches each person's calendar through their own Trust Center."
                 width={720}
                 height={500}

@@ -13,6 +13,10 @@ notes: |
     - Changed the `/connect` title to "Connect your agent in few minutes." and removed the Claude and Grok cards
     - Switched the `/connect` closing button to the dark primary color
     - Updated titles and descriptions for Home, Connect, Trust & Control, How it works, Pricing, About, and the 404 page
+    - Added `/guides`, a footer list of the reference articles, and included it in the sitemap
+    - Switched the homepage hero picture to the SVG diagram
+    - Added four guides on AI agents and calendars, listed them on `/guides` with the existing articles, and linked them from the related pages
+    - Split the footer links into two tighter columns: About, Milestones, and Guides beside Contact, Privacy, and Terms
 
   Release Notes 0.2.26
     - Replaced the homepage with the agent and Trust Center story: hero, how it works, trust, who it is for, and a closing call to connect an agent

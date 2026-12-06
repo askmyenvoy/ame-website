@@ -1,0 +1,132 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import Button from '../components/Button';
+import { referenceArticle as bookingLinksArticle } from '../booking-links-and-meeting-coordination/reference-article.config';
+import { referenceArticle as costArticle } from '../cost-of-meeting-coordination/reference-article.config';
+import { referenceArticle as costArticleFr } from '../fr/cout-coordination-reunions/reference-article.config';
+import { referenceArticle as meetingArticleFr } from '../fr/coordination-reunions/reference-article.config';
+import { referenceArticle as meetingArticle } from '../meeting-coordination/reference-article.config';
+
+export const metadata: Metadata = {
+  title: 'Guides',
+  description:
+    "Plain answers about AI agents and calendars: what's safe to connect, what an agent can schedule, and how to coordinate meetings without sharing your calendar.",
+  alternates: {
+    canonical: 'https://askmyenvoy.com/guides',
+  },
+  robots: 'index, follow',
+};
+
+function firstSentence(text: string): string {
+  const match = text.match(/^.*?[.!?](?:\s|$)/);
+  return (match ? match[0] : text).trim();
+}
+
+const englishGuides = [
+  {
+    href: '/ai-agents-calendar-access',
+    title: 'Do you have to give every AI agent your calendar?',
+    summary: 'Why you can connect your calendar once and let your agent ask your Envoy.',
+  },
+  {
+    href: '/can-chatgpt-schedule-meetings',
+    title: 'Can ChatGPT schedule meetings with other people?',
+    summary: 'What works for your own calendar, and what agreeing a time with others takes.',
+  },
+  {
+    href: '/chatgpt-google-calendar-safety',
+    title: 'Is it safe to connect ChatGPT to Google Calendar?',
+    summary: 'What it can read, what write access risks, and when to skip it.',
+  },
+  {
+    href: '/google-calendar-mcp-for-scheduling',
+    title: "Google Calendar MCP for scheduling: what it does and what it doesn't",
+    summary: "Why calendar access alone doesn't coordinate a meeting with other people.",
+  },
+  {
+    href: '/meeting-coordination',
+    title: meetingArticle.headline,
+    summary: firstSentence(meetingArticle.description),
+  },
+  {
+    href: '/cost-of-meeting-coordination',
+    title: costArticle.headline,
+    summary: firstSentence(costArticle.description),
+  },
+  {
+    href: '/booking-links-and-meeting-coordination',
+    title: bookingLinksArticle.headline,
+    summary: firstSentence(bookingLinksArticle.description),
+  },
+];
+
+const frenchGuides = [
+  {
+    href: '/fr/coordination-reunions',
+    title: meetingArticleFr.headline,
+    summary: firstSentence(meetingArticleFr.description),
+  },
+  {
+    href: '/fr/cout-coordination-reunions',
+    title: costArticleFr.headline,
+    summary: firstSentence(costArticleFr.description),
+  },
+];
+
+function GuideList({
+  guides,
+}: {
+  guides: Array<{ href: string; title: string; summary: string }>;
+}) {
+  return (
+    <div className="w-full divide-y divide-line-default border-y border-line-default text-left">
+      {guides.map((guide) => (
+        <div key={guide.href} className="py-6">
+          <h2 className="item-heading">
+            <Link
+              href={guide.href}
+              className="block text-ink-primary hover:text-action-primary hover:underline"
+            >
+              {guide.title}
+            </Link>
+          </h2>
+          <p className="text-body mt-2 text-copy-primary">{guide.summary}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export default function GuidesPage() {
+  return (
+    <div className="min-h-screen">
+      <section className="section-hero-compact bg-surface-base">
+        <div className="container-4xl">
+          <div className="mx-auto max-w-[640px] flow-md items-center">
+            <h1 className="hero-heading text-center text-ink-primary">Guides</h1>
+            <p className="text-center text-lead">
+              Plain answers about AI agents, calendars and coordinating meetings with other people.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-standard bg-surface-soft">
+        <div className="container-4xl">
+          <div className="mx-auto max-w-[640px]">
+            <GuideList guides={englishGuides} />
+
+            <h2 className="section-heading mt-14 text-ink-primary">En français</h2>
+            <div className="mt-7">
+              <GuideList guides={frenchGuides} />
+            </div>
+
+            <div className="mt-10">
+              <Button href="/connect">Connect your agent</Button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}

@@ -23,6 +23,7 @@ export type ReferenceArticleConfig = {
   language: ReferenceArticleLanguage;
   image?: string;
   imageAlt?: string;
+  authorName?: string;
   hreflang?: {
     page: BilingualExplanationPageKey;
     locale: ReferenceArticleLanguage;
@@ -95,7 +96,9 @@ export function buildReferenceArticleJsonLd(config: ReferenceArticleConfig) {
     datePublished: config.datePublished,
     dateModified: config.dateModified,
     inLanguage: schemaLanguage(config.language),
-    author: { '@id': ORGANIZATION_ID },
+    author: config.authorName
+      ? { '@type': 'Person', name: config.authorName }
+      : { '@id': ORGANIZATION_ID },
     publisher: { '@id': ORGANIZATION_ID },
     mainEntityOfPage: {
       '@type': 'WebPage',
