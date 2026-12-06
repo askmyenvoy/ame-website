@@ -30,13 +30,13 @@ export default function ConnectorAddressBlock({ address }: ConnectorAddressBlock
 
   return (
     <div className="mt-7 w-full rounded-2xl border border-line-default bg-surface-soft px-5 py-5 md:px-7 md:py-7">
-      <p className="text-center text-sm font-semibold uppercase tracking-[0.08em] text-action-primary">
+      <p className="text-meta text-center font-semibold uppercase tracking-[0.08em] text-action-primary">
         Connector address
       </p>
 
       <div className="mt-3 rounded-lg border border-line-default bg-surface-base p-2">
         <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
-          <p className="select-text whitespace-nowrap px-2 text-[15px] font-semibold leading-[1.35] text-ink-primary md:text-[20px]">
+          <p className="text-body select-text whitespace-nowrap px-2 font-semibold text-ink-primary">
             {address}
           </p>
 
@@ -51,7 +51,7 @@ export default function ConnectorAddressBlock({ address }: ConnectorAddressBlock
         </div>
       </div>
 
-      <p className="mt-3 text-center text-[15px] leading-[1.5] text-copy-primary">
+      <p className="text-meta mt-3 text-center text-copy-primary">
         Paste this address into your agent as a connector. It isn&apos;t a web page: if you open it in a
         browser you&apos;ll see a short line of technical text, and that&apos;s expected.
       </p>

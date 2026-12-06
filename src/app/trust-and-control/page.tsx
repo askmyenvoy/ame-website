@@ -53,7 +53,7 @@ export default function TrustAndControlPage() {
               </Card>
             </div>
 
-            <p className="max-w-4xl text-lead font-medium text-ink-primary text-center">
+            <p className="max-w-4xl text-lead text-center">
               In both cases, you decide who gets access and what they&apos;re allowed to do.
             </p>
           </div>
