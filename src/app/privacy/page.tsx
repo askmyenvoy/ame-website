@@ -14,7 +14,7 @@ export default function PrivacyPage() {
   return (
     <div className="min-h-screen bg-surface-base">
       <section className="section-standard">
-        <div className="container-3xl">
+        <div className="container-4xl">
 
           {/* Header */}
           <div className="mb-12">

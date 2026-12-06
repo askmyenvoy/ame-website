@@ -31,7 +31,7 @@ export default function GettingStartedPage() {
 
       {/* Step 1 */}
       <section className="section-standard bg-surface-soft">
-        <div className="container-6xl">
+        <div className="container-4xl">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="w-full rounded-2xl border border-line-default bg-surface-base p-2 shadow-sm">
@@ -62,7 +62,7 @@ export default function GettingStartedPage() {
 
       {/* Step 2 */}
       <section className="section-standard bg-surface-base">
-        <div className="container-6xl">
+        <div className="container-4xl">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
@@ -92,7 +92,7 @@ export default function GettingStartedPage() {
 
       {/* Step 3 */}
       <section className="section-standard bg-surface-soft">
-        <div className="container-6xl">
+        <div className="container-4xl">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="w-full rounded-2xl border border-line-default bg-surface-base p-2 shadow-sm">
@@ -122,7 +122,7 @@ export default function GettingStartedPage() {
 
       {/* Step 4 */}
       <section className="section-standard bg-surface-base">
-        <div className="container-6xl">
+        <div className="container-4xl">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
