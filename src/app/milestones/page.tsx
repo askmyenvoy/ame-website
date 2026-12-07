@@ -100,10 +100,31 @@ const milestones: Milestone[] = [
   },
 ];
 
+const milestonesDescription =
+  'How Ask My Envoy grew from a scheduling prototype into the trusted coordination layer between your agent and your network.';
+
 export const metadata: Metadata = {
   title: 'Milestones',
-  description:
-    'See how Ask My Envoy evolved from an early meeting scheduling prototype into a purpose-built platform for meeting coordination, trust and meeting management.',
+  description: milestonesDescription,
+  openGraph: {
+    description: milestonesDescription,
+    type: 'website',
+    siteName: 'Ask My Envoy',
+    locale: 'en_US',
+    images: [
+      {
+        url: '/og-card.png',
+        width: 1024,
+        height: 522,
+        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    description: milestonesDescription,
+    images: ['/og-card.png'],
+  },
   alternates: {
     canonical: 'https://askmyenvoy.com/milestones',
   },

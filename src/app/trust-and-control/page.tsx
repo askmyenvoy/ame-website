@@ -8,6 +8,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://askmyenvoy.com/trust-and-control',
   },
+  openGraph: {
+    title: 'Trust & Control | Ask My Envoy',
+    description:
+      "Each person decides in their Trust Center which Envoys can coordinate with them. Envoys get only what they need, such as whether you're free.",
+    url: 'https://askmyenvoy.com/trust-and-control',
+    type: 'website',
+    siteName: 'Ask My Envoy',
+    locale: 'en_US',
+    images: [
+      {
+        url: '/og-card.png',
+        width: 1024,
+        height: 522,
+        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
+      },
+    ],
+  },
   robots: 'index, follow',
 };
 

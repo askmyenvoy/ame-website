@@ -10,5 +10,6 @@ export const referenceArticle = {
   datePublished: '2026-09-26',
   dateModified: '2026-09-26',
   language: 'en',
-  imageAlt: 'Ask My Envoy - Developer interfaces for AI agent coordination',
+  imageAlt:
+    "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
 } satisfies ReferenceArticleConfig;

@@ -38,7 +38,7 @@ export default function Footer({ versionLabel }: FooterProps) {
               <p className="text-meta text-action-primary">
                 Your agent doesn&apos;t need everyone&apos;s calendar.
                 <br />
-                It needs an Envoy.
+                It needs your Envoy.
               </p>
             </div>
 

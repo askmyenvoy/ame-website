@@ -10,6 +10,8 @@ import {
 } from '@/lib/site-entity';
 
 const DEFAULT_OG_IMAGE = '/og-card.png';
+const DEFAULT_OG_IMAGE_ALT =
+  "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.";
 
 export type ReferenceArticleLanguage = 'en' | 'fr';
 
@@ -46,7 +48,7 @@ export function buildReferenceArticleMetadata(
   config: ReferenceArticleConfig,
 ): Metadata {
   const imagePath = config.image ?? DEFAULT_OG_IMAGE;
-  const imageAlt = config.imageAlt ?? `${ORGANIZATION_NAME} - ${config.metaTitle}`;
+  const imageAlt = config.imageAlt ?? DEFAULT_OG_IMAGE_ALT;
   const ogLocale = openGraphLocale(config.language);
 
   const alternates = config.hreflang
@@ -69,8 +71,8 @@ export function buildReferenceArticleMetadata(
       images: [
         {
           url: imagePath,
-          width: 1200,
-          height: 630,
+          width: 1024,
+          height: 522,
           alt: imageAlt,
         },
       ],

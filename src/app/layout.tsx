@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: '/og-card.png',
-        width: 1200,
-        height: 630,
-        alt: 'Ask My Envoy - AI meeting coordination'
+        width: 1024,
+        height: 522,
+        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy."
       }
     ],
     locale: 'en_US',
