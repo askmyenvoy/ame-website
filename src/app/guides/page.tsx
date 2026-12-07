@@ -14,6 +14,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://askmyenvoy.com/guides',
   },
+  openGraph: {
+    title: 'Guides | Ask My Envoy',
+    description:
+      "Plain answers about AI agents and calendars: what's safe to connect, what an agent can schedule, and how to coordinate meetings without sharing your calendar.",
+    url: 'https://askmyenvoy.com/guides',
+    type: 'website',
+    siteName: 'Ask My Envoy',
+    locale: 'en_US',
+    images: [
+      {
+        url: '/og-card.png',
+        width: 1200,
+        height: 630,
+        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
+      },
+    ],
+  },
   robots: 'index, follow',
 };
 

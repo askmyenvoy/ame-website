@@ -71,8 +71,8 @@ export function buildReferenceArticleMetadata(
       images: [
         {
           url: imagePath,
-          width: 1024,
-          height: 522,
+          width: 1200,
+          height: 630,
           alt: imageAlt,
         },
       ],

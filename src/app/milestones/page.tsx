@@ -107,15 +107,17 @@ export const metadata: Metadata = {
   title: 'Milestones',
   description: milestonesDescription,
   openGraph: {
+    title: 'Milestones | Ask My Envoy',
     description: milestonesDescription,
+    url: 'https://askmyenvoy.com/milestones',
     type: 'website',
     siteName: 'Ask My Envoy',
     locale: 'en_US',
     images: [
       {
         url: '/og-card.png',
-        width: 1024,
-        height: 522,
+        width: 1200,
+        height: 630,
         alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
       },
     ],
