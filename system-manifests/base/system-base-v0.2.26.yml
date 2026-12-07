@@ -6,8 +6,16 @@ components:
 
 notes: |
   Release Notes 0.2.26
+    - Replaced the homepage with the agent and Trust Center story: hero, how it works, trust, who it is for, and a closing call to connect an agent
+    - Added `/connect` for adding Ask My Envoy to an agent: connector address, three setup steps, what the agent can and cannot do, and an "If something looks off" list
+    - Added Connect your agent to the header and to the sitemap
+    - Moved About and Milestones from the header into the footer, and removed Getting started from the header
+    - Removed the coming soon page
+    - Aligned the homepage, `/connect`, and the other marketing pages to the shared 832px content column; pricing plans stay wider
+    - Harmonized the homepage and `/connect` heroes with the rest of the site
+    - Set one type scale across the site: page title, section title, step or card title, lead, body, notes, and buttons, with section titles capped at 36px
+    - Restyled the `/pricing` FAQ as a thin divider list, matching `/connect`, without the hover grow on each question
 
-  
   Release Notes 0.2.25
     - Added a new section to the Terms of Service page explaining the free participation, Pay Per Completion, and paid subscriptions options
 

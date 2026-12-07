@@ -17,6 +17,7 @@ services:
     env_file:
       - .env.${TARGET_ENV}
     environment:
+      - TARGET_ENV=${TARGET_ENV}  # staging and preprod use this to stay out of search indexes
       - NEXT_PUBLIC_APP_ENV=production  # Explicitly set the app environment
       - HOST=0.0.0.0 # Allow Next.js server to be accessed from outside the container
       - PORT=${FRONTEND_PORT_INTERNAL}  # Next.js server.js reads PORT

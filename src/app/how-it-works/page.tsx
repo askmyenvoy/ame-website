@@ -3,9 +3,9 @@ import Image from 'next/image';
 import Button from '../components/Button';
 
 export const metadata: Metadata = {
-  title: 'How AI meeting coordination works',
+  title: 'How it works',
   description:
-    'See how Ask My Envoy coordinates meetings across calendars and organizations, from understanding the request to finding a time and keeping everyone aligned.',
+    'Ask your Envoy to set up a meeting in the app. It coordinates with each person through their Trust Center and books the time that works.',
   alternates: {
     canonical: 'https://askmyenvoy.com/how-it-works',
   },
@@ -32,7 +32,7 @@ export default function HowItWorksPage() {
 
       {/* Step 1 */}
       <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+        <div className="container-6xl">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="w-full rounded-2xl border border-line-default bg-surface-base p-2 shadow-sm">
@@ -63,7 +63,7 @@ export default function HowItWorksPage() {
 
       {/* Step 2 */}
       <section className="section-standard bg-surface-base">
-        <div className="container-4xl">
+        <div className="container-7xl">
           <div className="split-layout-wide">
             <div className="w-full xl:w-1/3">
               <div className="rounded-2xl border border-line-default bg-surface-soft p-6 md:p-8">

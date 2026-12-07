@@ -35,30 +35,41 @@ export default function Footer({ versionLabel }: FooterProps) {
                 height={170}
                 className="h-8 w-auto mx-auto md:mx-0"
               />
-              <p className="text-meta text-action-primary">Take meeting coordination off your plate.</p>
+              <p className="text-meta text-action-primary">
+                Your agent doesn&apos;t need everyone&apos;s calendar.
+                <br />
+                It needs an Envoy.
+              </p>
             </div>
 
-            <div className="flex flex-col gap-1 items-center md:items-end text-center md:text-right">
-              <a
-                href="#"
-                onClick={handleContactClick}
-                className="block text-meta text-action-primary hover:text-ink-primary transition-colors cursor-pointer"
-              >
-                Contact
-              </a>
-              <Link href="/about" className="block text-meta text-action-primary hover:text-ink-primary transition-colors">
-                About
-              </Link>
-              <Link href="/milestones" className="block text-meta text-action-primary hover:text-ink-primary transition-colors">
-                Milestones
-              </Link>
-              <Link href="/privacy" className="block text-meta text-action-primary hover:text-ink-primary transition-colors">
-                Privacy Policy
-              </Link>
-              <Link href="/terms" className="block text-meta text-action-primary hover:text-ink-primary transition-colors">
-                Terms of Service
-              </Link>
-            </div>
+            <nav aria-label="Footer" className="mx-auto grid w-fit grid-cols-2 gap-x-8 md:mx-0">
+              <div className="flex flex-col">
+                <Link href="/about" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
+                  About
+                </Link>
+                <Link href="/milestones" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
+                  Milestones
+                </Link>
+                <Link href="/guides" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
+                  Guides
+                </Link>
+              </div>
+              <div className="flex flex-col items-end text-right">
+                <a
+                  href="#"
+                  onClick={handleContactClick}
+                  className="text-meta text-action-primary hover:text-ink-primary transition-colors cursor-pointer"
+                >
+                  Contact
+                </a>
+                <Link href="/privacy" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
+                  Privacy Policy
+                </Link>
+                <Link href="/terms" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
+                  Terms of Service
+                </Link>
+              </div>
+            </nav>
           </div>
 
           {/* Bottom Bar */}

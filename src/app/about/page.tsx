@@ -4,9 +4,9 @@ import Button from '../components/Button';
 import LoginButton from '../components/LoginButton';
 
 export const metadata: Metadata = {
-  title: 'Why Ask My Envoy exists',
+  title: 'About',
   description:
-    'Learn why Ask My Envoy was built to remove the manual coordination behind meetings and rethink how people schedule across calendars and organizations.',
+    "Agents are multiplying and all want calendar access. Ask My Envoy is the trusted layer that lets your agent coordinate without everyone's calendar.",
   alternates: {
     canonical: 'https://askmyenvoy.com/about',
   },

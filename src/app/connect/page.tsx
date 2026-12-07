@@ -8,16 +8,16 @@ import InlineContactLink from './InlineContactLink';
 const connectorAddress = 'https://connect.askmyenvoy.com/mcp';
 
 export const metadata: Metadata = {
-  title: 'Connect your agent | Ask My Envoy',
+  title: 'Connect your agent',
   description:
-    'Add Ask My Envoy to your agent as a connector. Your agent asks your Envoy to coordinate meetings with the people in your network, through their Trust Centers.',
+    'Add Ask My Envoy to your agent as a connector, answer three questions and connect your calendar once. Then just ask your agent to book the meeting.',
   alternates: {
     canonical: 'https://askmyenvoy.com/connect',
   },
   openGraph: {
     title: 'Connect your agent | Ask My Envoy',
     description:
-      'Add Ask My Envoy to your agent as a connector. Your agent asks your Envoy to coordinate meetings with the people in your network, through their Trust Centers.',
+      'Add Ask My Envoy to your agent as a connector, answer three questions and connect your calendar once. Then just ask your agent to book the meeting.',
     images: ['/og-card.png'],
   },
 };
@@ -33,7 +33,7 @@ export default function ConnectPage() {
             Connect your agent
           </p>
           <h1 className="hero-heading mt-4 text-balance text-ink-primary">
-            Connect your agent in about three minutes.
+            Connect your agent in few minutes.
           </h1>
           <p className={`${textColumn} mt-5 text-lead`}>
             Add Ask My Envoy as a connector. Once the people in your network have established the trust
@@ -100,29 +100,7 @@ export default function ConnectPage() {
             </div>
           </div>
 
-          <div className="mt-7 grid w-full grid-cols-1 gap-6 md:grid-cols-2">
-            <article className="rounded-xl border border-line-default bg-surface-base px-6 py-7">
-              <h3 className="item-heading text-ink-primary">Claude</h3>
-              <p className="text-body mt-2 text-copy-primary">
-                Add the address above as a connector in Claude.
-              </p>
-              <span className="text-meta mt-4 inline-flex rounded-full bg-action-primary/10 px-3 py-1 font-semibold text-action-primary">
-                Works today
-              </span>
-            </article>
-
-            <article className="rounded-xl border border-line-default bg-surface-base px-6 py-7">
-              <h3 className="item-heading text-ink-primary">Grok Bot</h3>
-              <p className="text-body mt-2 text-copy-primary">
-                Add the address above as a connector in Grok Bot.
-              </p>
-              <span className="text-meta mt-4 inline-flex rounded-full bg-action-primary/10 px-3 py-1 font-semibold text-action-primary">
-                Works today
-              </span>
-            </article>
-          </div>
-
-          <p className={`${textColumn} mt-6 text-center text-body text-copy-primary`}>
+          <p className={`${textColumn} mt-7 text-center text-body text-copy-primary`}>
             Other agents that support MCP connectors can use the same address. Some agents limit which
             connectors you can add.
           </p>
@@ -282,7 +260,6 @@ export default function ConnectPage() {
           <p className={`${textColumn} mt-2 text-lead`}>Same Envoy, same rules.</p>
           <div className="mt-6">
             <LoginButton
-              variant="light"
               size="large"
               className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-soft"
             >

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import ExplanationPageHero from '../components/ExplanationPageHero';
 import { explanationPages } from '@/lib/explanation-pages';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
@@ -421,7 +422,10 @@ export default function MeetingCoordinationPage() {
               That is what makes meeting coordination addressable as a complete workflow rather than as a
               collection of separate scheduling tasks. Ask My Envoy operates at that meeting coordination
               layer, using the calendar as infrastructure while coordinating the people and constraints
-              around it.
+              around it. Giving that calendar access to every agent is a separate choice:{' '}
+              <Link href="/ai-agents-calendar-access" className="text-action-primary hover:underline">
+                Do you have to give every AI agent your calendar?
+              </Link>
             </p>
 
             <CoordinationNestedLayersDiagram

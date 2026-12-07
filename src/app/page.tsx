@@ -10,9 +10,11 @@ import Link from 'next/link';
 import LoginButton from './components/LoginButton';
 
 export const metadata: Metadata = {
-  title: 'AI Meeting Coordination Software | Ask My Envoy',
+  title: {
+    absolute: 'Ask My Envoy: trusted coordination for your agent',
+  },
   description:
-    'Ask My Envoy is AI meeting coordination software that handles the back-and-forth across calendars, participants and organizations so you don’t have to.',
+    "Your agent can see when you're free, not when others are. Your Envoy coordinates with your network through each person's Trust Center. Connect your agent.",
   alternates: {
     canonical: 'https://askmyenvoy.com/',
   },
@@ -49,9 +51,9 @@ export default function Home() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="section-hero-main bg-surface-base !py-10 md:!py-24">
-        <div className="container-4xl">
+        <div className="container-5xl">
           <div className="text-center">
-            <h1 className="hero-heading text-balance text-ink-primary">
+            <h1 className="hero-heading text-ink-primary">
               The trusted coordination layer between your agent and your network.
             </h1>
             <p className={`${textColumn} mt-5 text-lead`}>
@@ -77,11 +79,11 @@ export default function Home() {
             </p>
             <div className="mt-9 md:mt-14">
               <Image
-                src="/assets/images/homepage/hero-one-envoy.png"
+                src="/assets/images/homepage/ame-hero.svg"
                 alt="Your agent asks Your Envoy to book a meeting with Alex and Sam. Your Envoy reaches each person's calendar through their own Trust Center."
                 width={720}
                 height={500}
-                className="mx-auto h-auto w-full"
+                className="mx-auto h-auto w-full max-w-[640px]"
                 priority
               />
             </div>

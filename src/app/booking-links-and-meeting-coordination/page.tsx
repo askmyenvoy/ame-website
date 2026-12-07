@@ -161,7 +161,16 @@ export default function BookingLinksVsMeetingCoordinationPage() {
             <h2 className="explanation-article-heading">
               From automation to delegation
             </h2>
-            <p>This is where an AI agent changes the model.</p>
+            <p>
+              This is where an AI agent changes the model. For what ChatGPT can do with someone
+              else&apos;s time, see{' '}
+              <Link
+                href="/can-chatgpt-schedule-meetings"
+                className="text-action-primary hover:underline"
+              >
+                Can ChatGPT schedule meetings with other people?
+              </Link>
+            </p>
             <p>
               Meeting coordination has always been something people could delegate to another person.
               An executive assistant, for example, does not need a complete scheduling algorithm. You
