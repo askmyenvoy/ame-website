@@ -18,6 +18,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://askmyenvoy.com/',
   },
+  openGraph: {
+    title: 'Ask My Envoy: trusted coordination for your agent',
+    description:
+      "Your agent can see when you're free, not when others are. Your Envoy coordinates with your network through each person's Trust Center. Connect your agent.",
+    url: 'https://askmyenvoy.com/',
+    type: 'website',
+    siteName: 'Ask My Envoy',
+    locale: 'en_US',
+    images: [
+      {
+        url: '/og-card.png',
+        width: 1024,
+        height: 522,
+        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
+      },
+    ],
+  },
   robots: 'index, follow',
 };
 

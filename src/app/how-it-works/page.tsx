@@ -9,6 +9,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://askmyenvoy.com/how-it-works',
   },
+  openGraph: {
+    title: 'How it works | Ask My Envoy',
+    description:
+      'Ask your Envoy to set up a meeting in the app. It coordinates with each person through their Trust Center and books the time that works.',
+    url: 'https://askmyenvoy.com/how-it-works',
+    type: 'website',
+    siteName: 'Ask My Envoy',
+    locale: 'en_US',
+    images: [
+      {
+        url: '/og-card.png',
+        width: 1024,
+        height: 522,
+        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
+      },
+    ],
+  },
   robots: 'index, follow',
 };
 

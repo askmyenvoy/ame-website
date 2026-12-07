@@ -10,6 +10,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://askmyenvoy.com/pricing',
   },
+  openGraph: {
+    title: 'Pricing | Ask My Envoy',
+    description:
+      'Connect your calendar for free, or get your own Envoy and pay per booking or monthly. Your first 5 bookings are free, no credit card required.',
+    url: 'https://askmyenvoy.com/pricing',
+    type: 'website',
+    siteName: 'Ask My Envoy',
+    locale: 'en_US',
+    images: [
+      {
+        url: '/og-card.png',
+        width: 1024,
+        height: 522,
+        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
+      },
+    ],
+  },
   robots: 'index, follow',
 };
 

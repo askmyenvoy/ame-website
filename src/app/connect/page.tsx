@@ -18,7 +18,18 @@ export const metadata: Metadata = {
     title: 'Connect your agent | Ask My Envoy',
     description:
       'Add Ask My Envoy to your agent as a connector, answer three questions and connect your calendar once. Then just ask your agent to book the meeting.',
-    images: ['/og-card.png'],
+    url: 'https://askmyenvoy.com/connect',
+    type: 'website',
+    siteName: 'Ask My Envoy',
+    locale: 'en_US',
+    images: [
+      {
+        url: '/og-card.png',
+        width: 1024,
+        height: 522,
+        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
+      },
+    ],
   },
 };
 
