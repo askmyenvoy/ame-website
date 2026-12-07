@@ -8,6 +8,23 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://askmyenvoy.com/getting-started',
   },
+  openGraph: {
+    title: 'Get started with Ask My Envoy | Ask My Envoy',
+    description:
+      'Learn how to set up Ask My Envoy, connect your calendar, configure your preferences, and start coordinating meetings with less back-and-forth.',
+    url: 'https://askmyenvoy.com/getting-started',
+    type: 'website',
+    siteName: 'Ask My Envoy',
+    locale: 'en_US',
+    images: [
+      {
+        url: '/og-card.png',
+        width: 1200,
+        height: 630,
+        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
+      },
+    ],
+  },
   robots: 'index, follow',
 };
 
