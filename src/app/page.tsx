@@ -51,9 +51,9 @@ export default function Home() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="section-hero-main bg-surface-base !py-10 md:!py-24">
-        <div className="container-4xl">
+        <div className="container-5xl">
           <div className="text-center">
-            <h1 className="hero-heading text-balance text-ink-primary">
+            <h1 className="hero-heading text-ink-primary">
               The trusted coordination layer between your agent and your network.
             </h1>
             <p className={`${textColumn} mt-5 text-lead`}>
@@ -83,7 +83,7 @@ export default function Home() {
                 alt="Your agent asks Your Envoy to book a meeting with Alex and Sam. Your Envoy reaches each person's calendar through their own Trust Center."
                 width={720}
                 height={500}
-                className="mx-auto h-auto w-full"
+                className="mx-auto h-auto w-full max-w-[640px]"
                 priority
               />
             </div>

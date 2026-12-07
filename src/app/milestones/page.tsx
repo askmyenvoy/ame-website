@@ -1,15 +1,10 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 
 type Milestone = {
   period: string;
   isoDate: string;
   title: string;
   paragraphs: string[];
-  readMore?: {
-    href: string;
-    label: string;
-  };
 };
 
 const milestones: Milestone[] = [
@@ -70,15 +65,38 @@ const milestones: Milestone[] = [
   {
     period: 'September 2026',
     isoDate: '2026-09',
-    title: 'Opening Ask My Envoy to the agent ecosystem',
+    title: 'Taking part without an Envoy',
     paragraphs: [
-      'Ask My Envoy took a first step toward interoperability with other AI agents. A production remote MCP server was published in the official MCP Registry, and work on A2A support continued as part of the broader agent-to-agent architecture.',
-      'The objective is to make meeting coordination available beyond the Ask My Envoy interface, so generalist AI agents can eventually work with specialized meeting-coordination agents instead of rebuilding that logic themselves.',
+      'Coordination only works if the people on the other side can take part easily. Anyone could now connect their calendar and decide in their Trust Center who may coordinate with them, without getting an Envoy of their own.',
+      'Getting started was reorganized around that choice: get your own Envoy, or simply let others coordinate with you. The network around each Envoy became as important as the Envoy itself.',
     ],
-    readMore: {
-      href: '/developer',
-      label: 'Read more about meeting coordination for the agentic web →',
-    },
+  },
+  {
+    period: 'October 2026',
+    isoDate: '2026-10',
+    title: 'Trust on both sides',
+    paragraphs: [
+      'Trust became two-sided. When an owner asked their Envoy to book with someone new, that person had to agree in their Trust Center before any coordination happened. Owners could also connect a personal Google or Microsoft calendar, so their Envoy treated those busy times as theirs without ever inviting or writing to that calendar.',
+      'Pricing followed the same logic of paying for outcomes. Alongside the monthly plan, owners could pay only for completed bookings and add credit when they needed it.',
+    ],
+  },
+  {
+    period: 'November 2026',
+    isoDate: '2026-11',
+    title: 'Your agent can use your Envoy',
+    paragraphs: [
+      'Ask My Envoy opened up to the agents people already use. Owners could connect their own agent to their Envoy, sign in and choose what it may do. The agent could then ask the Envoy to coordinate a meeting under the same rules as in the app, and see the owner\'s network only as far as access allowed.',
+      'That made Ask My Envoy the trusted coordination layer between your agent and your network. The agent doesn\'t need everyone\'s calendar. It asks the Envoy.',
+    ],
+  },
+  {
+    period: 'December 2026',
+    isoDate: '2026-12',
+    title: 'Setting up from your agent',
+    paragraphs: [
+      'The agent path extended to setup. When something was still missing, the agent could guide the owner to the right step, including connecting Google or Microsoft. It could also prepare invitations to the people the owner named, and nothing was sent until the owner reviewed the list and pressed Send.',
+      'For someone who works through their agent first, much of getting an Envoy ready could now start from the conversation they were already having.',
+    ],
   },
 ];
 
@@ -136,16 +154,6 @@ export default function MilestonesPage() {
                         {paragraph}
                       </p>
                     ))}
-                    {milestone.readMore ? (
-                      <p>
-                        <Link
-                          href={milestone.readMore.href}
-                          className="text-action-primary hover:underline"
-                        >
-                          {milestone.readMore.label}
-                        </Link>
-                      </p>
-                    ) : null}
                   </div>
                 </div>
               </article>

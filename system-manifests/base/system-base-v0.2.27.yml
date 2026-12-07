@@ -17,6 +17,9 @@ notes: |
     - Switched the homepage hero picture to the SVG diagram
     - Added four guides on AI agents and calendars, listed them on `/guides` with the existing articles, and linked them from the related pages
     - Split the footer links into two tighter columns: About, Milestones, and Guides beside Contact, Privacy, and Terms
+    - Replaced the September 2026 milestone and added October, November, and December 2026
+    - Replaced the footer line under the logo with "Your agent doesn't need everyone's calendar. It needs an Envoy."
+    - Widened the homepage hero so the title sits on two lines, and made the hero picture smaller than that title
 
   Release Notes 0.2.26
     - Replaced the homepage with the agent and Trust Center story: hero, how it works, trust, who it is for, and a closing call to connect an agent

@@ -28,7 +28,7 @@ const staticPages: Array<{ path: string; lastModified: string }> = [
   { path: '/getting-started', lastModified: '2026-09-03' },
   { path: '/about', lastModified: '2026-09-03' },
   { path: '/guides', lastModified: '2026-12-06' },
-  { path: '/milestones', lastModified: '2026-09-03' },
+  { path: '/milestones', lastModified: '2026-12-06' },
   { path: '/privacy', lastModified: '2026-08-30' },
   { path: '/terms', lastModified: '2026-10-19' },
 ];

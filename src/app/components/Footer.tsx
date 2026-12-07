@@ -35,7 +35,11 @@ export default function Footer({ versionLabel }: FooterProps) {
                 height={170}
                 className="h-8 w-auto mx-auto md:mx-0"
               />
-              <p className="text-meta text-action-primary">Take meeting coordination off your plate.</p>
+              <p className="text-meta text-action-primary">
+                Your agent doesn&apos;t need everyone&apos;s calendar.
+                <br />
+                It needs an Envoy.
+              </p>
             </div>
 
             <nav aria-label="Footer" className="mx-auto grid w-fit grid-cols-2 gap-x-8 md:mx-0">
