@@ -76,7 +76,7 @@ const englishGuides = [
     href: '/agent-to-agent-meeting-scheduling',
     title: 'Can AI agents schedule meetings with each other?',
     summary:
-      "Why agents can't just trade calendars, and how your agent can agree a time through your Envoy instead.",
+      'Yes, if they trade calendars. The better way is an Envoy between the two calendars.',
   },
   {
     href: '/meeting-coordination',

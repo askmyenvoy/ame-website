@@ -98,6 +98,14 @@ const milestones: Milestone[] = [
       'For someone who works through their agent first, much of getting an Envoy ready could now start from the conversation they were already having.',
     ],
   },
+  {
+    period: 'December 2026',
+    isoDate: '2026-12',
+    title: "Other people's agents can ask your Envoy",
+    paragraphs: [
+      "Owners could publish a public Envoy card and share it by link, QR code or handle. Someone else's agent could read the card and ask the Envoy for a meeting, under the owner's rules, without an Envoy of its own and without ever seeing the calendar.",
+    ],
+  },
 ];
 
 const milestonesDescription =
@@ -162,7 +170,7 @@ export default function MilestonesPage() {
 
           <div className="mx-auto max-w-4xl stack-xl">
             {milestones.map((milestone) => (
-              <article key={milestone.period}>
+              <article key={milestone.title}>
                 <time
                   dateTime={milestone.isoDate}
                   className="text-base font-semibold uppercase tracking-[0.14em] text-action-primary"

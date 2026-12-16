@@ -11,7 +11,7 @@ const article = {
   headline: 'Can AI agents schedule meetings with each other?',
   seoTitle: 'Can AI agents schedule meetings with each other? | Ask My Envoy',
   description:
-    "Not on their own, and they shouldn't swap calendars. How your agent can agree a time with someone else without handing over a calendar.",
+    'Yes, if they trade calendars. The better way: an Envoy acts as the API between two calendars, so agents agree a time under your rules.',
   canonical: 'https://askmyenvoy.com/agent-to-agent-meeting-scheduling',
   datePublished: '2026-12-16',
   dateModified: '2026-12-16',
@@ -24,18 +24,20 @@ export default function AgentToAgentMeetingSchedulingPage() {
   return (
     <GuideArticle config={article}>
       <p>
-        <strong>Short answer:</strong> Not on their own today. Each agent&apos;s calendar connection only sees the
-        account it is connected to, so two agents have no safe way to trade availability, and they shouldn&apos;t swap
-        calendars. The safer route is a trusted layer that answers for each person, with you confirming the time.
+        <strong>Short answer:</strong> Technically, yes, if you give each other&apos;s agents access to your calendars.
+        That&apos;s the wrong way: every agent you deal with ends up holding a calendar. The right way is an Envoy in
+        between. Your agent asks your Envoy, and someone else&apos;s agent asks your Envoy through your public Envoy
+        card. The Envoy works like an API between two calendars: it answers with times, under your rules, and never
+        hands the calendar over.
       </p>
       <p>
-        Below is why a calendar connection isn&apos;t enough, what agents would need in order to schedule with other
+        Below is why two agents shouldn&apos;t trade calendars, what agents need in order to schedule with other
         people, and how that works with Ask My Envoy today.
       </p>
       <p>Ask My Envoy is the trusted coordination layer between your agent and your network.</p>
 
       <h2 className="explanation-article-heading explanation-article-heading--first">
-        Why two agents can&apos;t just agree a time
+        Why two agents shouldn&apos;t just trade calendars
       </h2>
       <h3 className="explanation-article-subheading">Each agent sees one calendar</h3>
       <p>
@@ -46,15 +48,19 @@ export default function AgentToAgentMeetingSchedulingPage() {
         &quot;Claude can only access the Gmail, Calendar, and Drive data for the Google account you&apos;ve
         connected.&quot;
       </p>
-      <p>So your agent sees your calendar, and the other person&apos;s agent sees theirs. Neither connection gives your agent the other person&apos;s availability.</p>
+      <p>
+        So your agent sees your calendar, and the other person&apos;s agent sees theirs. Giving each agent the other
+        person&apos;s calendar would close that gap, and that is the wrong way: every agent you deal with ends up
+        holding a calendar.
+      </p>
       <p>
         Anthropic is explicit about one gap. For a personal Microsoft account, its connector docs say &quot;A personal
         account doesn&apos;t include … finding times when other people are free.&quot;
       </p>
 
-      <h3 className="explanation-article-subheading">Swapping calendars isn&apos;t the answer</h3>
+      <h3 className="explanation-article-subheading">Trading calendars is the wrong way</h3>
       <p>
-        If the fix were for two agents to hand each other their calendars, each person would be exposing far more than
+        The wrong way is for two agents to hand each other their calendars. Each person would be exposing far more than
         a time. Calendars hold attendee names, email addresses, locations and meeting links. For what a connection can
         read, see{' '}
         <GuideLink href="/chatgpt-google-calendar-safety">
@@ -153,6 +159,12 @@ export default function AgentToAgentMeetingSchedulingPage() {
       <p>
         You can also use your Envoy yourself, directly in the Ask My Envoy app:{' '}
         <GuideLink href="/how-it-works">how it works</GuideLink>. Same Envoy, same rules.
+      </p>
+
+      <h2 className="explanation-article-heading">The other way round</h2>
+      <p>
+        Share your public Envoy card by link, QR code or handle. Someone else&apos;s agent can read it and ask your
+        Envoy for a meeting, under your rules. They don&apos;t need an Envoy of their own.
       </p>
 
       <h2 className="explanation-article-heading">How to decide</h2>

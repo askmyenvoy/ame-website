@@ -11,6 +11,10 @@ notes: |
     - Added guide `/can-claude-send-calendar-invites`
     - Added cards for both new guides on `/guides`, and updated related links
     - Added both new URLs to the sitemap and updated lastmod
+    - Reframed `/agent-to-agent-meeting-scheduling`: trading calendars is the wrong way; an Envoy in between is the right way, including through a public Envoy card
+    - Added a December 2026 milestone: other people's agents can ask your Envoy
+    - Added a third way in on the homepage: share a public Envoy card so other people's agents can ask your Envoy for a meeting
+    - Added a line near the top of `/how-it-works` linking to `/connect`
 
   Release Notes 0.2.29
     - Added og:url on About, Guides, Milestones, and Getting started
