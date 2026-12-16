@@ -83,7 +83,7 @@ export default function DeveloperPage() {
             <McpEndpoint title="Public Envoy card" url="https://mcp.askmyenvoy.com/mcp" />
             <p>
               Anyone&apos;s agent can reach someone&apos;s Envoy through their published public card, found by link, QR
-              code or handle. The agent reads the card and asks the Envoy for a meeting, choosing from the times the
+              code or handle. The agent reads the card and books a meeting through the Envoy, choosing from the times the
               Envoy offers. No account, app or Envoy of its own is needed. The agent gives the guest&apos;s name, email
               and time zone, and depending on the owner&apos;s settings the Envoy may ask the guest to sign in before
               it shares times.
@@ -120,7 +120,7 @@ export default function DeveloperPage() {
             <h2 className="explanation-article-heading">Where the flow starts</h2>
             <p>
               Coordination starts at the meeting trigger: the moment two people agree to meet, after an event, an intro
-              or a match. From there, an agent asks the Envoy for a time.
+              or a match. From there, an agent books a meeting through the Envoy.
             </p>
             <p>
               For platforms: if your product knows when two people agreed to meet, your agent can hand that over to

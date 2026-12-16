@@ -12,8 +12,8 @@ notes: |
     - Added cards for both new guides on `/guides`, and updated related links
     - Added both new URLs to the sitemap and updated lastmod
     - Reframed `/agent-to-agent-meeting-scheduling`: trading calendars is the wrong way; an Envoy in between is the right way, including through a public Envoy card
-    - Added a December 2026 milestone: other people's agents can ask your Envoy
-    - Added a third way in on the homepage: share a public Envoy card so other people's agents can ask your Envoy for a meeting
+    - Added a December 2026 milestone: other people's agents can book through your Envoy
+    - Added a third way in on the homepage: share a public Envoy card so other people's agents can book a meeting with you through your Envoy
     - Added a line near the top of `/how-it-works` linking to `/connect`
     - Added guide `/how-can-an-ai-agent-book-a-meeting-with-you`
     - Rewrote `/developer` around the two production MCP servers and added `/developer` to the footer

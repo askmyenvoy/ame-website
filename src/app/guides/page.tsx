@@ -82,7 +82,7 @@ const englishGuides = [
     href: '/how-can-an-ai-agent-book-a-meeting-with-you',
     title: "How can someone's AI agent book a meeting with you?",
     summary:
-      "How someone else's agent can ask your Envoy for a meeting through your public card, under your rules and without seeing your calendar.",
+      "How someone else's agent can book a meeting with you through your public Envoy card, under your rules and without seeing your calendar.",
   },
   {
     href: '/meeting-coordination',

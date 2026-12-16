@@ -101,9 +101,9 @@ const milestones: Milestone[] = [
   {
     period: 'December 2026',
     isoDate: '2026-12',
-    title: "Other people's agents can ask your Envoy",
+    title: "Other people's agents can book through your Envoy",
     paragraphs: [
-      "Owners could publish a public Envoy card and share it by link, QR code or handle. Someone else's agent could read the card and ask the Envoy for a meeting, under the owner's rules, without an Envoy of its own and without ever seeing the calendar.",
+      "Owners could publish a public Envoy card and share it by link, QR code or handle. Someone else's agent could read the card and book a meeting through the Envoy, under the owner's rules, without an Envoy of its own and without ever seeing the calendar.",
     ],
   },
 ];

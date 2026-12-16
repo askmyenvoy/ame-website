@@ -5,7 +5,7 @@ export const referenceArticle = {
   metaTitle: 'Ask My Envoy for developers and AI agents',
   headline: 'Built for agents',
   description:
-    "Two production MCP servers. Connect your own agent to your Envoy, or let any agent ask someone's Envoy for a meeting through their public card.",
+    "Two production MCP servers. Connect your own agent to your Envoy, or let any agent book a meeting through someone's public card.",
   canonical: explanationPages.developer.en.url,
   datePublished: '2026-09-26',
   dateModified: '2026-12-16',

@@ -10,7 +10,7 @@ const article = {
   headline: "How can someone's AI agent book a meeting with you?",
   seoTitle: "How Someone's AI Agent Can Book a Meeting With You",
   description:
-    "Share your public Envoy card. Other people's agents can ask your Envoy for a meeting, under your rules, without seeing your calendar.",
+    "Share your public Envoy card. Other people's agents can book a meeting with you through your Envoy, under your rules, without seeing your calendar.",
   canonical: 'https://askmyenvoy.com/how-can-an-ai-agent-book-a-meeting-with-you',
   datePublished: '2026-12-16',
   dateModified: '2026-12-16',
@@ -24,7 +24,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
     <GuideArticle config={article}>
       <p>
         <strong>Short answer:</strong> Publish your public Envoy card and share it by link, QR code or handle.
-        Someone else&apos;s agent can then read the card and ask your Envoy for a meeting. Your Envoy handles the
+        Someone else&apos;s agent can then read the card and book a meeting with you through your Envoy. Your Envoy handles the
         request under your rules, and the other agent never gets your calendar.
       </p>
       <p>
@@ -73,7 +73,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         the service works inside or holding its data.
       </p>
       <p>
-        Your Envoy does the same for meetings. Another person&apos;s agent asks your Envoy for a meeting. Your Envoy
+        Your Envoy does the same for meetings. Another person&apos;s agent books a meeting with you through your Envoy. Your Envoy
         handles the request under your rules. The other agent gets an answer from your Envoy, not your calendar.
       </p>
 
@@ -89,9 +89,9 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         <GuideCode>{'app.askmyenvoy.com/card/<handle>'}</GuideCode>. Put the link in your email signature, show the QR
         code at an event, or give someone your handle. You decide where the card shows up.
       </p>
-      <h3 className="explanation-article-subheading">The other agent asks your Envoy</h3>
+      <h3 className="explanation-article-subheading">The other agent books through your Envoy</h3>
       <p>
-        Someone else&apos;s agent can read your published card and ask your Envoy for a meeting. No account or app
+        Someone else&apos;s agent can read your published card and book a meeting with you through your Envoy. No account or app
         needed to reach your Envoy, and they don&apos;t need an Envoy of their own. Their agent shares their name, email
         and time zone, and depending on your settings, your Envoy may ask them to sign in before it shares times. From
         your side, the request goes to your Envoy rather than to your inbox or your calendar.
@@ -120,7 +120,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
 
       <h2 className="explanation-article-heading">Where your own agent fits</h2>
       <p>
-        A public card is about other people&apos;s agents asking your Envoy. Your own agent works from the other
+        A public card is about other people&apos;s agents booking a meeting with you through your Envoy. Your own agent works from the other
         direction: it connects to your own Envoy through <GuideLink href="/connect">Connect your agent</GuideLink>, at{' '}
         <GuideCode>https://connect.askmyenvoy.com/mcp</GuideCode>, and you sign in. Ask My Envoy connects through an MCP
         connector. Whether you can add one depends on the agent you use.
@@ -128,7 +128,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
       <p>Your agent doesn&apos;t need everyone&apos;s calendar. It needs your Envoy.</p>
       <p>
         The two directions meet at the Envoy. When your agent wants to meet someone, it asks your Envoy. When someone
-        else&apos;s agent wants to meet you, it asks your Envoy through your card. For how agents can agree a time with
+        else&apos;s agent wants to meet you, it books a meeting with you through your Envoy. For how agents can agree a time with
         each other, see{' '}
         <GuideLink href="/agent-to-agent-meeting-scheduling">
           Can AI agents schedule meetings with each other?
@@ -140,7 +140,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
       <h2 className="explanation-article-heading">Questions people ask</h2>
       <h3 className="explanation-article-subheading">Does the other person&apos;s agent need an Envoy?</h3>
       <p>
-        No. Someone else&apos;s agent can read your published card and ask your Envoy for a meeting. No account or app
+        No. Someone else&apos;s agent can read your published card and book a meeting with you through your Envoy. No account or app
         needed to reach your Envoy, and they don&apos;t need an Envoy of their own. Their agent shares their name, email
         and time zone, and depending on your settings, your Envoy may ask them to sign in before it shares times.
       </p>
@@ -150,7 +150,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
       <p>Anyone you share it with, by link, QR code or handle, and only after you publish it.</p>
       <h3 className="explanation-article-subheading">Is my public card the same as connecting my agent?</h3>
       <p>
-        No. Your card lets other people&apos;s agents ask your Envoy for a meeting.{' '}
+        No. Your card lets other people&apos;s agents book a meeting with you through your Envoy.{' '}
         <GuideLink href="/connect">Connect your agent</GuideLink> is how your own agent connects to your own Envoy.
       </p>
       <p>

@@ -26,8 +26,8 @@ export default function AgentToAgentMeetingSchedulingPage() {
       <p>
         <strong>Short answer:</strong> Technically, yes, if you give each other&apos;s agents access to your calendars.
         That&apos;s the wrong way: every agent you deal with ends up holding a calendar. The right way is an Envoy in
-        between. Your agent asks your Envoy, and someone else&apos;s agent asks your Envoy through your public Envoy
-        card. The Envoy works like an API between two calendars: it answers with times, under your rules, and never
+        between. Your agent asks your Envoy, and someone else&apos;s agent books a meeting with you through your public
+        Envoy card. The Envoy works like an API between two calendars: it answers with times, under your rules, and never
         hands the calendar over.
       </p>
       <p>
@@ -163,8 +163,8 @@ export default function AgentToAgentMeetingSchedulingPage() {
 
       <h2 className="explanation-article-heading">The other way round</h2>
       <p>
-        Share your public Envoy card by link, QR code or handle. Someone else&apos;s agent can read it and ask your
-        Envoy for a meeting, under your rules. They don&apos;t need an Envoy of their own.
+        Share your public Envoy card by link, QR code or handle. Someone else&apos;s agent can read it and book a
+        meeting with you through your Envoy, under your rules. They don&apos;t need an Envoy of their own.
       </p>
 
       <h2 className="explanation-article-heading">How to decide</h2>
