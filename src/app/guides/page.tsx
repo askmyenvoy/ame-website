@@ -79,6 +79,12 @@ const englishGuides = [
       'Yes, if they trade calendars. The better way is an Envoy between the two calendars.',
   },
   {
+    href: '/how-can-an-ai-agent-book-a-meeting-with-you',
+    title: "How can someone's AI agent book a meeting with you?",
+    summary:
+      "How someone else's agent can ask your Envoy for a meeting through your public card, under your rules and without seeing your calendar.",
+  },
+  {
     href: '/meeting-coordination',
     title: meetingArticle.headline,
     summary:

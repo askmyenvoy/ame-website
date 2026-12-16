@@ -40,6 +40,7 @@ const guideArticles: Array<{ path: string; lastModified: string }> = [
   { path: '/google-calendar-mcp-for-scheduling', lastModified: '2026-12-06' },
   { path: '/can-claude-send-calendar-invites', lastModified: '2026-12-16' },
   { path: '/agent-to-agent-meeting-scheduling', lastModified: '2026-12-16' },
+  { path: '/how-can-an-ai-agent-book-a-meeting-with-you', lastModified: '2026-12-16' },
 ];
 
 const pages = [

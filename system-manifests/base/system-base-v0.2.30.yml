@@ -15,6 +15,8 @@ notes: |
     - Added a December 2026 milestone: other people's agents can ask your Envoy
     - Added a third way in on the homepage: share a public Envoy card so other people's agents can ask your Envoy for a meeting
     - Added a line near the top of `/how-it-works` linking to `/connect`
+    - Added guide `/how-can-an-ai-agent-book-a-meeting-with-you`
+    - Rewrote `/developer` around the two production MCP servers and added `/developer` to the footer
 
   Release Notes 0.2.29
     - Added og:url on About, Guides, Milestones, and Getting started
