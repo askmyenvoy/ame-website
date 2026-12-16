@@ -11,7 +11,7 @@ const article = {
   headline: 'Can AI agents schedule meetings with each other?',
   seoTitle: 'Can AI agents schedule meetings with each other? | Ask My Envoy',
   description:
-    'Yes, if they trade calendars. The better way: an Envoy acts as the API between two calendars, so agents agree a time under your rules.',
+    'Yes, if they trade calendars. The better way: an Envoy, a smart API between two calendars, so agents agree a time under your rules.',
   canonical: 'https://askmyenvoy.com/agent-to-agent-meeting-scheduling',
   datePublished: '2026-12-16',
   dateModified: '2026-12-16',
@@ -27,8 +27,13 @@ export default function AgentToAgentMeetingSchedulingPage() {
         <strong>Short answer:</strong> Technically, yes, if you give each other&apos;s agents access to your calendars.
         That&apos;s the wrong way: every agent you deal with ends up holding a calendar. The right way is an Envoy in
         between. Your agent asks your Envoy, and someone else&apos;s agent books a meeting with you through your public
-        Envoy card. The Envoy works like an API between two calendars: it answers with times, under your rules, and never
-        hands the calendar over.
+        Envoy card. Your Envoy is an agentic layer between calendars: a smart API, made of an AI agent and MCP servers,
+        that answers for you under your rules.
+      </p>
+      <p>
+        Think of it as a smart API between two calendars. It isn&apos;t a plain endpoint. It&apos;s an AI agent with its
+        own MCP servers that understands the request, checks who&apos;s asking, and books only what your rules allow.
+        Neither calendar is ever shared.
       </p>
       <p>
         Below is why two agents shouldn&apos;t trade calendars, what agents need in order to schedule with other

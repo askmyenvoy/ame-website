@@ -84,9 +84,10 @@ export default function DeveloperPage() {
             <p>
               Anyone&apos;s agent can reach someone&apos;s Envoy through their published public card, found by link, QR
               code or handle. The agent reads the card and books a meeting through the Envoy, choosing from the times the
-              Envoy offers. No account, app or Envoy of its own is needed. The agent gives the guest&apos;s name, email
-              and time zone, and depending on the owner&apos;s settings the Envoy may ask the guest to sign in before
-              it shares times.
+              Envoy offers. Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach the
+              owner&apos;s. But the owner&apos;s calendar sits behind their trust layer, which first asks who&apos;s
+              asking. Depending on the owner&apos;s settings, that means signing in to confirm who they are. If they
+              aren&apos;t on the owner&apos;s trusted list yet, they send a request, and the owner decides.
             </p>
             <p>
               Tools: <code className="font-mono text-[0.92em]">ame_public_guide</code>,{' '}
@@ -104,8 +105,11 @@ export default function DeveloperPage() {
             <h2 className="explanation-article-heading">Why an Envoy, not a calendar connection</h2>
             <p>
               Two agents can agree a time if you hand them each other&apos;s calendars. That&apos;s the wrong way: every
-              agent you deal with ends up holding a calendar. The Envoy is the API between two calendars. It checks
-              availability, handles time zones and books, and the calendar never leaves it.
+              agent you deal with ends up holding a calendar. Your Envoy is an agentic layer between calendars: a smart
+              API, made of an AI agent and MCP servers, that answers for you under your rules. Think of it as a smart
+              API between two calendars. It isn&apos;t a plain endpoint. It&apos;s an AI agent with its own MCP servers
+              that understands the request, checks who&apos;s asking, and books only what your rules allow. Neither
+              calendar is ever shared.
             </p>
             <ul className="list-disc space-y-2 pl-5">
               <li>
