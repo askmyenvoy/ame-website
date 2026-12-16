@@ -2,13 +2,13 @@ import { explanationPages } from '@/lib/explanation-pages';
 import type { ReferenceArticleConfig } from '@/lib/reference-article';
 
 export const referenceArticle = {
-  metaTitle: 'Meeting Coordination vs Meeting Scheduling: What’s the Difference?',
-  headline: 'Meeting coordination vs meeting scheduling: what’s the difference?',
+  metaTitle: 'What is meeting coordination? Meaning and how it differs from scheduling',
+  headline: 'What is meeting coordination? Meaning and how it differs from scheduling',
   description:
-    'Meeting coordination is the workflow that turns the intention to meet into a confirmed meeting. Meeting scheduling is its final step, not the whole workflow.',
+    "What is meeting coordination? It's the work that turns an intention to meet into a confirmed meeting. Scheduling is only its last step.",
   canonical: explanationPages.meetingCoordination.en.url,
   datePublished: '2026-09-02',
-  dateModified: '2026-09-23',
+  dateModified: '2026-12-16',
   language: 'en',
   hreflang: { page: 'meetingCoordination', locale: 'en' },
 } satisfies ReferenceArticleConfig;

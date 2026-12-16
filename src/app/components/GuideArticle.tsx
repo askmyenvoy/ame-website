@@ -131,8 +131,10 @@ export function GuideCode({ children }: { children: string }) {
 
 export function GuideSources({
   items,
+  checked = 'December 3, 2026',
 }: {
   items: Array<{ label: string; href: string }>;
+  checked?: string;
 }) {
   return (
     <>
@@ -144,7 +146,7 @@ export function GuideSources({
           </li>
         ))}
       </ul>
-      <p>Sources checked December 3, 2026.</p>
+      <p>Sources checked {checked}.</p>
     </>
   );
 }

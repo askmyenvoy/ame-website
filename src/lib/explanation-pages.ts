@@ -38,8 +38,6 @@ export const explanationPages = {
 export type BilingualExplanationPageKey = 'meetingCoordination' | 'costOfMeetingCoordination';
 
 export const explanationPagePaths = [
-  explanationPages.meetingCoordination.en.path,
-  explanationPages.meetingCoordination.fr.path,
   explanationPages.costOfMeetingCoordination.en.path,
   explanationPages.costOfMeetingCoordination.fr.path,
   explanationPages.bookingLinksAndMeetingCoordination.en.path,
