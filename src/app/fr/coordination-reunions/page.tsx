@@ -36,6 +36,31 @@ export default function CoordinationReunionsPage() {
               peu près quand. Elle se termine lorsque le créneau est trouvé, accepté et inscrit
               dans les agendas.
             </p>
+
+            <h2 className="section-subheading text-ink-primary pt-4">
+              Coordonner, est-ce la même chose que planifier ?
+            </h2>
+            <p>
+              Pas tout à fait. Planifier, c&apos;est choisir un créneau parmi des disponibilités déjà
+              connues. Coordonner, c&apos;est tout ce qui permet d&apos;y arriver : savoir qui doit
+              participer, demander des disponibilités qui ne sont pas visibles, gérer un refus ou un
+              changement, puis confirmer avec chacun. La planification est la dernière étape de la
+              coordination.
+            </p>
+
+            <h2 className="section-subheading text-ink-primary pt-4">
+              Quelle différence entre un outil de planification et une plateforme de coordination ?
+            </h2>
+            <p>
+              Un outil de planification fonctionne une fois les règles posées : il affiche des
+              disponibilités que vous avez déjà définies et laisse l&apos;autre personne choisir un
+              créneau. Une plateforme de coordination gère ce qui vient avant, quand les règles ne
+              sont pas encore connues. Elle sollicite chaque personne selon ses propres conditions,
+              s&apos;adapte quand une option tombe, et ne réserve le créneau qu&apos;ensuite. Ask My
+              Envoy est une couche de coordination : votre agent demande à votre Envoy, et votre
+              Envoy coordonne avec chaque personne via son Trust Center.
+            </p>
+
             <p>
               Entre les deux, quelqu&apos;un doit consulter les disponibilités, demander celles des
               autres participants, comparer les contraintes, proposer des horaires, attendre les

@@ -200,6 +200,9 @@ export default function Home() {
 
           <div className="mt-12 text-center text-body text-copy-primary md:mt-14">
             <p>Or use your Envoy directly in the app. Same Envoy, same rules.</p>
+            <p className="mt-5">
+              Share your public Envoy card so other people&apos;s agents can book a meeting with you through your Envoy.
+            </p>
             <LoginButton
               variant="text"
               className="mt-2 p-0 text-action-primary underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-action-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-soft"

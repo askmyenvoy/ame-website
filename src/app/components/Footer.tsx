@@ -53,6 +53,9 @@ export default function Footer({ versionLabel }: FooterProps) {
                 <Link href="/guides" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
                   Guides
                 </Link>
+                <Link href="/developer" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
+                  Developer
+                </Link>
               </div>
               <div className="flex flex-col items-end text-right">
                 <a

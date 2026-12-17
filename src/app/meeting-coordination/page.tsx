@@ -296,9 +296,34 @@ export default function MeetingCoordinationPage() {
             <h1 className="explanation-article-title text-ink-primary">
               {referenceArticle.headline}
             </h1>
-            <p className="italic text-copy-muted">{referenceArticle.description}</p>
+            <p className="italic text-copy-muted">
+              Meeting coordination is the workflow that turns the intention to meet into a confirmed
+              meeting. Meeting scheduling is its final step, not the whole workflow.
+            </p>
 
             <h2 className="explanation-article-heading explanation-article-heading--first">
+              Is coordinating the same as scheduling?
+            </h2>
+            <p>
+              Not quite. Scheduling is picking a time from availability that is already known.
+              Coordinating is everything that gets you there: working out who needs to be in the
+              meeting, asking for availability that isn&apos;t visible, handling a &ldquo;no&rdquo; or a
+              change, and confirming with everyone. Scheduling is the last step of coordination.
+            </p>
+
+            <h2 className="explanation-article-heading">
+              What is the difference between a scheduling tool and a coordination platform?
+            </h2>
+            <p>
+              A scheduling tool works once the rules are set: it shows availability you have already
+              defined and lets someone pick a slot. A coordination platform handles the part before
+              that, when the rules aren&apos;t known yet. It asks each person on their own terms, adapts
+              when an option falls through, and only then books the time. Ask My Envoy is a
+              coordination layer: your agent asks your Envoy, and your Envoy coordinates with each
+              person through their Trust Center.
+            </p>
+
+            <h2 className="explanation-article-heading">
               Meeting coordination is about managing the unknown
             </h2>
             <p>

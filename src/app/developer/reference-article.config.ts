@@ -2,13 +2,13 @@ import { explanationPages } from '@/lib/explanation-pages';
 import type { ReferenceArticleConfig } from '@/lib/reference-article';
 
 export const referenceArticle = {
-  metaTitle: 'Meeting coordination for the agentic web',
-  headline: 'Meeting coordination for the agentic web',
+  metaTitle: 'Ask My Envoy for developers and AI agents',
+  headline: 'Built for agents',
   description:
-    'Ask My Envoy is building meeting coordination for the agentic web, using MCP and A2A to let generalist AI agents work with specialized meeting-coordination agents.',
+    "Two production MCP servers. Connect your own agent to your Envoy, or let any agent book a meeting through someone's public card.",
   canonical: explanationPages.developer.en.url,
   datePublished: '2026-09-26',
-  dateModified: '2026-09-26',
+  dateModified: '2026-12-16',
   language: 'en',
   imageAlt:
     "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",

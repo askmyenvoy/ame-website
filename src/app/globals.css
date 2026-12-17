@@ -207,6 +207,10 @@
     @apply pt-4 border-t-0;
   }
 
+  .explanation-article-subheading {
+    @apply text-[17px] md:text-[19px] font-semibold leading-snug text-ink-primary;
+  }
+
   .item-heading {
     @apply text-[20px] md:text-[24px] font-semibold leading-[1.2];
   }

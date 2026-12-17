@@ -27,7 +27,7 @@ const staticPages: Array<{ path: string; lastModified: string }> = [
   { path: '/pricing', lastModified: '2026-12-06' },
   { path: '/getting-started', lastModified: '2026-09-03' },
   { path: '/about', lastModified: '2026-09-03' },
-  { path: '/guides', lastModified: '2026-12-06' },
+  { path: '/guides', lastModified: '2026-12-16' },
   { path: '/milestones', lastModified: '2026-12-06' },
   { path: '/privacy', lastModified: '2026-08-30' },
   { path: '/terms', lastModified: '2026-10-19' },
@@ -38,6 +38,9 @@ const guideArticles: Array<{ path: string; lastModified: string }> = [
   { path: '/can-chatgpt-schedule-meetings', lastModified: '2026-12-06' },
   { path: '/chatgpt-google-calendar-safety', lastModified: '2026-12-06' },
   { path: '/google-calendar-mcp-for-scheduling', lastModified: '2026-12-06' },
+  { path: '/can-claude-send-calendar-invites', lastModified: '2026-12-16' },
+  { path: '/agent-to-agent-meeting-scheduling', lastModified: '2026-12-16' },
+  { path: '/how-can-an-ai-agent-book-a-meeting-with-you', lastModified: '2026-12-16' },
 ];
 
 const pages = [

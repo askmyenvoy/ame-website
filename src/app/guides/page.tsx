@@ -31,6 +31,13 @@ export const metadata: Metadata = {
       },
     ],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Guides | Ask My Envoy',
+    description:
+      "Plain answers about AI agents and calendars: what's safe to connect, what an agent can schedule, and how to coordinate meetings without sharing your calendar.",
+    images: ['/og-card.png'],
+  },
   robots: 'index, follow',
 };
 
@@ -61,9 +68,27 @@ const englishGuides = [
     summary: "Why calendar access alone doesn't coordinate a meeting with other people.",
   },
   {
+    href: '/can-claude-send-calendar-invites',
+    title: 'Can Claude send calendar invites?',
+    summary: 'What works for your own calendar, and what agreeing a time with others takes.',
+  },
+  {
+    href: '/agent-to-agent-meeting-scheduling',
+    title: 'Can AI agents schedule meetings with each other?',
+    summary:
+      'Yes, if they trade calendars. The better way is an Envoy between the two calendars.',
+  },
+  {
+    href: '/how-can-an-ai-agent-book-a-meeting-with-you',
+    title: "How can someone's AI agent book a meeting with you?",
+    summary:
+      "How someone else's agent can book a meeting with you through your public Envoy card, under your rules and without seeing your calendar.",
+  },
+  {
     href: '/meeting-coordination',
     title: meetingArticle.headline,
-    summary: firstSentence(meetingArticle.description),
+    summary:
+      'Meeting coordination is the workflow that turns the intention to meet into a confirmed meeting.',
   },
   {
     href: '/cost-of-meeting-coordination',
@@ -81,7 +106,8 @@ const frenchGuides = [
   {
     href: '/fr/coordination-reunions',
     title: meetingArticleFr.headline,
-    summary: firstSentence(meetingArticleFr.description),
+    summary:
+      'Organiser une réunion avec des clients ou partenaires demande encore des emails, des relances et des échanges de disponibilités.',
   },
   {
     href: '/fr/cout-coordination-reunions',

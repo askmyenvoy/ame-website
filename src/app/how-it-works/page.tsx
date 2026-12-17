@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import Button from '../components/Button';
 
 export const metadata: Metadata = {
@@ -42,6 +43,12 @@ export default function HowItWorksPage() {
 
             <p className="text-lead text-center text-copy-muted max-w-3xl">
               No need to annoy everyone asking if they&apos;re available next Tuesday.
+            </p>
+            <p className="text-body text-center text-copy-primary">
+              Prefer to ask your agent?{' '}
+              <Link href="/connect" className="font-semibold text-action-primary hover:underline">
+                Connect your agent
+              </Link>.
             </p>
           </div>
         </div>
