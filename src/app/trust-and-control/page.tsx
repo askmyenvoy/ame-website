@@ -29,20 +29,20 @@ export default function TrustAndControlPage() {
     <div>
       <section className="band-dark">
         <div className="shell py-16 md:py-20">
-          <p className="text-sm text-on-dark-muted">Product / Trust &amp; Control</p>
+          <p className="text-label text-on-dark-muted">Product / Trust &amp; Control</p>
           <p className="eyebrow mt-4 text-on-dark-muted">Trust &amp; Control</p>
-          <h1 className="display-l mt-4 max-w-4xl text-white">An Envoy should never know more than it needs to.</h1>
-          <p className="mt-5 max-w-3xl text-lg text-on-dark-muted">
+          <h1 className="text-page mt-4 max-w-4xl text-white">An Envoy should never know more than it needs to.</h1>
+          <p className="mt-5 max-w-3xl text-body text-on-dark-muted">
             You control who gets access to your calendar and what they can do with it. Your own Envoy may need broader access to work for you. Someone else&apos;s Envoy only needs what&apos;s necessary to coordinate with you.
           </p>
-          <p className="mt-6 text-sm text-on-dark-muted">Who&apos;s asking · Your trusted list · Your rules</p>
+          <p className="mt-6 text-label text-on-dark-muted">Who&apos;s asking · Your trusted list · Your rules</p>
         </div>
       </section>
 
       <section className="bg-white">
         <div className="shell py-16">
-          <h2 className="h2-layer text-ink-primary">Who&apos;s asking comes first.</h2>
-          <p className="mt-4 max-w-3xl text-lg text-copy-primary">
+          <h2 className="text-section text-ink-primary">Who&apos;s asking comes first.</h2>
+          <p className="mt-4 max-w-3xl text-body text-copy-primary">
             Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. But your trust layer first asks who&apos;s asking. Depending on your settings, that means signing in to confirm who they are. If they aren&apos;t on your trusted list yet, they send a request, and you decide.
           </p>
           <ol className="mt-8 grid gap-4 md:grid-cols-3">
@@ -55,26 +55,26 @@ export default function TrustAndControlPage() {
 
       <section className="band-paper">
         <div className="shell py-16">
-          <h2 className="h2-layer text-center text-ink-primary">What each Envoy can access</h2>
+          <h2 className="text-section text-center text-ink-primary">What each Envoy can access</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             <article className="card-light">
-              <p className="font-mono text-xs text-copy-primary">free / busy only</p>
-              <h3 className="mt-3 font-display text-xl text-ink-primary">If someone else&apos;s Envoy needs your availability</h3>
+              <p className="font-mono text-label text-copy-primary">free / busy only</p>
+              <h3 className="mt-3 font-display text-card text-ink-primary">If someone else&apos;s Envoy needs your availability</h3>
               <p className="mt-3 text-copy-primary">It can only access whether you are free or busy during the requested period. It cannot read your meeting titles, participants, descriptions, locations or any other event details in your calendar.</p>
             </article>
             <article className="card-featured">
-              <p className="font-mono text-xs text-ink-primary">full details, for you</p>
-              <h3 className="mt-3 font-display text-xl text-ink-primary">If it&apos;s your own Envoy</h3>
+              <p className="font-mono text-label text-ink-primary">full details, for you</p>
+              <h3 className="mt-3 font-display text-card text-ink-primary">If it&apos;s your own Envoy</h3>
               <p className="mt-3 text-copy-primary">It can access the full details of your calendar, including meeting titles, participants, descriptions and other information it needs to manage your meetings on your behalf.</p>
             </article>
           </div>
-          <p className="mt-8 text-center text-lg text-copy-primary">In both cases, you decide who gets access and what they&apos;re allowed to do.</p>
+          <p className="mt-8 text-center text-body text-copy-primary">In both cases, you decide who gets access and what they&apos;re allowed to do.</p>
         </div>
       </section>
 
       <section className="bg-white">
         <div className="shell space-y-8 py-16">
-          <h2 className="h2-layer text-ink-primary">Your network, your list</h2>
+          <h2 className="text-section text-ink-primary">Your network, your list</h2>
           {[
             [Users, 'Your network is a list you control.', 'Connections run one way or both ways.'],
             [KeyRound, 'Nobody books you without your permission.', 'Your Trust Center decides who can reach your Envoy and what they may do.'],
@@ -86,7 +86,7 @@ export default function TrustAndControlPage() {
               <div key={String(title)} className="flex gap-4">
                 <Glyph className="h-10 w-10 shrink-0 text-action-primary" aria-hidden="true" />
                 <div>
-                  <h3 className="font-display text-xl text-ink-primary">{title as string}</h3>
+                  <h3 className="font-display text-card text-ink-primary">{title as string}</h3>
                   <p className="mt-1 text-copy-primary">{line as string}</p>
                 </div>
               </div>

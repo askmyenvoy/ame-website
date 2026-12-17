@@ -13,7 +13,7 @@ export default function ArticleProductCard({
   return (
     <section className="shell py-12">
       <div className="card-dark">
-        <p className="font-display text-2xl text-white">
+        <p className="font-display text-card text-white">
           {french ? 'La couche agentique entre les agendas.' : 'The agentic layer between calendars.'}
         </p>
         <p className="mt-2 text-on-dark-muted">
@@ -23,7 +23,7 @@ export default function ArticleProductCard({
         </p>
         <div className="mt-4 flex flex-col gap-3 sm:flex-row">
           <LoginButton className="!h-10 !rounded-xl">Get my Envoy</LoginButton>
-          <Link href={french ? '/' : secondaryHref} className="btn-secondary-dark !h-10">
+          <Link href={french ? '/' : secondaryHref} className="btn-secondary-dark text-label !h-10">
             {french ? 'Découvrir Ask My Envoy' : secondaryLabel}
           </Link>
         </div>

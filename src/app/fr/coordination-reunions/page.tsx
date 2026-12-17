@@ -20,7 +20,7 @@ export default function CoordinationReunionsPage() {
       <section className="section-standard bg-surface-soft">
         <div className="container-4xl">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
-            <h2 className="section-subheading text-ink-primary">TL;DR</h2>
+            <h2 className="text-card text-ink-primary">TL;DR</h2>
             <p className="text-copy-muted">
               La coordination de réunions désigne tout le travail nécessaire entre le moment où
               l&apos;on décide qu&apos;une réunion doit avoir lieu et celui où elle est
@@ -30,7 +30,7 @@ export default function CoordinationReunionsPage() {
               manuel, en particulier lorsque la réunion implique plusieurs entreprises.
             </p>
 
-            <h1 className="section-subheading text-ink-primary">{referenceArticle.headline}</h1>
+            <h1 className="text-card text-ink-primary">{referenceArticle.headline}</h1>
             <p>
               La coordination de réunions est le travail qui consiste à faire passer une réunion de
               l&apos;intention à une date effectivement acceptée par tous les participants. Elle
@@ -39,7 +39,7 @@ export default function CoordinationReunionsPage() {
               dans les agendas.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Coordonner, est-ce la même chose que planifier ?
             </h2>
             <p>
@@ -50,7 +50,7 @@ export default function CoordinationReunionsPage() {
               coordination.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Quelle différence entre un outil de planification et une plateforme de coordination ?
             </h2>
             <p>
@@ -76,7 +76,7 @@ export default function CoordinationReunionsPage() {
               d&apos;une entreprise, ce processus redevient largement manuel.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Nous coordonnons encore les réunions comme à l&apos;époque des agendas papier
             </h2>
             <p>
@@ -95,7 +95,7 @@ export default function CoordinationReunionsPage() {
               manuellement par email, messagerie ou téléphone.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               La disponibilité existe déjà dans les agendas
             </h2>
             <p>
@@ -116,7 +116,7 @@ export default function CoordinationReunionsPage() {
               directement pour faire avancer la réunion.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               La coordination devient un processus asynchrone
             </h2>
             <p>
@@ -138,7 +138,7 @@ export default function CoordinationReunionsPage() {
               agendas et plusieurs moments dans le temps.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Calendly résout un autre problème
             </h2>
             <p>
@@ -160,7 +160,7 @@ export default function CoordinationReunionsPage() {
               réellement avoir lieu.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Demandez à votre Envoy de s&apos;en occuper
             </h2>
             <p>

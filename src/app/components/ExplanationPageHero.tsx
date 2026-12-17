@@ -15,12 +15,12 @@ export default function ExplanationPageHero({
   return (
     <section className="band-dark">
       <div className="shell flex items-center justify-between gap-4 py-8">
-        <p className="text-sm text-on-dark-muted">
+        <p className="text-label text-on-dark-muted">
           <Link href="/guides" className="hover:text-white">Guides</Link>
           {french ? ' / En français' : ''}
         </p>
         {alternateLanguageHref && alternateLanguageLabel ? (
-          <Link href={alternateLanguageHref} replace className="text-sm text-on-dark-muted hover:text-white">
+          <Link href={alternateLanguageHref} replace className="text-label text-on-dark-muted hover:text-white">
             {alternateLanguageLabel}
           </Link>
         ) : null}

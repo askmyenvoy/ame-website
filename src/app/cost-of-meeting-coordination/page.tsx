@@ -19,7 +19,7 @@ export default function CostOfMeetingCoordinationPage() {
       <section className="section-standard bg-surface-soft">
         <div className="container-4xl">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
-            <h2 className="section-subheading text-ink-primary">TL;DR</h2>
+            <h2 className="text-card text-ink-primary">TL;DR</h2>
             <p className="text-copy-muted">
               Meeting coordination feels cheap because the work is fragmented across many
               people and spread over hours or days. Digital calendars made scheduling easier to
@@ -28,7 +28,7 @@ export default function CostOfMeetingCoordinationPage() {
               agent handle the coordination. The value is not that the old process becomes slightly
               faster. It is that much of the process no longer needs to involve people at all.
             </p>
-            <h1 className="section-subheading text-ink-primary pt-4">{referenceArticle.headline}</h1>
+            <h1 className="text-card text-ink-primary pt-4">{referenceArticle.headline}</h1>
 
             <p>
               Planning a meeting with people outside your organization usually starts with a simple
@@ -47,7 +47,7 @@ export default function CostOfMeetingCoordinationPage() {
               The organizer sees the few minutes spent sending messages, while each participant sees the few minutes spent answering them. Nobody naturally sees the total amount of work required to make the meeting happen.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               We got used to doing the assistant&apos;s job ourselves
             </h2>
             <p>
@@ -76,7 +76,7 @@ export default function CostOfMeetingCoordinationPage() {
               to perform fragments of that work themselves.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               The real cost is bigger than the minutes spent
             </h2>
             <p>
@@ -102,7 +102,7 @@ export default function CostOfMeetingCoordinationPage() {
               everyone waits for the meeting to happen.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Taking digitization one step further
             </h2>
             <p>

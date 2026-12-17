@@ -273,7 +273,7 @@ function CoordinationNestedLayersDiagram({
       </svg>
       <figcaption
         id={captionId}
-        className="max-w-md text-center text-sm font-semibold text-ink-primary"
+        className="max-w-md text-center text-label font-semibold text-ink-primary"
       >
         {figureCaption}
       </figcaption>
@@ -294,7 +294,7 @@ export default function MeetingCoordinationPage() {
       <section className="section-standard bg-surface-soft">
         <div className="container-4xl">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
-            <h1 className="explanation-article-title text-ink-primary">
+            <h1 className="text-page text-ink-primary">
               {referenceArticle.headline}
             </h1>
             <p className="italic text-copy-muted">
@@ -302,7 +302,7 @@ export default function MeetingCoordinationPage() {
               meeting. Meeting scheduling is its final step, not the whole workflow.
             </p>
 
-            <h2 className="explanation-article-heading explanation-article-heading--first">
+            <h2 className="text-section text-section">
               Is coordinating the same as scheduling?
             </h2>
             <p>
@@ -312,7 +312,7 @@ export default function MeetingCoordinationPage() {
               change, and confirming with everyone. Scheduling is the last step of coordination.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               What is the difference between a scheduling tool and a coordination platform?
             </h2>
             <p>
@@ -324,7 +324,7 @@ export default function MeetingCoordinationPage() {
               person through their Trust Center.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Meeting coordination is about managing the unknown
             </h2>
             <p>
@@ -366,7 +366,7 @@ export default function MeetingCoordinationPage() {
               organizational boundaries and the structure has to be discovered along the way.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Processes can be automated. Workflows have to be coordinated.
             </h2>
             <p>
@@ -402,7 +402,7 @@ export default function MeetingCoordinationPage() {
               figureCaption="The relationship between meeting coordination, meeting scheduling and calendar data"
             />
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Different tools operate at different levels of the workflow
             </h2>
             <p>
@@ -466,7 +466,7 @@ export default function MeetingCoordinationPage() {
               }}
             />
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Why meeting coordination remained manual
             </h2>
             <p>

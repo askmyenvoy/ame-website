@@ -121,8 +121,8 @@ export default function GuidesPage() {
       <section className="band-dark">
         <div className="shell py-16 text-center">
           <p className="eyebrow text-on-dark-muted">Guides</p>
-          <h1 className="display-l mt-4 text-white">Guides</h1>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-on-dark-muted">
+          <h1 className="text-page mt-4 text-white">Guides</h1>
+          <p className="mx-auto mt-4 max-w-2xl text-body text-on-dark-muted">
             Plain answers about AI agents, calendars and coordinating meetings with other people.
           </p>
         </div>
@@ -133,7 +133,7 @@ export default function GuidesPage() {
           <div className="grid gap-6 md:grid-cols-2">
             {englishGuides.slice(5, 7).map((guide) => (
               <Link key={guide.href} href={guide.href} className="card-light block">
-                <h2 className="font-display text-2xl text-ink-primary">{guide.title}</h2>
+                <h2 className="font-display text-card text-ink-primary">{guide.title}</h2>
                 <p className="mt-3 text-copy-primary">{guide.summary}</p>
                 <p className="mt-4 font-semibold text-action-primary">Read →</p>
               </Link>
@@ -142,17 +142,17 @@ export default function GuidesPage() {
           <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {[...englishGuides.slice(0, 5), ...englishGuides.slice(7)].map((guide) => (
               <Link key={guide.href} href={guide.href} className="card-light block">
-                <h2 className="font-display text-xl text-ink-primary">{guide.title}</h2>
+                <h2 className="font-display text-card text-ink-primary">{guide.title}</h2>
                 <p className="mt-3 text-copy-primary">{guide.summary}</p>
                 <p className="mt-4 font-semibold text-action-primary">Read →</p>
               </Link>
             ))}
           </div>
-          <h2 id="fr" className="section-heading mt-16 text-ink-primary">En français</h2>
+          <h2 id="fr" className="text-section mt-16 text-ink-primary">En français</h2>
           <div className="mt-6 grid gap-6 md:grid-cols-2">
             {frenchGuides.map((guide) => (
               <Link key={guide.href} href={guide.href} hrefLang="fr" lang="fr" className="card-light block">
-                <h3 className="font-display text-xl text-ink-primary">{guide.title}</h3>
+                <h3 className="font-display text-card text-ink-primary">{guide.title}</h3>
                 <p className="mt-3 text-copy-primary">{guide.summary}</p>
               </Link>
             ))}

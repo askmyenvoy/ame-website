@@ -40,11 +40,11 @@ export const metadata: Metadata = {
 function McpEndpoint({ title, url }: { title: string; url: string }) {
   return (
     <figure className="overflow-hidden rounded-xl border border-line-default bg-surface-base">
-      <figcaption className="border-b border-line-default bg-surface-soft px-4 py-2 text-meta font-semibold text-ink-primary">
+      <figcaption className="border-b border-line-default bg-surface-soft px-4 py-2 text-label font-semibold text-ink-primary">
         {title}
       </figcaption>
       <pre className="overflow-x-auto px-4 py-4">
-        <code className="font-mono text-sm text-ink-primary">{url}</code>
+        <code className="font-mono text-label text-ink-primary">{url}</code>
       </pre>
     </figure>
   );
@@ -58,18 +58,18 @@ export default function DeveloperPage() {
       <section className="section-standard">
         <div className="container-4xl">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
-            <h1 className="explanation-article-title text-ink-primary">{referenceArticle.headline}</h1>
+            <h1 className="text-page text-ink-primary">{referenceArticle.headline}</h1>
             <p>
               Ask My Envoy is the trusted coordination layer between your agent and your network. Agents don&apos;t get
               calendars. They ask an Envoy, and the Envoy answers under its owner&apos;s rules.
             </p>
 
-            <h2 className="explanation-article-heading explanation-article-heading--first">
+            <h2 className="text-section text-section">
               Two MCP servers, two directions
             </h2>
             <p>Both run in production and are listed in the official MCP Registry.</p>
 
-            <h3 className="explanation-article-subheading">Connect your agent</h3>
+            <h3 className="text-card">Connect your agent</h3>
             <McpEndpoint title="Connect your agent" url="https://connect.askmyenvoy.com/mcp" />
             <p>
               Your own agent talks to your own Envoy. You sign in and choose what it may do. It can ask your Envoy to
@@ -79,7 +79,7 @@ export default function DeveloperPage() {
               <Button href="/connect">Connect your agent</Button>
             </div>
 
-            <h3 className="explanation-article-subheading">Public Envoy card</h3>
+            <h3 className="text-card">Public Envoy card</h3>
             <McpEndpoint title="Public Envoy card" url="https://mcp.askmyenvoy.com/mcp" />
             <p>
               Anyone&apos;s agent can reach someone&apos;s Envoy through their published public card, found by link, QR
@@ -90,9 +90,9 @@ export default function DeveloperPage() {
               aren&apos;t on the owner&apos;s trusted list yet, they send a request, and the owner decides.
             </p>
             <p>
-              Tools: <code className="font-mono text-[0.92em]">ame_public_guide</code>,{' '}
-              <code className="font-mono text-[0.92em]">ame_public_card_get</code>,{' '}
-              <code className="font-mono text-[0.92em]">ame_public_say</code>.
+              Tools: <code className="font-mono text-label">ame_public_guide</code>,{' '}
+              <code className="font-mono text-label">ame_public_card_get</code>,{' '}
+              <code className="font-mono text-label">ame_public_say</code>.
             </p>
             <p>
               This server is for reaching other people&apos;s Envoys. To connect your own agent to your own Envoy, use{' '}
@@ -102,7 +102,7 @@ export default function DeveloperPage() {
               .
             </p>
 
-            <h2 className="explanation-article-heading">Why an Envoy, not a calendar connection</h2>
+            <h2 className="text-section">Why an Envoy, not a calendar connection</h2>
             <p>
               Two agents can agree a time if you hand them each other&apos;s calendars. That&apos;s the wrong way: every
               agent you deal with ends up holding a calendar. Your Envoy is an agentic layer between calendars: a smart
@@ -121,7 +121,7 @@ export default function DeveloperPage() {
               <li>Connect once to your Envoy instead of to every app and agent that wants your time.</li>
             </ul>
 
-            <h2 className="explanation-article-heading">Where the flow starts</h2>
+            <h2 className="text-section">Where the flow starts</h2>
             <p>
               Coordination starts at the meeting trigger: the moment two people agree to meet, after an event, an intro
               or a match. From there, an agent books a meeting through the Envoy.

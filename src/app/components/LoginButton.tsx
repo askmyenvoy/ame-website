@@ -31,8 +31,8 @@ export default function LoginButton({
   };
 
   const sizeStyles = size === 'large' 
-    ? "px-8 py-4 button-text"
-    : "px-6 py-2 text-base font-semibold";
+    ? "px-8 py-4 text-label"
+    : "px-6 py-2 text-label";
 
   const baseStyles = "inline-flex items-center justify-center rounded-xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-lavender focus-visible:ring-offset-2";
   

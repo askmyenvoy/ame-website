@@ -34,7 +34,7 @@ export default function GoogleCalendarMcpForSchedulingPage() {
       </p>
       <p>Ask My Envoy is the trusted coordination layer between your agent and your network.</p>
 
-      <h2 className="explanation-article-heading explanation-article-heading--first">
+      <h2 className="text-section text-section">
         What is a Google Calendar MCP?
       </h2>
       <p>
@@ -70,7 +70,7 @@ export default function GoogleCalendarMcpForSchedulingPage() {
         the signed-in user&apos;s calendar access.
       </p>
 
-      <h2 className="explanation-article-heading">Using a Google Calendar MCP with Claude</h2>
+      <h2 className="text-section">Using a Google Calendar MCP with Claude</h2>
       <p>
         Google&apos;s documentation names Claude as an MCP host for its Calendar server. Claude&apos;s connector
         directory also lists a Google Calendar connector with the same nine tool names, and describes it as able to
@@ -87,7 +87,7 @@ export default function GoogleCalendarMcpForSchedulingPage() {
         calendars,&quot; but the permissions are still the signed-in user&apos;s.
       </p>
 
-      <h2 className="explanation-article-heading">What a calendar MCP does not do</h2>
+      <h2 className="text-section">What a calendar MCP does not do</h2>
       <p>Scheduling with another person needs things a calendar MCP server does not provide:</p>
       <div className="overflow-x-auto">
         <table className="w-full border-collapse text-left">
@@ -148,7 +148,7 @@ export default function GoogleCalendarMcpForSchedulingPage() {
         you run several agents that would each need their own grant.
       </p>
 
-      <h2 className="explanation-article-heading">
+      <h2 className="text-section">
         MCP server for Google Calendar vs. a coordination layer
       </h2>
       <p>The difference is who coordinates and who decides.</p>
@@ -162,7 +162,7 @@ export default function GoogleCalendarMcpForSchedulingPage() {
         within the permissions you set.
       </p>
 
-      <h2 className="explanation-article-heading">Where Ask My Envoy fits</h2>
+      <h2 className="text-section">Where Ask My Envoy fits</h2>
       <p>
         Ask My Envoy publishes a <GuideLink href="/connect">connector</GuideLink> at{' '}
         <GuideCode>https://connect.askmyenvoy.com/mcp</GuideCode>. It is live. Ask My Envoy connects through an MCP
@@ -190,7 +190,7 @@ export default function GoogleCalendarMcpForSchedulingPage() {
       </ul>
       <p>People can also use their Envoy directly in the Ask My Envoy app. Same Envoy, same rules.</p>
 
-      <h2 className="explanation-article-heading">Limits worth knowing before you build on it</h2>
+      <h2 className="text-section">Limits worth knowing before you build on it</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
           Your own calendar still has to be connected to Ask My Envoy. You connect it yourself, on Google&apos;s or

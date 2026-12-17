@@ -117,7 +117,7 @@ export default function Header() {
   }, [productOpen]);
 
   const desktopLink = (active: boolean) =>
-    `nav-text px-1 py-2 transition-colors focus-ring ${
+    `text-label px-1 py-2 transition-colors focus-ring ${
       active ? 'text-white underline decoration-accent-lavender decoration-2 underline-offset-8' : 'text-on-dark-muted hover:text-white'
     }`;
 
@@ -171,8 +171,8 @@ export default function Header() {
                         <span className="flex items-start gap-3">
                           <Icon className="mt-0.5 h-5 w-5 text-accent-lavender" aria-hidden="true" />
                           <span>
-                            <span className="block text-sm font-semibold text-white">{item.title}</span>
-                            <span className="mt-1 block text-sm text-on-dark-muted">{item.line}</span>
+                            <span className="block text-label font-semibold text-white">{item.title}</span>
+                            <span className="mt-1 block text-label text-on-dark-muted">{item.line}</span>
                           </span>
                         </span>
                       </Link>
@@ -180,10 +180,10 @@ export default function Header() {
                   })}
                 </div>
                 <div className="mt-3 flex items-center justify-between gap-4 border-t border-white/10 px-2 pt-3">
-                  <Link href="/getting-started" className="text-sm font-semibold text-accent-lavender hover:underline focus-ring">
+                  <Link href="/getting-started" className="text-label font-semibold text-accent-lavender hover:underline focus-ring">
                     Get started →
                   </Link>
-                  <p className="text-right text-xs text-on-dark-muted">
+                  <p className="text-right text-label text-on-dark-muted">
                     Your agent doesn&apos;t need everyone&apos;s calendar. It needs your Envoy.
                   </p>
                 </div>
@@ -205,7 +205,7 @@ export default function Header() {
           <LoginButton variant="text" className="hidden !h-10 !px-3 !text-on-dark-muted hover:!text-white lg:inline-flex">
             Sign in
           </LoginButton>
-          <LoginButton size="default" className="!h-10 !rounded-xl !px-4 !text-sm">
+          <LoginButton size="default" className="!h-10 !rounded-xl !px-4 !text-label">
             Get my Envoy
           </LoginButton>
           <button
@@ -232,15 +232,15 @@ export default function Header() {
             {productItems.map((item) => (
               <Link key={item.href} href={item.href} className="block rounded-2xl px-2 py-3 focus-ring" onClick={() => setMobileOpen(false)}>
                 <span className="block font-semibold text-white">{item.title}</span>
-                <span className="mt-1 block text-sm text-on-dark-muted">{item.line}</span>
+                <span className="mt-1 block text-label text-on-dark-muted">{item.line}</span>
               </Link>
             ))}
           </div>
           <div className="mt-4 space-y-1 border-t border-white/10 pt-4">
-            <Link href="/developer" className="block py-3 text-lg text-white focus-ring" onClick={() => setMobileOpen(false)}>Developers</Link>
-            <Link href="/guides" className="block py-3 text-lg text-white focus-ring" onClick={() => setMobileOpen(false)}>Guides</Link>
-            <Link href="/pricing" className="block py-3 text-lg text-white focus-ring" onClick={() => setMobileOpen(false)}>Pricing</Link>
-            <LoginButton variant="text" className="!px-0 !py-3 !text-lg !text-on-dark-muted" onClick={() => setMobileOpen(false)}>
+            <Link href="/developer" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Developers</Link>
+            <Link href="/guides" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Guides</Link>
+            <Link href="/pricing" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Pricing</Link>
+            <LoginButton variant="text" className="!px-0 !py-3 !text-body !text-on-dark-muted" onClick={() => setMobileOpen(false)}>
               Sign in
             </LoginButton>
           </div>

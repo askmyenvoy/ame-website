@@ -37,11 +37,11 @@ export default function PricingPage() {
       <section className="band-dark">
         <div className="shell py-16">
           <div className="flow-md items-center">
-            <h1 className="hero-heading text-center text-white">
+            <h1 className="text-page text-center text-white">
               Three ways to use Ask My Envoy
             </h1>
 
-            <p className="text-lead text-center text-on-dark-muted max-w-3xl">
+            <p className="text-body text-center text-on-dark-muted max-w-3xl">
               Connect your calendar for free, or get your own Envoy and pay per completion or through a monthly subscription.
             </p>
           </div>
@@ -53,12 +53,12 @@ export default function PricingPage() {
         <div className="container-7xl">
           <div className="grid-three items-stretch pt-3">
             <div className="bg-surface-base rounded-2xl p-8 md:p-10 flex flex-col h-full border border-line-default shadow-sm">
-              <h2 className="section-subheading text-ink-primary mb-6">
+              <h2 className="text-card text-ink-primary mb-6">
                 Share my calendar
               </h2>
 
               <div className="mb-2">
-                <span className="text-5xl font-semibold text-emphasis-primary">Free</span>
+                <span className="text-page font-semibold text-emphasis-primary">Free</span>
               </div>
 
               <p className="text-body text-copy-muted mb-6">
@@ -69,7 +69,7 @@ export default function PricingPage() {
                 Connect your calendar so other people&apos;s Envoys can coordinate meetings with you.
               </p>
 
-              <h3 className="text-sm font-semibold text-ink-primary mb-4 uppercase tracking-wide">
+              <h3 className="text-label font-semibold text-ink-primary mb-4 uppercase ">
                 Included:
               </h3>
 
@@ -91,19 +91,19 @@ export default function PricingPage() {
 
             <div className="relative flex flex-col h-full">
               <p
-                className="absolute -top-3 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full bg-emphasis-primary px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-copy-inverse shadow-sm"
+                className="absolute -top-3 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full bg-emphasis-primary px-4 py-1.5 text-label font-semibold uppercase text-copy-inverse shadow-sm"
                 aria-hidden="true"
               >
                 Web Summit promo
               </p>
 
               <div className="bg-surface-base rounded-2xl p-8 md:p-10 flex flex-col h-full flex-1 border-2 border-emphasis-primary shadow-md">
-              <h2 className="section-subheading text-ink-primary mb-6">
+              <h2 className="text-card text-ink-primary mb-6">
                 Pay per booking
               </h2>
 
               <div className="mb-2">
-                <span className="text-4xl md:text-5xl font-semibold text-emphasis-primary leading-tight">
+                <span className="text-section text-page font-semibold text-emphasis-primary ">
                   €0.30 / booking
                 </span>
               </div>
@@ -112,7 +112,7 @@ export default function PricingPage() {
                 First 5 bookings free. No subscription.
               </p>
 
-              <p className="text-sm text-copy-primary mb-6">
+              <p className="text-label text-copy-primary mb-6">
                 Sign up by December 31, 2026, and keep this price permanently. €0.50/booking thereafter for new customers.
               </p>
 
@@ -120,7 +120,7 @@ export default function PricingPage() {
                 Get your own Envoy to coordinate meetings on your behalf. Pay only for completed bookings.
               </p>
 
-              <h3 className="text-sm font-semibold text-ink-primary mb-4 uppercase tracking-wide">
+              <h3 className="text-label font-semibold text-ink-primary mb-4 uppercase ">
                 Included:
               </h3>
 
@@ -154,12 +154,12 @@ export default function PricingPage() {
             </div>
 
             <div className="bg-surface-base rounded-2xl p-8 md:p-10 flex flex-col h-full border border-line-default shadow-sm">
-              <h2 className="section-subheading text-ink-primary mb-6">
+              <h2 className="text-card text-ink-primary mb-6">
                 Unlimited bookings
               </h2>
 
               <div className="mb-2">
-                <span className="text-4xl md:text-5xl font-semibold text-emphasis-primary leading-tight">
+                <span className="text-section text-page font-semibold text-emphasis-primary ">
                   €29 / month
                 </span>
               </div>
@@ -172,7 +172,7 @@ export default function PricingPage() {
                 Get your own Envoy to coordinate as many meetings as you need for a fixed monthly price.
               </p>
 
-              <h3 className="text-sm font-semibold text-ink-primary mb-4 uppercase tracking-wide">
+              <h3 className="text-label font-semibold text-ink-primary mb-4 uppercase ">
                 Included:
               </h3>
 
@@ -210,13 +210,13 @@ export default function PricingPage() {
       {/* FAQ Section */}
       <section className="section-standard bg-surface-base">
         <div className="container-4xl">
-          <h2 className="section-heading text-center text-ink-primary">
+          <h2 className="text-section text-center text-ink-primary">
             Frequently asked questions
           </h2>
 
           <div className="mt-7 w-full divide-y divide-line-default border-y border-line-default text-left">
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 Is there a special offer for{' '}
                 <a
                   href="https://websummit.com/appearances/lis26/93d5c8e6-1afa-4f7a-afc4-548ec7738710/ask-my-envoy-/"
@@ -242,7 +242,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 Can I try Ask My Envoy for free?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -251,7 +251,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 What happens after my 5 free bookings?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -260,7 +260,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 How does Pay Per Completion work?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -269,7 +269,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 What&apos;s the difference between Pay Per Completion and a subscription?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -278,7 +278,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 Can I cancel anytime?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -287,7 +287,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 What if I only want to connect my calendar?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -296,7 +296,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 Who can see what&apos;s in my calendar once I connect it?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -305,7 +305,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 Do people I schedule with need their own Envoy?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -314,7 +314,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 How does my Envoy get access to someone else&apos;s availability?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -323,7 +323,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 Can I get more than one Envoy?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -332,7 +332,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 Can I add more Envoys?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -341,7 +341,7 @@ export default function PricingPage() {
             </div>
 
             <div className="py-6">
-              <h3 className="item-heading text-ink-primary">
+              <h3 className="text-card text-ink-primary">
                 Which calendars does Ask My Envoy support?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
@@ -356,7 +356,7 @@ export default function PricingPage() {
       <section className="section-loose bg-surface-soft">
         <div className="container-4xl">
           <div className="max-w-3xl mx-auto rounded-2xl border border-line-default bg-surface-soft p-8 md:p-10 text-center transition-all duration-300 hover:scale-105 hover:shadow-xl cursor-pointer">
-            <h2 className="section-heading text-ink-primary mb-4">
+            <h2 className="text-section text-ink-primary mb-4">
               Still have a question?
             </h2>
             <p className="text-body text-copy-primary mb-8">

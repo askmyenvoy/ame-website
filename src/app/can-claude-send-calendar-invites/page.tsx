@@ -35,7 +35,7 @@ export default function CanClaudeSendCalendarInvitesPage() {
       </p>
       <p>Ask My Envoy is the trusted coordination layer between your agent and your network.</p>
 
-      <h2 className="explanation-article-heading explanation-article-heading--first">
+      <h2 className="text-section text-section">
         Can Claude send calendar invites in Google Calendar?
       </h2>
       <p>
@@ -54,7 +54,7 @@ export default function CanClaudeSendCalendarInvitesPage() {
         </GuideLink>
       </p>
 
-      <h2 className="explanation-article-heading">Can Claude send calendar invites in Outlook?</h2>
+      <h2 className="text-section">Can Claude send calendar invites in Outlook?</h2>
       <p>
         Anthropic&apos;s Microsoft 365 connector can &quot;create, update, and delete calendar events and find meeting
         times&quot; in Outlook with a work or school account, once administrators turn on write actions. Anthropic&apos;s
@@ -65,7 +65,7 @@ export default function CanClaudeSendCalendarInvitesPage() {
         does not include &quot;finding times when other people are free.&quot;
       </p>
 
-      <h2 className="explanation-article-heading">Where it stops: the other person</h2>
+      <h2 className="text-section">Where it stops: the other person</h2>
       <p>Scheduling with someone else has two parts: knowing when they are free, and getting their agreement to a time.</p>
       <p>
         <strong>Inside your organization</strong>, the first part can work. Claude&apos;s Microsoft 365 connector can
@@ -88,7 +88,7 @@ export default function CanClaudeSendCalendarInvitesPage() {
         </GuideLink>.
       </p>
 
-      <h2 className="explanation-article-heading">What scheduling with someone else actually needs</h2>
+      <h2 className="text-section">What scheduling with someone else actually needs</h2>
       <p>For your agent to arrange a meeting with another person, something on the other side has to:</p>
       <ol className="list-decimal space-y-2 pl-5">
         <li>know that person&apos;s availability, without handing their calendar to your agent;</li>
@@ -100,7 +100,7 @@ export default function CanClaudeSendCalendarInvitesPage() {
         A calendar connector on your side gives you none of these for the other person. It gives you your own calendar.
       </p>
 
-      <h2 className="explanation-article-heading">How Ask My Envoy handles it</h2>
+      <h2 className="text-section">How Ask My Envoy handles it</h2>
       <p>
         Ask My Envoy is the trusted coordination layer between your agent and your network, and it is already live. You
         connect your own calendar, Google or Microsoft, to Ask My Envoy yourself, on Google&apos;s or Microsoft&apos;s

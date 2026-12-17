@@ -13,10 +13,10 @@ export default function Quote({ quote, author, className = '' }: QuoteProps) {
         
         {/* Quote content */}
         <div className="stack-sm">
-          <p className="text-lead italic text-copy-primary">
+          <p className="text-body italic text-copy-primary">
             "{quote}"
           </p>
-          <p className="text-meta text-copy-muted">
+          <p className="text-label text-copy-muted">
             {author}
           </p>
         </div>

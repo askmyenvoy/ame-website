@@ -20,7 +20,7 @@ export default function CoutCoordinationReunionsPage() {
       <section className="section-standard bg-surface-soft">
         <div className="container-4xl">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
-            <h2 className="section-subheading text-ink-primary">TL;DR</h2>
+            <h2 className="text-card text-ink-primary">TL;DR</h2>
             <p className="text-copy-muted">
               La coordination de réunions paraît peu coûteuse parce que chaque action ne prend que
               quelques minutes. Mais ces minutes sont réparties entre plusieurs personnes,
@@ -30,7 +30,7 @@ export default function CoutCoordinationReunionsPage() {
               parfois dans les opportunités qui n&apos;aboutissent pas.
             </p>
 
-            <h1 className="section-subheading text-ink-primary">{referenceArticle.headline}</h1>
+            <h1 className="text-card text-ink-primary">{referenceArticle.headline}</h1>
             <p>
               Organiser une réunion avec des personnes extérieures à son entreprise commence
               généralement par quelque chose de très simple : on sait avec qui on veut se réunir et,
@@ -53,7 +53,7 @@ export default function CoutCoordinationReunionsPage() {
               ces petites actions.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Nous avons pris l&apos;habitude de faire nous-mêmes le travail de l&apos;assistant
             </h2>
             <p>
@@ -81,7 +81,7 @@ export default function CoutCoordinationReunionsPage() {
               travail soit désormais distribué entre toutes les personnes impliquées.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Le coût réel dépasse largement les minutes passées
             </h2>
             <p>
@@ -112,7 +112,7 @@ export default function CoutCoordinationReunionsPage() {
               laisse passer.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Productivité, vitesse du business et opportunités perdues
             </h2>
             <p>
@@ -139,7 +139,7 @@ export default function CoutCoordinationReunionsPage() {
               d&apos;un seul coup. Le coût arrive quelques minutes à la fois, réunion après réunion.
             </p>
 
-            <h2 className="section-subheading text-ink-primary pt-4">
+            <h2 className="text-card text-ink-primary pt-4">
               Pousser la numérisation un cran plus loin
             </h2>
             <p>

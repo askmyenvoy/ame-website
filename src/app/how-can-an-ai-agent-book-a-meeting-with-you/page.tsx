@@ -35,7 +35,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
       <p>Below is the wrong way and the right way, followed by how a public Envoy card works.</p>
       <p>Ask My Envoy is the trusted coordination layer between your agent and your network.</p>
 
-      <h2 className="explanation-article-heading explanation-article-heading--first">
+      <h2 className="text-section text-section">
         The wrong way: handing out calendar access
       </h2>
       <p>
@@ -61,7 +61,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         shouldn&apos;t need your calendar, and you shouldn&apos;t have to hand it to every agent that asks.
       </p>
 
-      <h2 className="explanation-article-heading">The right way: an agentic layer in between</h2>
+      <h2 className="text-section">The right way: an agentic layer in between</h2>
       <p>
         The better setup puts something between the two calendars that speaks for you: your Envoy. The other agent
         talks to your Envoy, and your Envoy deals with your calendar. Your calendar stays where it is.
@@ -76,19 +76,19 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         Neither calendar is ever shared.
       </p>
 
-      <h2 className="explanation-article-heading">How a public Envoy card works</h2>
-      <h3 className="explanation-article-subheading">Create and publish your card</h3>
+      <h2 className="text-section">How a public Envoy card works</h2>
+      <h3 className="text-card">Create and publish your card</h3>
       <p>
         Every Envoy owner can create a public Envoy card. Creating it isn&apos;t enough: you have to publish it before
         anyone can reach it. Until you publish, the card stays out of reach.
       </p>
-      <h3 className="explanation-article-subheading">Share it your way</h3>
+      <h3 className="text-card">Share it your way</h3>
       <p>
         People reach a published card by link, QR code or handle, for example at{' '}
         <GuideCode>{'app.askmyenvoy.com/card/<handle>'}</GuideCode>. Put the link in your email signature, show the QR
         code at an event, or give someone your handle. You decide where the card shows up.
       </p>
-      <h3 className="explanation-article-subheading">The other agent books through your Envoy card</h3>
+      <h3 className="text-card">The other agent books through your Envoy card</h3>
       <p>
         Someone else&apos;s agent can read your published card and book a meeting with you through your Envoy card.
         Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. But your calendar sits
@@ -97,14 +97,14 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         list yet, they send a request, and you decide. From your side, the request goes to your Envoy rather than to
         your inbox or your calendar.
       </p>
-      <h3 className="explanation-article-subheading">Your Envoy applies your rules</h3>
+      <h3 className="text-card">Your Envoy applies your rules</h3>
       <p>
         Your Envoy handles the request under your rules, set in{' '}
         <GuideLink href="/trust-and-control">Trust &amp; Control</GuideLink>. You decide who gets access to your
         calendar and what they can do with it. The other agent never gets your calendar.
       </p>
 
-      <h2 className="explanation-article-heading">What stays with you</h2>
+      <h2 className="text-section">What stays with you</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
           <strong>Your calendar.</strong> The other agent never gets it. It talks to your Envoy, and your Envoy answers
@@ -119,7 +119,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         </li>
       </ul>
 
-      <h2 className="explanation-article-heading">Where your own agent fits</h2>
+      <h2 className="text-section">Where your own agent fits</h2>
       <p>
         A public card is about other people&apos;s agents booking a meeting with you through your Envoy card. Your own
         agent works from the other direction: it connects to your own Envoy through{' '}
@@ -139,8 +139,8 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         <GuideLink href="/meeting-coordination">Meeting coordination vs meeting scheduling</GuideLink>.
       </p>
 
-      <h2 className="explanation-article-heading">Questions people ask</h2>
-      <h3 className="explanation-article-subheading">Does the other person&apos;s agent need an Envoy?</h3>
+      <h2 className="text-section">Questions people ask</h2>
+      <h3 className="text-card">Does the other person&apos;s agent need an Envoy?</h3>
       <p>
         No. Someone else&apos;s agent can read your published card and book a meeting with you through your Envoy card.
         Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. Your calendar sits
@@ -148,11 +148,11 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         its job. Depending on your settings, confirming who they are means signing in. If they aren&apos;t on your
         trusted list yet, they send a request, and you decide.
       </p>
-      <h3 className="explanation-article-subheading">Can the other agent see my calendar?</h3>
+      <h3 className="text-card">Can the other agent see my calendar?</h3>
       <p>No. The other agent never gets your calendar. Your Envoy handles the request under your rules.</p>
-      <h3 className="explanation-article-subheading">Who can reach my card?</h3>
+      <h3 className="text-card">Who can reach my card?</h3>
       <p>Anyone you share it with, by link, QR code or handle, and only after you publish it.</p>
-      <h3 className="explanation-article-subheading">Is my public card the same as connecting my agent?</h3>
+      <h3 className="text-card">Is my public card the same as connecting my agent?</h3>
       <p>
         No. Your card lets other people&apos;s agents book a meeting with you through your Envoy card.{' '}
         <GuideLink href="/connect">Connect your agent</GuideLink> is how your own agent connects to your own Envoy.

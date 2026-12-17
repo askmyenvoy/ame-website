@@ -97,13 +97,13 @@ export function GuideArticle({
       <ReferenceArticleJsonLd config={toReferenceConfig(config)} />
       <section className="band-dark">
         <div className="shell py-14">
-          <p className="text-sm text-on-dark-muted">
+          <p className="text-label text-on-dark-muted">
             <Link href="/guides" className="hover:text-white">Guides</Link>
             {' / '}
             <span>{config.headline}</span>
           </p>
-          <h1 className="display-l mt-4 max-w-4xl text-white">{config.headline}</h1>
-          <p className="mt-4 text-sm text-on-dark-muted">
+          <h1 className="text-page mt-4 max-w-4xl text-white">{config.headline}</h1>
+          <p className="mt-4 text-label text-on-dark-muted">
             <ReadingMeta targetId="guide-body" />
             {' · '}
             Updated {formatGuideDate(config.dateModified)}
@@ -112,19 +112,19 @@ export function GuideArticle({
       </section>
       <div className="shell grid gap-10 py-12 lg:grid-cols-[220px_minmax(0,720px)] lg:justify-center">
         <ArticleToc targetId="guide-body" label="On this page" />
-        <article id="guide-body" className="article-prose max-w-[720px] text-[17px] leading-[1.75] text-copy-primary md:text-[18px]">
+        <article id="guide-body" className="article-prose max-w-[720px] text-label text-copy-primary text-label">
           {children}
         </article>
       </div>
       <section className="shell pb-16">
         <div className="card-dark grid items-center gap-6 md:grid-cols-[180px_1fr]">
-          <p className="font-display text-lg text-white">Your Envoy</p>
+          <p className="font-display text-body text-white">Your Envoy</p>
           <div>
-            <p className="font-display text-2xl text-white">The agentic layer between calendars.</p>
+            <p className="font-display text-card text-white">The agentic layer between calendars.</p>
             <p className="mt-2 text-on-dark-muted">Your Envoy is a smart API between calendars. Agents book through it, under your rules.</p>
             <div className="mt-4 flex flex-col gap-3 sm:flex-row">
               <LoginButton className="!h-10 !rounded-xl">Get my Envoy</LoginButton>
-              <Link href={secondary.href} className="btn-secondary-dark !h-10">{secondary.label}</Link>
+              <Link href={secondary.href} className="btn-secondary-dark text-label !h-10">{secondary.label}</Link>
             </div>
           </div>
         </div>
@@ -151,7 +151,7 @@ export function GuideExternalLink({ href, children }: { href: string; children: 
 
 export function GuideCode({ children }: { children: string }) {
   return (
-    <code className="rounded bg-surface-base px-1 py-0.5 font-mono text-[0.92em]">{children}</code>
+    <code className="rounded bg-surface-base px-1 py-0.5 font-mono text-label">{children}</code>
   );
 }
 
@@ -164,7 +164,7 @@ export function GuideSources({
 }) {
   return (
     <>
-      <h2 className="explanation-article-heading">Sources</h2>
+      <h2 className="text-section">Sources</h2>
       <ul className="list-disc space-y-2 pl-5">
         {items.map((item) => (
           <li key={item.href}>

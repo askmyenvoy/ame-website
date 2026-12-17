@@ -35,11 +35,11 @@ export default function GettingStartedPage() {
       <section className="band-dark">
         <div className="shell py-16">
           <div className="flow-md items-center">
-            <h1 className="hero-heading text-center text-white">
+            <h1 className="text-page text-center text-white">
               Getting started
             </h1>
 
-            <p className="text-lead text-center text-on-dark-muted max-w-3xl">
+            <p className="text-body text-center text-on-dark-muted max-w-3xl">
               Set up your account, connect your calendar, and get your Envoy ready to work.
             </p>
           </div>
@@ -65,7 +65,7 @@ export default function GettingStartedPage() {
 
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
-                <h2 className="section-subheading text-ink-primary">
+                <h2 className="text-card text-ink-primary">
                   1. Sign in to Ask My Envoy
                 </h2>
                 <p className="text-body text-copy-primary max-w-xl">
@@ -83,7 +83,7 @@ export default function GettingStartedPage() {
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
-                <h2 className="section-subheading text-ink-primary">
+                <h2 className="text-card text-ink-primary">
                   2. Choose how you want to start
                 </h2>
                 <p className="text-body text-copy-primary max-w-xl">
@@ -125,7 +125,7 @@ export default function GettingStartedPage() {
 
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
-                <h2 className="section-subheading text-ink-primary">
+                <h2 className="text-card text-ink-primary">
                   3. Connect your calendar
                 </h2>
                 <p className="text-body text-copy-primary max-w-xl">
@@ -143,12 +143,12 @@ export default function GettingStartedPage() {
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
-                <h2 className="section-subheading text-ink-primary">
+                <h2 className="text-card text-ink-primary">
                   4. Control who can coordinate with you
                 </h2>
                 <div className="text-body text-copy-primary max-w-xl stack-sm">
                   <p>
-                    Open the menu, then go to <code className="rounded bg-surface-soft px-1.5 py-0.5 font-mono text-[0.92em] text-ink-primary">My Space -&gt; Trust Center</code>.
+                    Open the menu, then go to <code className="rounded bg-surface-soft px-1.5 py-0.5 font-mono text-label text-ink-primary">My Space -&gt; Trust Center</code>.
                   </p>
                   <p>
                     By default, only invited contacts can access your availability. If someone wants their Envoy to coordinate meetings with you, they send you an access request and you decide whether to approve it.

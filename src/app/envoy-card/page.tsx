@@ -38,20 +38,20 @@ export default function EnvoyCardPage() {
       <section className="band-dark">
         <div className="shell grid items-center gap-10 py-16 md:py-20 lg:grid-cols-2">
           <div>
-            <p className="text-sm text-on-dark-muted">Product / Your Envoy card</p>
-            <p className="mt-4 text-sm text-on-dark-muted">Envoy card</p>
-            <h1 className="display-l mt-4 text-white">Let other people&apos;s agents book you.</h1>
-            <p className="mt-5 max-w-xl text-lg text-on-dark-muted">
+            <p className="text-label text-on-dark-muted">Product / Your Envoy card</p>
+            <p className="mt-4 text-label text-on-dark-muted">Envoy card</p>
+            <h1 className="text-page mt-4 text-white">Let other people&apos;s agents book you.</h1>
+            <p className="mt-5 max-w-xl text-body text-on-dark-muted">
               Publish your Envoy card and share it by link, QR code or handle. Their agent reaches your Envoy, your trust layer checks who&apos;s asking, and the meeting is booked under your rules.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <LoginButton className="!h-[52px] !rounded-xl">Get my Envoy</LoginButton>
-              <Link href="/how-it-works#their-agent" className="btn-secondary-dark">How it works</Link>
+              <Link href="/how-it-works#their-agent" className="btn-secondary-dark text-label">How it works</Link>
             </div>
           </div>
           <figure className="card-dark" aria-label="Illustration of an Envoy card. The name Alex Martin is a placeholder, with a decorative QR block and the line Ask my Envoy.">
             <div className="rounded-2xl border border-white/15 bg-night-card p-6">
-              <p className="font-display text-2xl font-semibold text-white">Alex Martin</p>
+              <p className="font-display text-card font-semibold text-white">Alex Martin</p>
               <div className="mt-5 grid w-24 grid-cols-5 gap-1" aria-hidden="true">
                 {[
                   1, 1, 1, 0, 1,
@@ -63,16 +63,16 @@ export default function EnvoyCardPage() {
                   <span key={index} className={`h-4 rounded-[2px] ${cell ? 'bg-white' : 'bg-white/15'}`} />
                 ))}
               </div>
-              <p className="mt-5 text-sm text-on-dark-muted">Ask my Envoy</p>
+              <p className="mt-5 text-label text-on-dark-muted">Ask my Envoy</p>
             </div>
-            <figcaption className="mt-3 text-xs text-on-dark-muted">Illustration</figcaption>
+            <figcaption className="mt-3 text-label text-on-dark-muted">Illustration</figcaption>
           </figure>
         </div>
       </section>
 
       <section className="bg-white">
         <div className="shell py-20">
-          <h2 className="h2-layer text-ink-primary">Share it. Their agent books.</h2>
+          <h2 className="text-section text-ink-primary">Share it. Their agent books.</h2>
           <ol className="mt-8 grid gap-6 md:grid-cols-3">
             {[
               ['1', 'Create and publish your card.', "Every Envoy owner can create a card. It's reachable once you publish it."],
@@ -81,7 +81,7 @@ export default function EnvoyCardPage() {
             ].map(([n, title, line]) => (
               <li key={n} className="card-light">
                 <span className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-action-primary font-display text-action-primary">{n}</span>
-                <p className="mt-4 font-display text-xl font-semibold text-ink-primary">{title}</p>
+                <p className="mt-4 font-display text-card font-semibold text-ink-primary">{title}</p>
                 <p className="mt-2 text-copy-primary">{line}</p>
               </li>
             ))}
@@ -91,8 +91,8 @@ export default function EnvoyCardPage() {
 
       <section className="band-paper">
         <div className="shell py-20">
-          <h2 className="h2-layer text-ink-primary">Who&apos;s asking comes first.</h2>
-          <p className="mt-6 max-w-3xl text-lg text-copy-primary">
+          <h2 className="text-section text-ink-primary">Who&apos;s asking comes first.</h2>
+          <p className="mt-6 max-w-3xl text-body text-copy-primary">
             Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. But your trust layer first asks who&apos;s asking. Depending on your settings, that means signing in to confirm who they are. If they aren&apos;t on your trusted list yet, they send a request, and you decide.
           </p>
         </div>
@@ -100,7 +100,7 @@ export default function EnvoyCardPage() {
 
       <section className="bg-white">
         <div className="shell space-y-8 py-20">
-          <h2 className="h2-layer text-ink-primary">What stays with you</h2>
+          <h2 className="text-section text-ink-primary">What stays with you</h2>
           {[
             [EyeOff, 'Your calendar stays private.', 'Their agent only gets the times your Envoy offers.'],
             [ShieldCheck, 'Your rules, every time.', 'Nobody books you without your permission.'],
@@ -111,7 +111,7 @@ export default function EnvoyCardPage() {
               <div key={String(title)} className="flex gap-4">
                 <Glyph className="h-10 w-10 shrink-0 text-action-primary" aria-hidden="true" />
                 <div>
-                  <h3 className="h3-layer text-ink-primary">{title as string}</h3>
+                  <h3 className="text-card text-ink-primary">{title as string}</h3>
                   <p className="mt-1 text-copy-primary">{line as string}</p>
                 </div>
               </div>
@@ -122,7 +122,7 @@ export default function EnvoyCardPage() {
 
       <section className="band-paper">
         <div className="shell max-w-3xl py-20">
-          <h2 className="h2-layer text-ink-primary">Questions</h2>
+          <h2 className="text-section text-ink-primary">Questions</h2>
           <div className="mt-6 divide-y divide-line-default border-y border-line-default">
             {faqs.map(([q, a]) => (
               <details key={q} className="group py-4">

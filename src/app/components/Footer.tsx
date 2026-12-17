@@ -71,7 +71,7 @@ export default function Footer({ versionLabel }: FooterProps) {
     <footer className="bg-night-800 text-on-dark-muted">
       <div className="border-b border-white/10">
         <div className="shell py-10 text-center">
-          <p className="display-l text-white">
+          <p className="text-page text-white">
             Your agent doesn&apos;t need everyone&apos;s calendar.{' '}
             <span className="text-emphasis-primary">It needs your Envoy.</span>
           </p>
@@ -81,16 +81,16 @@ export default function Footer({ versionLabel }: FooterProps) {
         <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
           {columns.map((column) => (
             <nav key={column.title} aria-label={column.title}>
-              <p className="text-sm font-semibold text-white">{column.title}</p>
+              <p className="text-label font-semibold text-white">{column.title}</p>
               <ul className="mt-3 space-y-2">
                 {column.links.map((link) => (
                   <li key={link.label}>
                     {'contact' in link && link.contact ? (
-                      <a href={link.href} onClick={handleContactClick} className="text-sm hover:text-white focus-ring">
+                      <a href={link.href} onClick={handleContactClick} className="text-label hover:text-white focus-ring">
                         {link.label}
                       </a>
                     ) : (
-                      <Link href={link.href} className="text-sm hover:text-white focus-ring">
+                      <Link href={link.href} className="text-label hover:text-white focus-ring">
                         {link.label}
                       </Link>
                     )}
@@ -109,11 +109,11 @@ export default function Footer({ versionLabel }: FooterProps) {
               height={287}
               className="h-8 w-auto"
             />
-            <p className="mt-3 max-w-sm text-sm">
+            <p className="mt-3 max-w-sm text-label">
               The trusted coordination layer between your agent and your network.
             </p>
           </div>
-          <p className="text-xs text-on-dark-muted">
+          <p className="text-label text-on-dark-muted">
             © {currentYear} Ask My Envoy. All rights reserved. {versionLabel}
           </p>
         </div>

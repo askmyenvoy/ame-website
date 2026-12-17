@@ -148,12 +148,12 @@ export default function MilestonesPage() {
       <section className="band-dark">
         <div className="shell py-16">
           <div className="flow-md items-center text-center">
-            <h1 className="hero-heading text-white">Building Ask My Envoy</h1>
+            <h1 className="text-page text-white">Building Ask My Envoy</h1>
             <div className="max-w-3xl text-on-dark-muted stack-sm">
-              <p className="text-lead">
+              <p className="text-body">
                 Ask My Envoy grew from an early multi-calendar scheduling experiment into a purpose-built platform for meeting coordination.
               </p>
-              <p className="text-lead">
+              <p className="text-body">
                 These are the milestones that changed what an Envoy can do.
               </p>
             </div>
@@ -174,12 +174,12 @@ export default function MilestonesPage() {
               <article key={milestone.title}>
                 <time
                   dateTime={milestone.isoDate}
-                  className="text-base font-semibold uppercase tracking-[0.14em] text-action-primary"
+                  className="text-body font-semibold uppercase text-action-primary"
                 >
                   {milestone.period}
                 </time>
                 <div className="mt-2 rounded-xl border border-line-default/70 bg-surface-base p-6 md:p-7">
-                  <h2 className="item-heading text-ink-primary">{milestone.title}</h2>
+                  <h2 className="text-card text-ink-primary">{milestone.title}</h2>
                   <div className="mt-3 stack-sm">
                     {milestone.paragraphs.map((paragraph, index) => (
                       <p key={`${milestone.period}-${index}`} className="text-body text-copy-primary">

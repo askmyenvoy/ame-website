@@ -38,16 +38,16 @@ export default function AboutPage() {
         <div className="shell py-16">
           <div className="flow-md items-center">
             <p className="eyebrow text-center text-on-dark-muted">About</p>
-            <h1 className="hero-heading text-center text-white">
+            <h1 className="text-page text-center text-white">
               Why I built Ask My Envoy
             </h1>
             
             {/* Subheadline */}
             <div className="max-w-3xl text-center text-on-dark-muted stack-sm">
-              <p className="text-lead">
+              <p className="text-body">
                 The time and cognitive load required to schedule a meeting between people who have already agreed to meet has always made no sense to me.
               </p>
-              <p className="text-lead">
+              <p className="text-body">
                 With AI, I could see a better way to do it. So I decided to build it.
               </p>
             </div>
@@ -74,7 +74,7 @@ export default function AboutPage() {
             {/* Founder Story */}
             <div className="w-full lg:w-1/2">
               <div className="flow-md">
-                <h2 className="section-subheading text-ink-primary">
+                <h2 className="text-card text-ink-primary">
                   Hi, I'm Eric.
                 </h2>
                 
@@ -101,8 +101,8 @@ export default function AboutPage() {
                 </div>
 
                 <div className="flow-2xs pt-2">
-                  <p className="text-sm font-bold text-copy-primary">Eric Chevallet</p>
-                  <p className="text-sm text-copy-primary">Founder & CEO, Envoy</p>
+                  <p className="text-label font-bold text-copy-primary">Eric Chevallet</p>
+                  <p className="text-label text-copy-primary">Founder & CEO, Envoy</p>
                 </div>
               </div>
             </div>
