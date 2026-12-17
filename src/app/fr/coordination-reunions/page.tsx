@@ -3,6 +3,7 @@ import ArticleProductCard from '../../components/layer/ArticleProductCard';
 import { explanationPages } from '@/lib/explanation-pages';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
+import Container from '../../components/Container';
 
 export const metadata = buildReferenceArticleMetadata(referenceArticle);
 
@@ -17,8 +18,8 @@ export default function CoordinationReunionsPage() {
         alternateLanguageLabel="→ Read in English"
       />
 
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
             <h2 className="text-card text-ink-primary">TL;DR</h2>
             <p className="text-copy-muted">
@@ -181,7 +182,7 @@ export default function CoordinationReunionsPage() {
               qu&apos;elles n&apos;aient plus à coordonner elles-mêmes chaque réunion.
             </p>
           </article>
-        </div>
+        </Container>
       </section>
       <ArticleProductCard french secondaryHref="/" secondaryLabel="Découvrir Ask My Envoy" />
     </div>

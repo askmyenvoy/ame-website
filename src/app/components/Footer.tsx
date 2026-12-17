@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { getPlatformUrl } from '@/lib/platform-config';
+import Container from './Container';
 
 type FooterProps = {
   versionLabel: string;
@@ -70,14 +71,14 @@ export default function Footer({ versionLabel }: FooterProps) {
   return (
     <footer className="bg-night-800 text-on-dark-muted">
       <div className="border-b border-white/10">
-        <div className="shell py-10 text-center">
+        <Container className="text-center">
           <p className="text-page text-white">
             Your agent doesn&apos;t need everyone&apos;s calendar.{' '}
             <span className="text-emphasis-primary">It needs your Envoy.</span>
           </p>
-        </div>
+        </Container>
       </div>
-      <div className="shell py-12">
+      <Container>
         <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
           {columns.map((column) => (
             <nav key={column.title} aria-label={column.title}>
@@ -117,7 +118,7 @@ export default function Footer({ versionLabel }: FooterProps) {
             © {currentYear} Ask My Envoy. All rights reserved. {versionLabel}
           </p>
         </div>
-      </div>
+      </Container>
     </footer>
   );
 }

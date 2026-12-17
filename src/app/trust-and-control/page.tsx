@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Bot, KeyRound, Plug, ShieldCheck, Users } from 'lucide-react';
 import ClosingCta from '../components/layer/ClosingCta';
 import NextCard from '../components/layer/NextCard';
+import Container from '../components/Container';
 
 const description =
   "Your trust layer decides who can reach your Envoy and what they may do. Other people's Envoys only see free or busy. Nobody books you without your permission.";
@@ -27,8 +28,8 @@ export const metadata: Metadata = {
 export default function TrustAndControlPage() {
   return (
     <div>
-      <section className="band-dark">
-        <div className="shell py-16 md:py-20">
+      <section className="section-y band-dark">
+        <Container>
           <p className="text-label text-on-dark-muted">Product / Trust &amp; Control</p>
           <p className="eyebrow mt-4 text-on-dark-muted">Trust &amp; Control</p>
           <h1 className="text-page mt-4 max-w-4xl text-white">An Envoy should never know more than it needs to.</h1>
@@ -36,11 +37,11 @@ export default function TrustAndControlPage() {
             You control who gets access to your calendar and what they can do with it. Your own Envoy may need broader access to work for you. Someone else&apos;s Envoy only needs what&apos;s necessary to coordinate with you.
           </p>
           <p className="mt-6 text-label text-on-dark-muted">Who&apos;s asking · Your trusted list · Your rules</p>
-        </div>
+        </Container>
       </section>
 
-      <section className="bg-white">
-        <div className="shell py-16">
+      <section className="section-y bg-white">
+        <Container width="read">
           <h2 className="text-section text-ink-primary">Who&apos;s asking comes first.</h2>
           <p className="mt-4 max-w-3xl text-body text-copy-primary">
             Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. But your trust layer first asks who&apos;s asking. Depending on your settings, that means signing in to confirm who they are. If they aren&apos;t on your trusted list yet, they send a request, and you decide.
@@ -50,11 +51,11 @@ export default function TrustAndControlPage() {
             <li className="card-light">On your trusted list?</li>
             <li className="card-light">Yes: they can book. No: they send a request, and you decide.</li>
           </ol>
-        </div>
+        </Container>
       </section>
 
-      <section className="band-paper">
-        <div className="shell py-16">
+      <section className="section-y band-paper">
+        <Container width="read">
           <h2 className="text-section text-center text-ink-primary">What each Envoy can access</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             <article className="card-light">
@@ -69,11 +70,11 @@ export default function TrustAndControlPage() {
             </article>
           </div>
           <p className="mt-8 text-center text-body text-copy-primary">In both cases, you decide who gets access and what they&apos;re allowed to do.</p>
-        </div>
+        </Container>
       </section>
 
-      <section className="bg-white">
-        <div className="shell space-y-8 py-16">
+      <section className="section-y bg-white">
+        <Container width="read" className="space-y-8">
           <h2 className="text-section text-ink-primary">Your network, your list</h2>
           {[
             [Users, 'Your network is a list you control.', 'Connections run one way or both ways.'],
@@ -95,7 +96,7 @@ export default function TrustAndControlPage() {
           <p>
             <Link href="/privacy" className="font-semibold text-action-primary hover:underline">How we handle your data: Privacy Policy →</Link>
           </p>
-        </div>
+        </Container>
       </section>
 
       <NextCard href="/developer" title="Developers" line="Two MCP servers." />

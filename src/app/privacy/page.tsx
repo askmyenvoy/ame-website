@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Container from '../components/Container';
 
 export const metadata: Metadata = {
   title: 'Privacy policy',
@@ -13,16 +14,16 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <div className="min-h-screen bg-white">
-      <section className="band-dark">
-        <div className="shell py-14">
+      <section className="section-y band-dark">
+        <Container>
           <h1 className="text-page text-white mb-4">
               Privacy Policy
             </h1>
             <p className="text-label text-on-dark-muted">Last updated: August 2026</p>
-          </div>
+          </Container>
       </section>
-      <section className="bg-white">
-        <div className="shell max-w-3xl py-16">
+      <section className="section-y bg-white">
+        <Container>
           <div className="prose prose-gray max-w-none stack-xl text-body text-copy-primary">
 
             <p>
@@ -216,7 +217,7 @@ export default function PrivacyPage() {
             </div>
 
           </div>
-        </div>
+        </Container>
       </section>
     </div>
   );

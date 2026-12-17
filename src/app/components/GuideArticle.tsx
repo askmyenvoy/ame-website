@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import Link from 'next/link';
 import LoginButton from './LoginButton';
 import { ArticleToc, ReadingMeta } from './layer/ArticleExtras';
+import Container from './Container';
 import {
   ReferenceArticleJsonLd,
   type ReferenceArticleConfig,
@@ -95,8 +96,8 @@ export function GuideArticle({
   return (
     <div className="min-h-screen bg-white">
       <ReferenceArticleJsonLd config={toReferenceConfig(config)} />
-      <section className="band-dark">
-        <div className="shell py-14">
+      <section className="section-y band-dark">
+        <Container>
           <p className="text-label text-on-dark-muted">
             <Link href="/guides" className="hover:text-white">Guides</Link>
             {' / '}
@@ -108,15 +109,16 @@ export function GuideArticle({
             {' · '}
             Updated {formatGuideDate(config.dateModified)}
           </p>
-        </div>
+        </Container>
       </section>
-      <div className="shell grid gap-10 py-12 lg:grid-cols-[220px_minmax(0,720px)] lg:justify-center">
+      <Container width="read" className="grid gap-8">
         <ArticleToc targetId="guide-body" label="On this page" />
-        <article id="guide-body" className="article-prose max-w-[720px] text-label text-copy-primary text-label">
+        <article id="guide-body" className="article-prose text-body text-copy-primary">
           {children}
         </article>
-      </div>
-      <section className="shell pb-16">
+      </Container>
+      <section className="section-y">
+        <Container>
         <div className="card-dark grid items-center gap-6 md:grid-cols-[180px_1fr]">
           <p className="font-display text-body text-white">Your Envoy</p>
           <div>
@@ -128,6 +130,7 @@ export function GuideArticle({
             </div>
           </div>
         </div>
+        </Container>
       </section>
     </div>
   );

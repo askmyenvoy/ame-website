@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import LoginButton from '../LoginButton';
+import Container from '../Container';
 
 export default function ClosingCta({ showFreeLine = false }: { showFreeLine?: boolean }) {
   return (
-    <section className="band-dark">
-      <div className="shell py-20 text-center md:py-28">
+    <section className="section-y band-dark">
+      <Container className="text-center">
         <h2 className="text-page text-white">Get your Envoy.</h2>
         <p className="mx-auto mt-4 max-w-xl text-body text-on-dark-muted">
           The trusted coordination layer between your agent and your network.
@@ -20,7 +21,7 @@ export default function ClosingCta({ showFreeLine = false }: { showFreeLine?: bo
             Your first 5 completed bookings are free. No credit card required.
           </p>
         ) : null}
-      </div>
+      </Container>
     </section>
   );
 }

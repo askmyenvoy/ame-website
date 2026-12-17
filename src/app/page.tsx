@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
   Bot,
+  CheckCircle2,
   EyeOff,
   QrCode,
   ShieldCheck,
@@ -12,6 +13,7 @@ import LoginButton from './components/LoginButton';
 import ClosingCta from './components/layer/ClosingCta';
 import HeroDiagram from './components/layer/HeroDiagram';
 import MonoChip from './components/layer/MonoChip';
+import Container from './components/Container';
 
 const pageTitle = 'Ask My Envoy: the agentic layer between calendars';
 const pageDescription =
@@ -53,16 +55,16 @@ const connector = 'https://connect.askmyenvoy.com/mcp';
 export default function Home() {
   return (
     <div>
-      <section className="band-dark relative overflow-hidden">
+      <section className="section-y band-dark relative overflow-hidden">
         <div className="dot-grid pointer-events-none absolute inset-0" aria-hidden="true" />
-        <div className="shell relative py-16 text-center md:py-24">
+        <Container className="relative text-center">
           <p className="text-label text-on-dark-muted">Agentic infrastructure for meetings</p>
           <h1 className="text-page mx-auto mt-6 max-w-5xl text-white">
             The agentic layer between calendars.
           </h1>
-          <p className="mx-auto mt-5 max-w-3xl text-body text-on-dark-muted text-card">
+          <p className="mx-auto mt-5 max-w-3xl text-body text-on-dark-muted">
             Your Envoy is an agentic layer between calendars: a smart API, made of an AI agent and MCP servers, that answers for you{' '}
-            <span className="text-emphasis-primary">under your rules.</span>
+            <span className="font-semibold">under your rules.</span>
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link href="/connect" className="btn-primary text-label w-full shadow-lg sm:w-auto">
@@ -78,11 +80,12 @@ export default function Home() {
           <div className="mt-12">
             <HeroDiagram />
           </div>
-        </div>
+        </Container>
       </section>
 
-      <section className="border-y border-white/10 bg-night">
-        <ul className="shell grid gap-4 py-8 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="section-y border-y border-white/10 bg-night">
+        <Container>
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
             'Connect MCP for your agent',
             'Envoy card MCP for their agents',
@@ -94,10 +97,11 @@ export default function Home() {
             </li>
           ))}
         </ul>
+        </Container>
       </section>
 
-      <section className="band-paper">
-        <div className="shell py-20 md:py-28">
+      <section className="section-y band-paper">
+        <Container>
           <p className="eyebrow text-action-primary">Why it exists</p>
           <h2 className="text-section mt-3 max-w-3xl text-ink-primary">
             Agents are multiplying. Your calendar can&apos;t be handed to all of them.
@@ -121,11 +125,11 @@ export default function Home() {
             Your agent doesn&apos;t need everyone&apos;s calendar.{' '}
             <span className="text-action-primary">It needs your Envoy.</span>
           </p>
-        </div>
+        </Container>
       </section>
 
-      <section className="band-night">
-        <div className="shell grid items-center gap-12 py-20 md:py-28 lg:grid-cols-5">
+      <section className="section-y band-night">
+        <Container className="grid items-center gap-12 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <p className="eyebrow text-on-dark-muted">The smart API</p>
             <h2 className="text-section mt-3 text-white">Think of it as a smart API between two calendars.</h2>
@@ -151,11 +155,11 @@ export default function Home() {
               </div>
             ))}
           </div>
-        </div>
+        </Container>
       </section>
 
-      <section className="bg-white">
-        <div className="shell py-20 md:py-28">
+      <section className="section-y bg-white">
+        <Container>
           <p className="eyebrow text-action-primary">One Envoy. Every way in.</p>
           <h2 className="text-section mt-3 text-ink-primary">Three ways in. Same Envoy, same rules.</h2>
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
@@ -179,11 +183,11 @@ export default function Home() {
               <Link href="/how-it-works#in-the-app" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">How it works →</Link>
             </article>
           </div>
-        </div>
+        </Container>
       </section>
 
-      <section className="band-paper">
-        <div className="shell grid items-start gap-12 py-20 md:py-28 lg:grid-cols-2">
+      <section className="section-y band-paper">
+        <Container className="grid items-start gap-12 lg:grid-cols-2">
           <div>
             <p className="eyebrow text-action-primary">Trust &amp; Control</p>
             <h2 className="text-section mt-3 text-ink-primary">Your calendar sits behind your trust layer.</h2>
@@ -224,11 +228,11 @@ export default function Home() {
               <span className="rounded-xl border border-line-default px-4 py-2 text-label font-semibold text-ink-primary">Decline</span>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
-      <section className="band-dark">
-        <div className="shell py-20 md:py-28">
+      <section className="section-y band-dark">
+        <Container>
           <p className="eyebrow text-on-dark-muted">How it works</p>
           <h2 className="text-section mt-3 text-white">From request to booked, in three steps.</h2>
           <ol className="mt-10 grid gap-8 md:grid-cols-3">
@@ -247,11 +251,11 @@ export default function Home() {
           <p className="mt-8">
             <Link href="/how-it-works" className="font-semibold text-accent-lavender hover:underline">See how it works →</Link>
           </p>
-        </div>
+        </Container>
       </section>
 
-      <section className="band-night border-t border-white/10">
-        <div className="shell py-20 md:py-28">
+      <section className="section-y band-night border-t border-white/10">
+        <Container>
           <p className="eyebrow text-on-dark-muted">For developers and platforms</p>
           <h2 className="text-section mt-3 text-white">Two MCP servers.</h2>
           <p className="mt-4 max-w-2xl text-body text-on-dark-muted">One for your own agent, one for everyone else&apos;s. Both are listed in the official MCP Registry.</p>
@@ -273,15 +277,15 @@ export default function Home() {
             <Workflow className="h-10 w-10 shrink-0 text-on-dark-muted" aria-hidden="true" />
             <p className="text-body text-white">
               If your product knows when two people agreed to meet, hand it to each person&apos;s Envoy.{' '}
-              <span className="text-emphasis-primary">One generic handoff.</span>
+              <span className="font-semibold">One generic handoff.</span>
             </p>
             <Link href="/developer" className="shrink-0 font-semibold text-accent-lavender hover:underline">For developers →</Link>
           </div>
-        </div>
+        </Container>
       </section>
 
-      <section className="bg-white">
-        <div className="shell py-20 md:py-28">
+      <section className="section-y bg-white">
+        <Container>
           <p className="eyebrow text-action-primary">Guides</p>
           <h2 className="text-section mt-3 text-ink-primary">Plain answers on agents and calendars.</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
@@ -299,7 +303,7 @@ export default function Home() {
           <p className="mt-8">
             <Link href="/guides" className="font-semibold text-action-primary hover:underline">All guides →</Link>
           </p>
-        </div>
+        </Container>
       </section>
 
       <ClosingCta showFreeLine />

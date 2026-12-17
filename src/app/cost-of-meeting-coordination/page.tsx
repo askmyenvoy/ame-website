@@ -3,6 +3,7 @@ import ArticleProductCard from '../components/layer/ArticleProductCard';
 import { explanationPages } from '@/lib/explanation-pages';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
+import Container from '../components/Container';
 
 export const metadata = buildReferenceArticleMetadata(referenceArticle);
 
@@ -16,8 +17,8 @@ export default function CostOfMeetingCoordinationPage() {
         alternateLanguageLabel="→ Lire en Français"
       />
 
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
             <h2 className="text-card text-ink-primary">TL;DR</h2>
             <p className="text-copy-muted">
@@ -137,7 +138,7 @@ export default function CostOfMeetingCoordinationPage() {
               process no longer needs to involve people at all.
             </p>
           </article>
-        </div>
+        </Container>
       </section>
       <ArticleProductCard secondaryHref="/how-it-works" secondaryLabel="How it works" />
     </div>

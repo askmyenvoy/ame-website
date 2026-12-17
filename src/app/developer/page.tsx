@@ -6,6 +6,7 @@ import NextCard from '../components/layer/NextCard';
 import InlineContactLink from '../connect/InlineContactLink';
 import { ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
+import Container from '../components/Container';
 
 const linkClass = 'text-action-primary hover:underline';
 
@@ -55,8 +56,8 @@ export default function DeveloperPage() {
     <div className="developer-page min-h-screen bg-night text-on-dark-body">
       <ReferenceArticleJsonLd config={referenceArticle} />
 
-      <section className="section-standard">
-        <div className="container-4xl">
+      <section className="section-y section-standard">
+        <Container width="read">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
             <h1 className="text-page text-ink-primary">{referenceArticle.headline}</h1>
             <p>
@@ -150,7 +151,7 @@ export default function DeveloperPage() {
               </Link>
             </p>
           </article>
-        </div>
+        </Container>
       </section>
       <NextCard href="/how-it-works" title="How it works" line="One Envoy, three ways in." />
       <ClosingCta />

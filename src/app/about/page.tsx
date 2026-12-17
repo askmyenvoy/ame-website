@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Button from '../components/Button';
 import LoginButton from '../components/LoginButton';
+import Container from '../components/Container';
 
 export const metadata: Metadata = {
   title: 'About',
@@ -34,8 +35,8 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="band-dark">
-        <div className="shell py-16">
+      <section className="section-y band-dark">
+        <Container>
           <div className="flow-md items-center">
             <p className="eyebrow text-center text-on-dark-muted">About</p>
             <h1 className="text-page text-center text-white">
@@ -52,12 +53,12 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Founder Story Section */}
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
           <div className="split-layout">
             {/* Founder Image */}
             <div className="w-full lg:w-1/2 flex justify-center">
@@ -107,12 +108,12 @@ export default function AboutPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Join Us CTA */}
-      <section className="section-standard bg-surface-base">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-base">
+        <Container width="read">
           <div className="cta-row justify-center">
             <LoginButton size="large" className="px-10">
               Get your Envoy
@@ -121,7 +122,7 @@ export default function AboutPage() {
               Explore our milestones
             </Button>
           </div>
-        </div>
+        </Container>
       </section>
     </div>
   );

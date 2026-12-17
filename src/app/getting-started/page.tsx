@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Container from '../components/Container';
 
 export const metadata: Metadata = {
   title: 'Get started with Ask My Envoy',
@@ -32,8 +33,8 @@ export default function GettingStartedPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="band-dark">
-        <div className="shell py-16">
+      <section className="section-y band-dark">
+        <Container>
           <div className="flow-md items-center">
             <h1 className="text-page text-center text-white">
               Getting started
@@ -43,12 +44,12 @@ export default function GettingStartedPage() {
               Set up your account, connect your calendar, and get your Envoy ready to work.
             </p>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Step 1 */}
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="w-full rounded-2xl border border-line-default bg-surface-base p-2 shadow-sm">
@@ -74,12 +75,12 @@ export default function GettingStartedPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Step 2 */}
-      <section className="section-standard bg-surface-base">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-base">
+        <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
@@ -104,12 +105,12 @@ export default function GettingStartedPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Step 3 */}
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="w-full rounded-2xl border border-line-default bg-surface-base p-2 shadow-sm">
@@ -134,12 +135,12 @@ export default function GettingStartedPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Step 4 */}
-      <section className="section-standard bg-surface-base">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-base">
+        <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
@@ -169,7 +170,7 @@ export default function GettingStartedPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
     </div>
   );

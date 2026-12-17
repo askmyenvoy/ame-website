@@ -4,6 +4,7 @@ import ExplanationPageHero from '../components/ExplanationPageHero';
 import { explanationPages } from '@/lib/explanation-pages';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
+import Container from '../components/Container';
 
 export const metadata = buildReferenceArticleMetadata(referenceArticle);
 
@@ -291,8 +292,8 @@ export default function MeetingCoordinationPage() {
         alternateLanguageLabel="→ Lire en Français"
       />
 
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
             <h1 className="text-page text-ink-primary">
               {referenceArticle.headline}
@@ -500,7 +501,7 @@ export default function MeetingCoordinationPage() {
               that status quo.
             </p>
           </article>
-        </div>
+        </Container>
       </section>
       <ArticleProductCard secondaryHref="/how-it-works" secondaryLabel="How it works" />
     </div>

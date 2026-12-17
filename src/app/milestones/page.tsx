@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import ClosingCta from '../components/layer/ClosingCta';
+import Container from '../components/Container';
 
 type Milestone = {
   period: string;
@@ -145,8 +146,8 @@ export const metadata: Metadata = {
 export default function MilestonesPage() {
   return (
     <div className="min-h-screen">
-      <section className="band-dark">
-        <div className="shell py-16">
+      <section className="section-y band-dark">
+        <Container>
           <div className="flow-md items-center text-center">
             <h1 className="text-page text-white">Building Ask My Envoy</h1>
             <div className="max-w-3xl text-on-dark-muted stack-sm">
@@ -158,11 +159,11 @@ export default function MilestonesPage() {
               </p>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
           <article className="mx-auto mb-14 max-w-4xl stack-sm text-body text-copy-primary">
             <p>
               The first working prototype dates back to June 2025, built on top of the TsunAImi platform. It already connected Google and Microsoft calendars through MCP and could coordinate a basic booking across multiple calendars.
@@ -191,7 +192,7 @@ export default function MilestonesPage() {
               </article>
             ))}
           </div>
-        </div>
+        </Container>
       </section>
       <ClosingCta />
     </div>

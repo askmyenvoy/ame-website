@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Bot, ChevronDown, Menu, QrCode, ShieldCheck, Workflow, X } from 'lucide-react';
 import LoginButton from './LoginButton';
+import Container from './Container';
 
 const productItems = [
   {
@@ -123,7 +124,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-night-800/95 text-white backdrop-blur-md">
-      <div className="shell flex h-[72px] items-center justify-between gap-4">
+      <Container className="flex h-[72px] items-center justify-between gap-4">
         <Link href="/" className="shrink-0 focus-ring rounded-md" aria-label="Ask My Envoy">
           <Image
             src="/logo/ask-my-envoy-logo-white.svg"
@@ -219,7 +220,7 @@ export default function Header() {
             {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
-      </div>
+      </Container>
 
       {mobileOpen ? (
         <div

@@ -4,6 +4,7 @@ import { EyeOff, ScanLine, ShieldCheck } from 'lucide-react';
 import LoginButton from '../components/LoginButton';
 import ClosingCta from '../components/layer/ClosingCta';
 import NextCard from '../components/layer/NextCard';
+import Container from '../components/Container';
 
 const description =
   "Publish your Envoy card and share it by link, QR code or handle. Other people's agents book meetings with you under your rules, without your calendar.";
@@ -35,8 +36,8 @@ const faqs = [
 export default function EnvoyCardPage() {
   return (
     <div>
-      <section className="band-dark">
-        <div className="shell grid items-center gap-10 py-16 md:py-20 lg:grid-cols-2">
+      <section className="section-y band-dark">
+        <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div>
             <p className="text-label text-on-dark-muted">Product / Your Envoy card</p>
             <p className="mt-4 text-label text-on-dark-muted">Envoy card</p>
@@ -67,11 +68,11 @@ export default function EnvoyCardPage() {
             </div>
             <figcaption className="mt-3 text-label text-on-dark-muted">Illustration</figcaption>
           </figure>
-        </div>
+        </Container>
       </section>
 
-      <section className="bg-white">
-        <div className="shell py-20">
+      <section className="section-y bg-white">
+        <Container>
           <h2 className="text-section text-ink-primary">Share it. Their agent books.</h2>
           <ol className="mt-8 grid gap-6 md:grid-cols-3">
             {[
@@ -86,20 +87,20 @@ export default function EnvoyCardPage() {
               </li>
             ))}
           </ol>
-        </div>
+        </Container>
       </section>
 
-      <section className="band-paper">
-        <div className="shell py-20">
+      <section className="section-y band-paper">
+        <Container>
           <h2 className="text-section text-ink-primary">Who&apos;s asking comes first.</h2>
           <p className="mt-6 max-w-3xl text-body text-copy-primary">
             Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. But your trust layer first asks who&apos;s asking. Depending on your settings, that means signing in to confirm who they are. If they aren&apos;t on your trusted list yet, they send a request, and you decide.
           </p>
-        </div>
+        </Container>
       </section>
 
-      <section className="bg-white">
-        <div className="shell space-y-8 py-20">
+      <section className="section-y bg-white">
+        <Container className="space-y-8">
           <h2 className="text-section text-ink-primary">What stays with you</h2>
           {[
             [EyeOff, 'Your calendar stays private.', 'Their agent only gets the times your Envoy offers.'],
@@ -117,11 +118,11 @@ export default function EnvoyCardPage() {
               </div>
             );
           })}
-        </div>
+        </Container>
       </section>
 
-      <section className="band-paper">
-        <div className="shell max-w-3xl py-20">
+      <section className="section-y band-paper">
+        <Container>
           <h2 className="text-section text-ink-primary">Questions</h2>
           <div className="mt-6 divide-y divide-line-default border-y border-line-default">
             {faqs.map(([q, a]) => (
@@ -139,7 +140,7 @@ export default function EnvoyCardPage() {
               </p>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       <NextCard href="/trust-and-control" title="Trust & Control" line="Your rules decide who gets through." />

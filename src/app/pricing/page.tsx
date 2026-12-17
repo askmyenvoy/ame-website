@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { CheckIcon } from '@heroicons/react/24/solid';
 import LoginButton from '../components/LoginButton';
 import ContactButton from '../components/ContactButton';
+import Container from '../components/Container';
 
 export const metadata: Metadata = {
   title: 'Pricing',
@@ -34,8 +35,8 @@ export default function PricingPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="band-dark">
-        <div className="shell py-16">
+      <section className="section-y band-dark">
+        <Container>
           <div className="flow-md items-center">
             <h1 className="text-page text-center text-white">
               Three ways to use Ask My Envoy
@@ -45,12 +46,12 @@ export default function PricingPage() {
               Connect your calendar for free, or get your own Envoy and pay per completion or through a monthly subscription.
             </p>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Pricing Cards */}
-      <section className="section-loose bg-surface-soft">
-        <div className="container-7xl">
+      <section className="section-y section-loose bg-surface-soft">
+        <Container>
           <div className="grid-three items-stretch pt-3">
             <div className="bg-surface-base rounded-2xl p-8 md:p-10 flex flex-col h-full border border-line-default shadow-sm">
               <h2 className="text-card text-ink-primary mb-6">
@@ -58,7 +59,7 @@ export default function PricingPage() {
               </h2>
 
               <div className="mb-2">
-                <span className="text-page font-semibold text-emphasis-primary">Free</span>
+                <span className="text-page font-semibold text-ink-primary">Free</span>
               </div>
 
               <p className="text-body text-copy-muted mb-6">
@@ -103,7 +104,7 @@ export default function PricingPage() {
               </h2>
 
               <div className="mb-2">
-                <span className="text-section text-page font-semibold text-emphasis-primary ">
+                <span className="text-section text-page font-semibold text-ink-primary ">
                   €0.30 / booking
                 </span>
               </div>
@@ -159,7 +160,7 @@ export default function PricingPage() {
               </h2>
 
               <div className="mb-2">
-                <span className="text-section text-page font-semibold text-emphasis-primary ">
+                <span className="text-section text-page font-semibold text-ink-primary ">
                   €29 / month
                 </span>
               </div>
@@ -204,12 +205,12 @@ export default function PricingPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* FAQ Section */}
-      <section className="section-standard bg-surface-base">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-base">
+        <Container width="read">
           <h2 className="text-section text-center text-ink-primary">
             Frequently asked questions
           </h2>
@@ -349,12 +350,12 @@ export default function PricingPage() {
               </p>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Contact CTA */}
-      <section className="section-loose bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-loose bg-surface-soft">
+        <Container width="read">
           <div className="max-w-3xl mx-auto rounded-2xl border border-line-default bg-surface-soft p-8 md:p-10 text-center transition-all duration-300 hover:scale-105 hover:shadow-xl cursor-pointer">
             <h2 className="text-section text-ink-primary mb-4">
               Still have a question?
@@ -366,7 +367,7 @@ export default function PricingPage() {
               Contact us
             </ContactButton>
           </div>
-        </div>
+        </Container>
       </section>
     </div>
   );

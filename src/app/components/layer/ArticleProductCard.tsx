@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import LoginButton from '../LoginButton';
+import Container from '../Container';
 
 export default function ArticleProductCard({
   french = false,
@@ -11,7 +12,8 @@ export default function ArticleProductCard({
   secondaryLabel?: string;
 }) {
   return (
-    <section className="shell py-12">
+    <section className="section-y">
+      <Container>
       <div className="card-dark">
         <p className="font-display text-card text-white">
           {french ? 'La couche agentique entre les agendas.' : 'The agentic layer between calendars.'}
@@ -28,6 +30,7 @@ export default function ArticleProductCard({
           </Link>
         </div>
       </div>
+      </Container>
     </section>
   );
 }

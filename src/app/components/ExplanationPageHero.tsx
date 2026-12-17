@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Container from './Container';
 
 type ExplanationPageHeroProps = {
   backLabel?: string;
@@ -13,8 +14,8 @@ export default function ExplanationPageHero({
   french = false,
 }: ExplanationPageHeroProps) {
   return (
-    <section className="band-dark">
-      <div className="shell flex items-center justify-between gap-4 py-8">
+    <section className="section-y band-dark">
+      <Container className="flex items-center justify-between gap-4">
         <p className="text-label text-on-dark-muted">
           <Link href="/guides" className="hover:text-white">Guides</Link>
           {french ? ' / En français' : ''}
@@ -24,7 +25,7 @@ export default function ExplanationPageHero({
             {alternateLanguageLabel}
           </Link>
         ) : null}
-      </div>
+      </Container>
     </section>
   );
 }

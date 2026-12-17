@@ -5,6 +5,7 @@ import { referenceArticle as costArticle } from '../cost-of-meeting-coordination
 import { referenceArticle as costArticleFr } from '../fr/cout-coordination-reunions/reference-article.config';
 import { referenceArticle as meetingArticleFr } from '../fr/coordination-reunions/reference-article.config';
 import { referenceArticle as meetingArticle } from '../meeting-coordination/reference-article.config';
+import Container from '../components/Container';
 
 export const metadata: Metadata = {
   title: 'Guides',
@@ -118,18 +119,18 @@ const frenchGuides = [
 export default function GuidesPage() {
   return (
     <div className="min-h-screen">
-      <section className="band-dark">
-        <div className="shell py-16 text-center">
+      <section className="section-y band-dark">
+        <Container className="text-center">
           <p className="eyebrow text-on-dark-muted">Guides</p>
           <h1 className="text-page mt-4 text-white">Guides</h1>
           <p className="mx-auto mt-4 max-w-2xl text-body text-on-dark-muted">
             Plain answers about AI agents, calendars and coordinating meetings with other people.
           </p>
-        </div>
+        </Container>
       </section>
 
-      <section className="bg-white">
-        <div className="shell py-16">
+      <section className="section-y bg-white">
+        <Container>
           <div className="grid gap-6 md:grid-cols-2">
             {englishGuides.slice(5, 7).map((guide) => (
               <Link key={guide.href} href={guide.href} className="card-light block">
@@ -157,7 +158,7 @@ export default function GuidesPage() {
               </Link>
             ))}
           </div>
-        </div>
+        </Container>
       </section>
     </div>
   );
