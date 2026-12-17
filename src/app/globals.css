@@ -343,16 +343,8 @@
 .diagram-root[data-paused='true'] .diagram-booked,
 .diagram-root[data-paused='true'] .diagram-caption,
 .diagram-root[data-paused='true'] .diagram-trusted,
-.diagram-root[data-paused='true'] .diagram-pulse,
-.diagram-root[data-paused='true'] .live-dot {
+.diagram-root[data-paused='true'] .diagram-pulse {
   animation-play-state: paused;
-}
-.live-dot {
-  animation: live-pulse 2s ease-in-out infinite;
-}
-@keyframes live-pulse {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(0.7); opacity: 0.65; }
 }
 .developer-page h1,
 .developer-page h2,
@@ -378,8 +370,7 @@
     animation: none;
     opacity: 1;
   }
-  .diagram-pulse,
-  .live-dot {
+  .diagram-pulse {
     animation: none;
   }
   .reveal {

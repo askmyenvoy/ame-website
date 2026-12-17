@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { EyeOff, ScanLine, ShieldCheck } from 'lucide-react';
 import LoginButton from '../components/LoginButton';
 import ClosingCta from '../components/layer/ClosingCta';
-import LivePill from '../components/layer/LivePill';
 import NextCard from '../components/layer/NextCard';
 
 const description =
@@ -40,7 +39,7 @@ export default function EnvoyCardPage() {
         <div className="shell grid items-center gap-10 py-16 md:py-20 lg:grid-cols-2">
           <div>
             <p className="text-sm text-on-dark-muted">Product / Your Envoy card</p>
-            <p className="mt-4 inline-flex items-center gap-2"><LivePill /><span className="text-sm text-on-dark-muted">Envoy card</span></p>
+            <p className="mt-4 text-sm text-on-dark-muted">Envoy card</p>
             <h1 className="display-l mt-4 text-white">Let other people&apos;s agents book you.</h1>
             <p className="mt-5 max-w-xl text-lg text-on-dark-muted">
               Publish your Envoy card and share it by link, QR code or handle. Their agent reaches your Envoy, your trust layer checks who&apos;s asking, and the meeting is booked under your rules.

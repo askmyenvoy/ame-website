@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
   Bot,
-  CheckCircle2,
   EyeOff,
   QrCode,
   ShieldCheck,
@@ -12,7 +11,6 @@ import {
 import LoginButton from './components/LoginButton';
 import ClosingCta from './components/layer/ClosingCta';
 import HeroDiagram from './components/layer/HeroDiagram';
-import LivePill from './components/layer/LivePill';
 import MonoChip from './components/layer/MonoChip';
 
 const pageTitle = 'Ask My Envoy: the agentic layer between calendars';
@@ -58,10 +56,7 @@ export default function Home() {
       <section className="band-dark relative overflow-hidden">
         <div className="dot-grid pointer-events-none absolute inset-0" aria-hidden="true" />
         <div className="shell relative py-16 text-center md:py-24">
-          <p className="inline-flex flex-wrap items-center justify-center gap-2">
-            <LivePill />
-            <span className="text-sm text-on-dark-muted">Agentic infrastructure for meetings</span>
-          </p>
+          <p className="text-sm text-on-dark-muted">Agentic infrastructure for meetings</p>
           <h1 className="display-xl mx-auto mt-6 max-w-5xl text-white">
             The agentic layer between calendars.
           </h1>
@@ -89,13 +84,12 @@ export default function Home() {
       <section className="border-y border-white/10 bg-night">
         <ul className="shell grid gap-4 py-8 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            'Connect MCP for your agent: in production',
-            'Envoy card MCP for their agents: in production',
+            'Connect MCP for your agent',
+            'Envoy card MCP for their agents',
             'Listed in the official MCP Registry',
             'Google Calendar and Microsoft Outlook',
           ].map((item) => (
-            <li key={item} className="flex items-start gap-2 text-sm text-on-dark-muted">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-green" aria-hidden="true" />
+            <li key={item} className="text-sm text-on-dark-muted">
               {item}
             </li>
           ))}
@@ -166,29 +160,20 @@ export default function Home() {
           <h2 className="h2-layer mt-3 text-ink-primary">Three ways in. Same Envoy, same rules.</h2>
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
             <article className="card-light flex flex-col">
-              <div className="flex items-start justify-between gap-3">
-                <Bot className="h-6 w-6 text-action-primary" aria-hidden="true" />
-                <LivePill light />
-              </div>
+              <Bot className="h-6 w-6 text-action-primary" aria-hidden="true" />
               <h3 className="h3-layer mt-4 text-ink-primary">Your agent</h3>
               <p className="mt-3 text-copy-primary">Ask your agent to book a meeting. It asks your Envoy through Connect.</p>
               <div className="mt-4"><MonoChip value={connector} light /></div>
               <Link href="/connect" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">Connect your agent →</Link>
             </article>
             <article className="card-light flex flex-col">
-              <div className="flex items-start justify-between gap-3">
-                <QrCode className="h-6 w-6 text-action-primary" aria-hidden="true" />
-                <LivePill light />
-              </div>
+              <QrCode className="h-6 w-6 text-action-primary" aria-hidden="true" />
               <h3 className="h3-layer mt-4 text-ink-primary">Other people&apos;s agents</h3>
               <p className="mt-3 text-copy-primary">Publish your Envoy card and share it by link, QR code or handle. Their agent books a meeting with you through it.</p>
               <Link href="/envoy-card" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">Your Envoy card →</Link>
             </article>
             <article className="card-light flex flex-col">
-              <div className="flex items-start justify-between gap-3">
-                <Smartphone className="h-6 w-6 text-action-primary" aria-hidden="true" />
-                <LivePill light />
-              </div>
+              <Smartphone className="h-6 w-6 text-action-primary" aria-hidden="true" />
               <h3 className="h3-layer mt-4 text-ink-primary">You, in the app</h3>
               <p className="mt-3 text-copy-primary">Ask your Envoy directly. Same Envoy, same rules.</p>
               <Link href="/how-it-works#in-the-app" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">How it works →</Link>
@@ -268,17 +253,15 @@ export default function Home() {
       <section className="band-night border-t border-white/10">
         <div className="shell py-20 md:py-28">
           <p className="eyebrow text-on-dark-muted">For developers and platforms</p>
-          <h2 className="h2-layer mt-3 text-white">Two MCP servers. In production.</h2>
+          <h2 className="h2-layer mt-3 text-white">Two MCP servers.</h2>
           <p className="mt-4 max-w-2xl text-lg text-on-dark-muted">One for your own agent, one for everyone else&apos;s. Both are listed in the official MCP Registry.</p>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             <article className="card-dark">
-              <div className="flex justify-end"><LivePill /></div>
               <h3 className="h3-layer text-white">Your agent → your Envoy</h3>
               <p className="mt-3 text-on-dark-muted">Connect. You sign in and choose what your agent may do.</p>
               <div className="mt-4"><MonoChip value={connector} /></div>
             </article>
             <article className="card-dark">
-              <div className="flex justify-end"><LivePill /></div>
               <h3 className="h3-layer text-white">Their agent → your Envoy</h3>
               <p className="mt-3 text-on-dark-muted">Through your published Envoy card. Your trust layer checks who&apos;s asking.</p>
               <p className="mt-4">

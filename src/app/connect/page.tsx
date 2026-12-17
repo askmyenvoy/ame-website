@@ -4,7 +4,6 @@ import Link from 'next/link';
 import LoginButton from '../components/LoginButton';
 import InlineContactLink from './InlineContactLink';
 import ClosingCta from '../components/layer/ClosingCta';
-import LivePill from '../components/layer/LivePill';
 import MonoChip from '../components/layer/MonoChip';
 import NextCard from '../components/layer/NextCard';
 
@@ -34,7 +33,7 @@ export default function ConnectPage() {
         <div className="shell grid items-start gap-10 py-16 lg:grid-cols-2">
           <div>
             <p className="text-sm text-on-dark-muted">Product / Your agent</p>
-            <p className="mt-4 inline-flex items-center gap-2"><LivePill /><span className="text-sm text-on-dark-muted">Connect MCP</span></p>
+            <p className="mt-4 text-sm text-on-dark-muted">Connect MCP</p>
             <h1 className="display-l mt-4 text-white">Connect your agent in a few minutes.</h1>
             <p className="mt-5 text-lg text-on-dark-muted">
               Add Ask My Envoy as a connector. Once the people in your network have established the trust connection, your agent can ask your Envoy to coordinate with them.

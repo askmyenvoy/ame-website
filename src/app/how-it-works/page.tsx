@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { ShieldCheck } from 'lucide-react';
 import LoginButton from '../components/LoginButton';
 import ClosingCta from '../components/layer/ClosingCta';
-import LivePill from '../components/layer/LivePill';
 import MonoChip from '../components/layer/MonoChip';
 import NextCard from '../components/layer/NextCard';
 
@@ -61,7 +60,6 @@ export default function HowItWorksPage() {
       <section id="your-agent" className="band-paper">
         <div className="shell grid gap-8 py-20 lg:grid-cols-2">
           <div>
-            <LivePill light />
             <h2 className="h2-layer mt-4 text-ink-primary">Ask your agent to book a meeting.</h2>
             <p className="mt-4 text-lg text-copy-primary">Your agent asks your Envoy through Connect. Your Envoy coordinates with each person through their Trust Center. Your agent confirms with you before anything is booked.</p>
             <div className="mt-5"><MonoChip value="https://connect.askmyenvoy.com/mcp" light /></div>
@@ -72,7 +70,6 @@ export default function HowItWorksPage() {
 
       <section id="their-agent" className="bg-white">
         <div className="shell py-20">
-          <LivePill light />
           <h2 className="h2-layer mt-4 text-ink-primary">Let other people&apos;s agents book you.</h2>
           <p className="mt-4 max-w-3xl text-lg text-copy-primary">Publish your Envoy card and share it by link, QR code or handle. Their agent reaches your Envoy, your trust layer checks who&apos;s asking, and the meeting is booked under your rules.</p>
           <p className="mt-5"><Link href="/envoy-card" className="font-semibold text-action-primary hover:underline">Your Envoy card →</Link></p>
@@ -81,7 +78,6 @@ export default function HowItWorksPage() {
 
       <section id="in-the-app" className="band-paper">
         <div className="shell py-20">
-          <LivePill light />
           <h2 className="h2-layer mt-4 text-ink-primary">Or ask your Envoy yourself.</h2>
           <p className="mt-4 text-lg text-copy-primary">No need to annoy everyone asking if they&apos;re available next Tuesday.</p>
           <p className="mt-4 text-copy-primary">Once your Envoy is set up, click My Envoy in the top bar to open the conversation.</p>
