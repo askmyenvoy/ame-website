@@ -32,8 +32,8 @@ export default function HowItWorksPage() {
     <div>
       <section className="band-dark">
         <div className="shell py-16 md:py-20">
-          <p className="text-sm text-on-dark-faint">Product / How it works</p>
-          <p className="eyebrow mt-4 text-gold-300">How it works</p>
+          <p className="text-sm text-on-dark-muted">Product / How it works</p>
+          <p className="eyebrow mt-4 text-on-dark-muted">How it works</p>
           <h1 className="display-l mt-4 max-w-3xl text-white">One Envoy. Three ways in.</h1>
           <p className="mt-5 max-w-3xl text-lg text-on-dark-muted">
             Your Envoy is an agentic layer between calendars: a smart API, made of an AI agent and MCP servers, that answers for you under your rules.
@@ -105,8 +105,8 @@ export default function HowItWorksPage() {
 
       <NextCard href="/connect" title="Your agent" line="Connect your agent in a few minutes." />
       <ClosingCta />
-      <p className="bg-night-950 pb-10 text-center">
-        <Link href="/pricing" className="font-semibold text-link-dark hover:underline">See pricing →</Link>
+      <p className="bg-night-800 pb-10 text-center">
+        <Link href="/pricing" className="font-semibold text-accent-lavender hover:underline">See pricing →</Link>
       </p>
     </div>
   );

@@ -14,27 +14,21 @@ const config = {
           hover: '#3C3198',
         },
         night: {
-          950: '#0F0C2E',
-          900: '#17123F',
           800: '#2B2469',
           700: '#3B3195',
+          card: '#29216B',
         },
-        gold: {
-          300: '#E9C84A',
-          500: '#C8A00A',
-          700: '#8A6E00',
-        },
-        live: {
-          400: '#53D874',
-          700: '#1E7A3C',
-        },
-        glow: '#7B70F0',
         'on-dark': {
           DEFAULT: '#FFFFFF',
-          muted: '#C9C5EC',
-          faint: '#948FBF',
+          body: '#EFEFEF',
+          muted: '#D9D9D9',
         },
-        'link-dark': '#A59DFF',
+        accent: {
+          lavender: '#A49DEA',
+          green: '#53D874',
+          sky: '#9CDBFE',
+          'sky-soft': '#C9DAF8',
+        },
         ink: {
           primary: '#292363',
         },
@@ -68,6 +62,9 @@ const config = {
       },
       maxWidth: {
         'container': '1280px',
+      },
+      backgroundImage: {
+        night: 'linear-gradient(225deg, theme("colors.night.800"), theme("colors.night.700"), theme("colors.night.800"))',
       },
     },
   },

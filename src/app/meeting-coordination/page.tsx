@@ -29,11 +29,11 @@ function CoordinationNestedLayersDiagram({
   tools,
 }: CoordinationNestedLayersDiagramProps) {
   /** Match tailwind.config.ts surface / line / ink tokens */
-  const surfaceBase = '#FFFFFF';
-  const surfaceSoft = '#F7F6FC';
-  const lineDefault = '#E4E2EF';
-  const inkPrimary = '#292363';
-  const copyMuted = '#50576A';
+  const surfaceBase = 'var(--color-surface)';
+  const surfaceSoft = 'var(--color-surface-soft)';
+  const lineDefault = 'var(--color-line)';
+  const inkPrimary = 'var(--color-ink)';
+  const copyMuted = 'var(--color-copy)';
   const font = 'Inter, system-ui, sans-serif';
   const ringStroke = 2;
   const titleId = `${diagramId}-diagram-title`;

@@ -52,7 +52,7 @@ function McpEndpoint({ title, url }: { title: string; url: string }) {
 
 export default function DeveloperPage() {
   return (
-    <div className="developer-page min-h-screen">
+    <div className="developer-page min-h-screen bg-night text-on-dark-body">
       <ReferenceArticleJsonLd config={referenceArticle} />
 
       <section className="section-standard">

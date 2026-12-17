@@ -15,11 +15,11 @@ export default function NextCard({
       <div className="shell py-12">
         <Link href={href} className="group flex items-center justify-between gap-6 rounded-[20px] focus-ring">
           <span>
-            <span className="text-[13px] font-semibold text-gold-300">Keep reading</span>
+            <span className="text-[13px] font-semibold text-on-dark-muted">Keep reading</span>
             <span className="mt-2 block font-display text-2xl font-semibold text-white">{title}</span>
             <span className="mt-2 block text-on-dark-muted">{line}</span>
           </span>
-          <ArrowRight className="h-6 w-6 shrink-0 text-glow transition group-hover:translate-x-0.5" aria-hidden="true" />
+          <ArrowRight className="h-6 w-6 shrink-0 text-accent-lavender transition group-hover:translate-x-0.5" aria-hidden="true" />
         </Link>
       </div>
     </section>

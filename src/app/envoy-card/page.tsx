@@ -39,7 +39,7 @@ export default function EnvoyCardPage() {
       <section className="band-dark">
         <div className="shell grid items-center gap-10 py-16 md:py-20 lg:grid-cols-2">
           <div>
-            <p className="text-sm text-on-dark-faint">Product / Your Envoy card</p>
+            <p className="text-sm text-on-dark-muted">Product / Your Envoy card</p>
             <p className="mt-4 inline-flex items-center gap-2"><LivePill /><span className="text-sm text-on-dark-muted">Envoy card</span></p>
             <h1 className="display-l mt-4 text-white">Let other people&apos;s agents book you.</h1>
             <p className="mt-5 max-w-xl text-lg text-on-dark-muted">
@@ -51,7 +51,7 @@ export default function EnvoyCardPage() {
             </div>
           </div>
           <figure className="card-dark" aria-label="Illustration of an Envoy card. The name Alex Martin is a placeholder, with a decorative QR block and the line Ask my Envoy.">
-            <div className="rounded-2xl border border-white/15 bg-night-950/50 p-6">
+            <div className="rounded-2xl border border-white/15 bg-night-card p-6">
               <p className="font-display text-2xl font-semibold text-white">Alex Martin</p>
               <div className="mt-5 grid w-24 grid-cols-5 gap-1" aria-hidden="true">
                 {[
@@ -66,7 +66,7 @@ export default function EnvoyCardPage() {
               </div>
               <p className="mt-5 text-sm text-on-dark-muted">Ask my Envoy</p>
             </div>
-            <figcaption className="mt-3 text-xs text-on-dark-faint">Illustration</figcaption>
+            <figcaption className="mt-3 text-xs text-on-dark-muted">Illustration</figcaption>
           </figure>
         </div>
       </section>

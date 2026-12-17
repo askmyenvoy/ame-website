@@ -37,7 +37,7 @@ export default function AboutPage() {
       <section className="band-dark">
         <div className="shell py-16">
           <div className="flow-md items-center">
-            <p className="eyebrow text-center text-gold-300">About</p>
+            <p className="eyebrow text-center text-on-dark-muted">About</p>
             <h1 className="hero-heading text-center text-white">
               Why I built Ask My Envoy
             </h1>

@@ -16,7 +16,7 @@ export default function ClosingCta({ showFreeLine = false }: { showFreeLine?: bo
           </Link>
         </div>
         {showFreeLine ? (
-          <p className="mt-4 text-sm text-on-dark-faint">
+          <p className="mt-4 text-sm text-on-dark-muted">
             Your first 5 completed bookings are free. No credit card required.
           </p>
         ) : null}

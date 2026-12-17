@@ -67,17 +67,17 @@ export default function Home() {
           </h1>
           <p className="mx-auto mt-5 max-w-3xl text-lg leading-relaxed text-on-dark-muted md:text-xl">
             Your Envoy is an agentic layer between calendars: a smart API, made of an AI agent and MCP servers, that answers for you{' '}
-            <span className="text-gold-500">under your rules.</span>
+            <span className="text-emphasis-primary">under your rules.</span>
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Link href="/connect" className="btn-primary w-full shadow-[0_0_0_1px_rgba(123,112,240,0.45),0_12px_48px_rgba(75,63,191,0.35)] sm:w-auto">
+            <Link href="/connect" className="btn-primary w-full shadow-lg sm:w-auto">
               Connect your agent
             </Link>
             <LoginButton variant="light" className="w-full !h-[52px] !rounded-xl !border-white/40 !bg-transparent !text-white hover:!bg-white/10 sm:w-auto">
               Get my Envoy
             </LoginButton>
           </div>
-          <p className="mt-4 text-sm text-on-dark-faint">
+          <p className="mt-4 text-sm text-on-dark-muted">
             Your first 5 completed bookings are free. No credit card required.
           </p>
           <div className="mt-12">
@@ -86,7 +86,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="border-y border-white/10 bg-night-900">
+      <section className="border-y border-white/10 bg-night">
         <ul className="shell grid gap-4 py-8 sm:grid-cols-2 lg:grid-cols-4">
           {[
             'Connect MCP for your agent: in production',
@@ -95,7 +95,7 @@ export default function Home() {
             'Google Calendar and Microsoft Outlook',
           ].map((item) => (
             <li key={item} className="flex items-start gap-2 text-sm text-on-dark-muted">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-live-400" aria-hidden="true" />
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-green" aria-hidden="true" />
               {item}
             </li>
           ))}
@@ -133,13 +133,13 @@ export default function Home() {
       <section className="band-night">
         <div className="shell grid items-center gap-12 py-20 md:py-28 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <p className="eyebrow text-gold-300">The smart API</p>
+            <p className="eyebrow text-on-dark-muted">The smart API</p>
             <h2 className="h2-layer mt-3 text-white">Think of it as a smart API between two calendars.</h2>
             <p className="mt-6 text-lg text-on-dark-muted">
               It isn&apos;t a plain endpoint. It&apos;s an AI agent with its own MCP servers that understands the request, checks who&apos;s asking, and books only what your rules allow. Neither calendar is ever shared.
             </p>
             <p className="mt-6">
-              <Link href="/developer" className="font-semibold text-link-dark hover:underline focus-ring">
+              <Link href="/developer" className="font-semibold text-accent-lavender hover:underline focus-ring">
                 For developers →
               </Link>
             </p>
@@ -151,7 +151,7 @@ export default function Home() {
               ['03 · booking', 'Books under your rules', 'Only the times your rules allow.'],
             ].map(([tag, title, line]) => (
               <div key={tag} className="card-dark">
-                <p className="font-mono text-xs text-gold-300">{tag}</p>
+                <p className="font-mono text-xs text-on-dark-muted">{tag}</p>
                 <p className="mt-2 font-display text-xl font-semibold text-white">{title}</p>
                 <p className="mt-1 text-on-dark-muted">{line}</p>
               </div>
@@ -244,7 +244,7 @@ export default function Home() {
 
       <section className="band-dark">
         <div className="shell py-20 md:py-28">
-          <p className="eyebrow text-gold-300">How it works</p>
+          <p className="eyebrow text-on-dark-muted">How it works</p>
           <h2 className="h2-layer mt-3 text-white">From request to booked, in three steps.</h2>
           <ol className="mt-10 grid gap-8 md:grid-cols-3">
             {[
@@ -253,21 +253,21 @@ export default function Home() {
               ['3', 'The meeting is booked. Neither calendar is shared.', "Nobody saw anyone's calendar.", true],
             ].map(([n, title, line, gold]) => (
               <li key={String(n)}>
-                <span className={`inline-flex h-10 w-10 items-center justify-center rounded-full border font-display font-semibold ${gold ? 'border-gold-500 bg-gold-500 text-night-950' : 'border-gold-500 text-gold-300'}`}>{n}</span>
+                <span className={`inline-flex h-10 w-10 items-center justify-center rounded-full border font-display font-semibold ${gold ? 'border-emphasis-primary bg-emphasis-primary text-ink-primary' : 'border-emphasis-primary text-on-dark-muted'}`}>{n}</span>
                 <p className="mt-4 font-display text-xl font-semibold text-white">{title}</p>
                 <p className="mt-2 text-on-dark-muted">{line}</p>
               </li>
             ))}
           </ol>
           <p className="mt-8">
-            <Link href="/how-it-works" className="font-semibold text-link-dark hover:underline">See how it works →</Link>
+            <Link href="/how-it-works" className="font-semibold text-accent-lavender hover:underline">See how it works →</Link>
           </p>
         </div>
       </section>
 
       <section className="band-night border-t border-white/10">
         <div className="shell py-20 md:py-28">
-          <p className="eyebrow text-gold-300">For developers and platforms</p>
+          <p className="eyebrow text-on-dark-muted">For developers and platforms</p>
           <h2 className="h2-layer mt-3 text-white">Two MCP servers. In production.</h2>
           <p className="mt-4 max-w-2xl text-lg text-on-dark-muted">One for your own agent, one for everyone else&apos;s. Both are listed in the official MCP Registry.</p>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
@@ -282,17 +282,17 @@ export default function Home() {
               <h3 className="h3-layer text-white">Their agent → your Envoy</h3>
               <p className="mt-3 text-on-dark-muted">Through your published Envoy card. Your trust layer checks who&apos;s asking.</p>
               <p className="mt-4">
-                <Link href="/developer" className="font-semibold text-link-dark hover:underline">Details on Developers →</Link>
+                <Link href="/developer" className="font-semibold text-accent-lavender hover:underline">Details on Developers →</Link>
               </p>
             </article>
           </div>
           <div className="card-dark mt-6 flex flex-col gap-4 md:flex-row md:items-center">
-            <Workflow className="h-10 w-10 shrink-0 text-gold-300" aria-hidden="true" />
+            <Workflow className="h-10 w-10 shrink-0 text-on-dark-muted" aria-hidden="true" />
             <p className="text-lg text-white">
               If your product knows when two people agreed to meet, hand it to each person&apos;s Envoy.{' '}
-              <span className="text-gold-500">One generic handoff.</span>
+              <span className="text-emphasis-primary">One generic handoff.</span>
             </p>
-            <Link href="/developer" className="shrink-0 font-semibold text-link-dark hover:underline">For developers →</Link>
+            <Link href="/developer" className="shrink-0 font-semibold text-accent-lavender hover:underline">For developers →</Link>
           </div>
         </div>
       </section>

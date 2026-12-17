@@ -15,7 +15,7 @@ export default function ExplanationPageHero({
   return (
     <section className="band-dark">
       <div className="shell flex items-center justify-between gap-4 py-8">
-        <p className="text-sm text-on-dark-faint">
+        <p className="text-sm text-on-dark-muted">
           <Link href="/guides" className="hover:text-white">Guides</Link>
           {french ? ' / En français' : ''}
         </p>

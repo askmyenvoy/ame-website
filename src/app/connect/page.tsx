@@ -33,7 +33,7 @@ export default function ConnectPage() {
       <section className="band-dark">
         <div className="shell grid items-start gap-10 py-16 lg:grid-cols-2">
           <div>
-            <p className="text-sm text-on-dark-faint">Product / Your agent</p>
+            <p className="text-sm text-on-dark-muted">Product / Your agent</p>
             <p className="mt-4 inline-flex items-center gap-2"><LivePill /><span className="text-sm text-on-dark-muted">Connect MCP</span></p>
             <h1 className="display-l mt-4 text-white">Connect your agent in a few minutes.</h1>
             <p className="mt-5 text-lg text-on-dark-muted">
@@ -41,12 +41,12 @@ export default function ConnectPage() {
             </p>
           </div>
           <div id="connector" className="card-dark">
-            <p className="text-sm font-semibold uppercase tracking-wide text-gold-300">Connector address</p>
+            <p className="text-sm font-semibold uppercase tracking-wide text-on-dark-muted">Connector address</p>
             <div className="mt-4"><MonoChip value={connectorAddress} /></div>
             <p className="mt-4 text-sm text-on-dark-muted">
               Paste this address into your agent as a connector. It isn&apos;t a web page: if you open it in a browser you&apos;ll see a short line of technical text, and that&apos;s expected.
             </p>
-            <p className="mt-3 text-sm text-on-dark-faint">Setup took about three minutes in our test.</p>
+            <p className="mt-3 text-sm text-on-dark-muted">Setup took about three minutes in our test.</p>
           </div>
         </div>
         <p className="shell pb-12 text-sm text-on-dark-muted">Your agent → Your Envoy (Your rules) → Their Trust Center.</p>
@@ -90,10 +90,10 @@ export default function ConnectPage() {
             <div>
               <h3 className="h3-layer text-ink-primary">It can</h3>
               <ul className="mt-4 space-y-3 text-copy-primary">
-                <li className="flex gap-2"><Check className="mt-1 h-4 w-4 text-live-700" aria-hidden="true" />Check your setup and who it is acting for.</li>
-                <li className="flex gap-2"><Check className="mt-1 h-4 w-4 text-live-700" aria-hidden="true" />Set up your plan, working hours and Envoy address, after you approve each change.</li>
-                <li className="flex gap-2"><Check className="mt-1 h-4 w-4 text-live-700" aria-hidden="true" />See who is in your network and who it can book.</li>
-                <li className="flex gap-2"><Check className="mt-1 h-4 w-4 text-live-700" aria-hidden="true" />Ask your Envoy to coordinate a meeting with people in your network, once the trust connection is established, then confirm with you before booking.</li>
+                <li className="flex gap-2"><Check className="mt-1 h-4 w-4 text-ink-primary" aria-hidden="true" />Check your setup and who it is acting for.</li>
+                <li className="flex gap-2"><Check className="mt-1 h-4 w-4 text-ink-primary" aria-hidden="true" />Set up your plan, working hours and Envoy address, after you approve each change.</li>
+                <li className="flex gap-2"><Check className="mt-1 h-4 w-4 text-ink-primary" aria-hidden="true" />See who is in your network and who it can book.</li>
+                <li className="flex gap-2"><Check className="mt-1 h-4 w-4 text-ink-primary" aria-hidden="true" />Ask your Envoy to coordinate a meeting with people in your network, once the trust connection is established, then confirm with you before booking.</li>
               </ul>
             </div>
             <div>

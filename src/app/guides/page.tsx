@@ -120,7 +120,7 @@ export default function GuidesPage() {
     <div className="min-h-screen">
       <section className="band-dark">
         <div className="shell py-16 text-center">
-          <p className="eyebrow text-gold-300">Guides</p>
+          <p className="eyebrow text-on-dark-muted">Guides</p>
           <h1 className="display-l mt-4 text-white">Guides</h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-on-dark-muted">
             Plain answers about AI agents, calendars and coordinating meetings with other people.

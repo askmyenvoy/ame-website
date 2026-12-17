@@ -68,12 +68,12 @@ export default function Footer({ versionLabel }: FooterProps) {
   };
 
   return (
-    <footer className="bg-night-950 text-on-dark-muted">
+    <footer className="bg-night-800 text-on-dark-muted">
       <div className="border-b border-white/10">
         <div className="shell py-10 text-center">
           <p className="display-l text-white">
             Your agent doesn&apos;t need everyone&apos;s calendar.{' '}
-            <span className="text-gold-500">It needs your Envoy.</span>
+            <span className="text-emphasis-primary">It needs your Envoy.</span>
           </p>
         </div>
       </div>
@@ -113,7 +113,7 @@ export default function Footer({ versionLabel }: FooterProps) {
               The trusted coordination layer between your agent and your network.
             </p>
           </div>
-          <p className="text-xs text-on-dark-faint">
+          <p className="text-xs text-on-dark-muted">
             © {currentYear} Ask My Envoy. All rights reserved. {versionLabel}
           </p>
         </div>

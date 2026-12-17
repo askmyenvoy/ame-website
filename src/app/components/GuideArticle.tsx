@@ -97,13 +97,13 @@ export function GuideArticle({
       <ReferenceArticleJsonLd config={toReferenceConfig(config)} />
       <section className="band-dark">
         <div className="shell py-14">
-          <p className="text-sm text-on-dark-faint">
+          <p className="text-sm text-on-dark-muted">
             <Link href="/guides" className="hover:text-white">Guides</Link>
             {' / '}
             <span>{config.headline}</span>
           </p>
           <h1 className="display-l mt-4 max-w-4xl text-white">{config.headline}</h1>
-          <p className="mt-4 text-sm text-on-dark-faint">
+          <p className="mt-4 text-sm text-on-dark-muted">
             <ReadingMeta targetId="guide-body" />
             {' · '}
             Updated {formatGuideDate(config.dateModified)}

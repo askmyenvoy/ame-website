@@ -18,7 +18,7 @@ export default function TermsPage() {
           <h1 className="display-l text-white mb-4">
               Terms of Service
             </h1>
-            <p className="text-sm text-on-dark-faint">Last updated: October 2026</p>
+            <p className="text-sm text-on-dark-muted">Last updated: October 2026</p>
           </div>
       </section>
       <section className="bg-white">

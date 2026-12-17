@@ -118,11 +118,11 @@ export default function Header() {
 
   const desktopLink = (active: boolean) =>
     `nav-text px-1 py-2 transition-colors focus-ring ${
-      active ? 'text-white underline decoration-glow decoration-2 underline-offset-8' : 'text-on-dark-muted hover:text-white'
+      active ? 'text-white underline decoration-accent-lavender decoration-2 underline-offset-8' : 'text-on-dark-muted hover:text-white'
     }`;
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-night-950/95 text-white backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-night-800/95 text-white backdrop-blur-md">
       <div className="shell flex h-[72px] items-center justify-between gap-4">
         <Link href="/" className="shrink-0 focus-ring rounded-md" aria-label="Ask My Envoy">
           <Image
@@ -157,7 +157,7 @@ export default function Header() {
             {productOpen ? (
               <div
                 id={panelId}
-                className="absolute left-0 top-full z-50 w-[560px] rounded-[20px] border border-white/15 bg-night-900 p-4 shadow-[0_16px_48px_rgba(15,12,46,0.45)]"
+                className="absolute left-0 top-full z-50 w-[560px] rounded-[20px] border border-white/15 bg-night-800 p-4 shadow-lg"
               >
                 <div className="grid grid-cols-2 gap-2">
                   {productItems.map((item) => {
@@ -169,7 +169,7 @@ export default function Header() {
                         className="rounded-2xl p-3 hover:bg-white/5 focus-ring"
                       >
                         <span className="flex items-start gap-3">
-                          <Icon className="mt-0.5 h-5 w-5 text-glow" aria-hidden="true" />
+                          <Icon className="mt-0.5 h-5 w-5 text-accent-lavender" aria-hidden="true" />
                           <span>
                             <span className="block text-sm font-semibold text-white">{item.title}</span>
                             <span className="mt-1 block text-sm text-on-dark-muted">{item.line}</span>
@@ -180,10 +180,10 @@ export default function Header() {
                   })}
                 </div>
                 <div className="mt-3 flex items-center justify-between gap-4 border-t border-white/10 px-2 pt-3">
-                  <Link href="/getting-started" className="text-sm font-semibold text-link-dark hover:underline focus-ring">
+                  <Link href="/getting-started" className="text-sm font-semibold text-accent-lavender hover:underline focus-ring">
                     Get started →
                   </Link>
-                  <p className="text-right text-xs text-on-dark-faint">
+                  <p className="text-right text-xs text-on-dark-muted">
                     Your agent doesn&apos;t need everyone&apos;s calendar. It needs your Envoy.
                   </p>
                 </div>
@@ -225,9 +225,9 @@ export default function Header() {
         <div
           id={mobileId}
           ref={mobileRef}
-          className="fixed inset-0 top-[72px] z-40 overflow-y-auto bg-night-950 px-5 py-6 lg:hidden"
+          className="fixed inset-0 top-[72px] z-40 overflow-y-auto bg-night-800 px-5 py-6 lg:hidden"
         >
-          <p className="eyebrow text-gold-300">Product</p>
+          <p className="eyebrow text-on-dark-muted">Product</p>
           <div className="mt-3 space-y-2">
             {productItems.map((item) => (
               <Link key={item.href} href={item.href} className="block rounded-2xl px-2 py-3 focus-ring" onClick={() => setMobileOpen(false)}>

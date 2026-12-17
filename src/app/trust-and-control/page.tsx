@@ -29,13 +29,13 @@ export default function TrustAndControlPage() {
     <div>
       <section className="band-dark">
         <div className="shell py-16 md:py-20">
-          <p className="text-sm text-on-dark-faint">Product / Trust &amp; Control</p>
-          <p className="eyebrow mt-4 text-gold-300">Trust &amp; Control</p>
+          <p className="text-sm text-on-dark-muted">Product / Trust &amp; Control</p>
+          <p className="eyebrow mt-4 text-on-dark-muted">Trust &amp; Control</p>
           <h1 className="display-l mt-4 max-w-4xl text-white">An Envoy should never know more than it needs to.</h1>
           <p className="mt-5 max-w-3xl text-lg text-on-dark-muted">
             You control who gets access to your calendar and what they can do with it. Your own Envoy may need broader access to work for you. Someone else&apos;s Envoy only needs what&apos;s necessary to coordinate with you.
           </p>
-          <p className="mt-6 text-sm text-gold-300">Who&apos;s asking · Your trusted list · Your rules</p>
+          <p className="mt-6 text-sm text-on-dark-muted">Who&apos;s asking · Your trusted list · Your rules</p>
         </div>
       </section>
 
@@ -63,7 +63,7 @@ export default function TrustAndControlPage() {
               <p className="mt-3 text-copy-primary">It can only access whether you are free or busy during the requested period. It cannot read your meeting titles, participants, descriptions, locations or any other event details in your calendar.</p>
             </article>
             <article className="card-featured">
-              <p className="font-mono text-xs text-gold-700">full details, for you</p>
+              <p className="font-mono text-xs text-ink-primary">full details, for you</p>
               <h3 className="mt-3 font-display text-xl text-ink-primary">If it&apos;s your own Envoy</h3>
               <p className="mt-3 text-copy-primary">It can access the full details of your calendar, including meeting titles, participants, descriptions and other information it needs to manage your meetings on your behalf.</p>
             </article>
