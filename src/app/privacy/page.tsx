@@ -12,18 +12,17 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <div className="min-h-screen bg-surface-base">
-      <section className="section-standard">
-        <div className="container-4xl">
-
-          {/* Header */}
-          <div className="mb-12">
-            <h1 className="hero-heading text-ink-primary mb-4">
+    <div className="min-h-screen bg-white">
+      <section className="band-dark">
+        <div className="shell py-14">
+          <h1 className="display-l text-white mb-4">
               Privacy Policy
             </h1>
-            <p className="text-meta text-copy-muted">Last updated: August 2026</p>
+            <p className="text-sm text-on-dark-faint">Last updated: August 2026</p>
           </div>
-
+      </section>
+      <section className="bg-white">
+        <div className="shell max-w-3xl py-16">
           <div className="prose prose-gray max-w-none stack-xl text-body text-copy-primary">
 
             <p>

@@ -34,7 +34,7 @@ export default function LoginButton({
     ? "px-8 py-4 button-text"
     : "px-6 py-2 text-base font-semibold";
 
-  const baseStyles = "inline-flex items-center justify-center rounded-md transition-all duration-300 hover:scale-105 hover:shadow-xl";
+  const baseStyles = "inline-flex items-center justify-center rounded-xl transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-glow focus-visible:ring-offset-2";
   
   const variantStyles = {
     primary: "text-copy-inverse bg-action-primary hover:bg-action-hover",

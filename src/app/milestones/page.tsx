@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import ClosingCta from '../components/layer/ClosingCta';
 
 type Milestone = {
   period: string;
@@ -144,11 +145,11 @@ export const metadata: Metadata = {
 export default function MilestonesPage() {
   return (
     <div className="min-h-screen">
-      <section className="section-hero-compact bg-surface-base">
-        <div className="container-4xl">
+      <section className="band-dark">
+        <div className="shell py-16">
           <div className="flow-md items-center text-center">
-            <h1 className="hero-heading text-ink-primary">Building Ask My Envoy</h1>
-            <div className="max-w-3xl text-copy-muted stack-sm">
+            <h1 className="hero-heading text-white">Building Ask My Envoy</h1>
+            <div className="max-w-3xl text-on-dark-muted stack-sm">
               <p className="text-lead">
                 Ask My Envoy grew from an early multi-calendar scheduling experiment into a purpose-built platform for meeting coordination.
               </p>
@@ -192,6 +193,7 @@ export default function MilestonesPage() {
           </div>
         </div>
       </section>
+      <ClosingCta />
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ArticleProductCard from '../components/layer/ArticleProductCard';
 import ExplanationPageHero from '../components/ExplanationPageHero';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
@@ -328,6 +329,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
           </article>
         </div>
       </section>
+      <ArticleProductCard secondaryHref="/how-it-works" secondaryLabel="How it works" />
     </div>
   );
 }

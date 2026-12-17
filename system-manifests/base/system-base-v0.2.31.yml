@@ -6,14 +6,13 @@ components:
 
 notes: |
   Release Notes 0.2.31
-    - Restructured the homepage so it leads with the agentic layer between calendars
-    - Set the hero title to "The agentic layer between calendars." and placed the tagline in the footer and the closing section
-    - Replaced the hero diagram with two calendars and Your Envoy between them, reached from your agent, you in the app, and their agent
-    - Replaced the scheduling bottleneck section with why a layer between calendars exists, and moved the banner there
-    - Added a smart API section linking to /developer, and three ways to reach an Envoy
-    - Reworked the homepage Trust & Control introduction and the three How it works steps
-    - Replaced the closing section with "Get your Envoy." and removed the "Who it's for" section
-    - Updated the homepage title, description, Open Graph, and Twitter text
+    - Redesigned the public site as one story and one look: the agentic layer between calendars
+    - Added a dark indigo shell, Montserrat headings, Inter body text, JetBrains Mono chips, and Lucide icons
+    - Rebuilt the header around Product, Developers, Guides and Pricing, with Get my Envoy as the header button
+    - Rebuilt the homepage, How it works, Connect, Trust & Control and the developer page in that system
+    - Added /envoy-card and included it in the sitemap
+    - Restyled pricing, guides, milestones, about, getting started, legal pages and the 404 without changing frozen guide copy
+    - Fixed the Connect heading to "Connect your agent in a few minutes."
 
   Release Notes 0.2.30
     - Updated `/meeting-coordination` and `/fr/coordination-reunions` with a new title and meta description, two new sections, and the full top navigation

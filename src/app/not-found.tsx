@@ -1,22 +1,24 @@
 import type { Metadata } from 'next';
-import Button from './components/Button';
+import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Page not found',
+  robots: { index: false, follow: false },
 };
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-surface-soft">
-      <div className="text-center px-4">
-        <h1 className="text-6xl font-bold text-ink-primary mb-4">404</h1>
-        <h2 className="section-subheading text-copy-primary mb-4">Page Not Found</h2>
-        <p className="text-body text-copy-primary mb-8">The page you're looking for doesn't exist or has been moved.</p>
-        <Button href="/">
-          Return Home
-        </Button>
+    <div className="band-dark relative min-h-[70vh]">
+      <div className="dot-grid pointer-events-none absolute inset-0" aria-hidden="true" />
+      <div className="shell relative flex min-h-[70vh] flex-col items-center justify-center py-20 text-center">
+        <p className="font-mono text-7xl text-glow md:text-8xl">404</p>
+        <h1 className="display-l mt-4 text-white">This page isn&apos;t here.</h1>
+        <p className="mt-4 text-on-dark-muted">The page you&apos;re looking for doesn&apos;t exist or has been moved.</p>
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <Link href="/" className="btn-primary">Back to home</Link>
+          <Link href="/guides" className="btn-secondary-dark">Browse guides</Link>
+        </div>
       </div>
     </div>
   );
 }
- 

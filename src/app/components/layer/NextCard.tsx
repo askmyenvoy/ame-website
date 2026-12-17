@@ -1,0 +1,27 @@
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
+
+export default function NextCard({
+  href,
+  title,
+  line,
+}: {
+  href: string;
+  title: string;
+  line: string;
+}) {
+  return (
+    <section className="band-night border-t border-white/10">
+      <div className="shell py-12">
+        <Link href={href} className="group flex items-center justify-between gap-6 rounded-[20px] focus-ring">
+          <span>
+            <span className="eyebrow text-gold-300">Next</span>
+            <span className="mt-2 block font-display text-2xl font-semibold text-white">{title}</span>
+            <span className="mt-2 block text-on-dark-muted">{line}</span>
+          </span>
+          <ArrowRight className="h-6 w-6 shrink-0 text-glow transition group-hover:translate-x-0.5" aria-hidden="true" />
+        </Link>
+      </div>
+    </section>
+  );
+}

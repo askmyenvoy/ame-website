@@ -32,14 +32,14 @@ export default function GettingStartedPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="section-hero-compact bg-surface-base flex justify-center items-center">
-        <div className="container-4xl">
+      <section className="band-dark">
+        <div className="shell py-16">
           <div className="flow-md items-center">
-            <h1 className="hero-heading text-center text-ink-primary">
+            <h1 className="hero-heading text-center text-white">
               Getting started
             </h1>
 
-            <p className="text-lead text-center text-copy-muted max-w-3xl">
+            <p className="text-lead text-center text-on-dark-muted max-w-3xl">
               Set up your account, connect your calendar, and get your Envoy ready to work.
             </p>
           </div>
@@ -148,7 +148,7 @@ export default function GettingStartedPage() {
                 </h2>
                 <div className="text-body text-copy-primary max-w-xl stack-sm">
                   <p>
-                    Open the menu, then go to <strong>My Space -&gt; Trust Center</strong>.
+                    Open the menu, then go to <code className="rounded bg-surface-soft px-1.5 py-0.5 font-mono text-[0.92em] text-ink-primary">My Space -&gt; Trust Center</code>.
                   </p>
                   <p>
                     By default, only invited contacts can access your availability. If someone wants their Envoy to coordinate meetings with you, they send you an access request and you decide whether to approve it.

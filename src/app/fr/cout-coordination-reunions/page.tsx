@@ -1,4 +1,5 @@
 import ExplanationPageHero from '../../components/ExplanationPageHero';
+import ArticleProductCard from '../../components/layer/ArticleProductCard';
 import { explanationPages } from '@/lib/explanation-pages';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
@@ -10,6 +11,7 @@ export default function CoutCoordinationReunionsPage() {
     <div className="min-h-screen bg-surface-soft">
       <ReferenceArticleJsonLd config={referenceArticle} />
       <ExplanationPageHero
+        french
         backLabel="Retour à la page précédente"
         alternateLanguageHref={explanationPages.costOfMeetingCoordination.en.path}
         alternateLanguageLabel="→ Read in English"
@@ -173,6 +175,7 @@ export default function CoutCoordinationReunionsPage() {
           </article>
         </div>
       </section>
+      <ArticleProductCard french secondaryHref="/" secondaryLabel="Découvrir Ask My Envoy" />
     </div>
   );
 }

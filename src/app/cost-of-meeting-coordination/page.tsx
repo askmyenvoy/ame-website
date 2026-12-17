@@ -1,4 +1,5 @@
 import ExplanationPageHero from '../components/ExplanationPageHero';
+import ArticleProductCard from '../components/layer/ArticleProductCard';
 import { explanationPages } from '@/lib/explanation-pages';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
@@ -138,6 +139,7 @@ export default function CostOfMeetingCoordinationPage() {
           </article>
         </div>
       </section>
+      <ArticleProductCard secondaryHref="/how-it-works" secondaryLabel="How it works" />
     </div>
   );
 }

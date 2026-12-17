@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Button from '../components/Button';
 import { referenceArticle as bookingLinksArticle } from '../booking-links-and-meeting-coordination/reference-article.config';
 import { referenceArticle as costArticle } from '../cost-of-meeting-coordination/reference-article.config';
 import { referenceArticle as costArticleFr } from '../fr/cout-coordination-reunions/reference-article.config';
@@ -116,57 +115,47 @@ const frenchGuides = [
   },
 ];
 
-function GuideList({
-  guides,
-}: {
-  guides: Array<{ href: string; title: string; summary: string }>;
-}) {
-  return (
-    <div className="w-full divide-y divide-line-default border-y border-line-default text-left">
-      {guides.map((guide) => (
-        <div key={guide.href} className="py-6">
-          <h2 className="item-heading">
-            <Link
-              href={guide.href}
-              className="block text-ink-primary hover:text-action-primary hover:underline"
-            >
-              {guide.title}
-            </Link>
-          </h2>
-          <p className="text-body mt-2 text-copy-primary">{guide.summary}</p>
-        </div>
-      ))}
-    </div>
-  );
-}
-
 export default function GuidesPage() {
   return (
     <div className="min-h-screen">
-      <section className="section-hero-compact bg-surface-base">
-        <div className="container-4xl">
-          <div className="mx-auto max-w-[640px] flow-md items-center">
-            <h1 className="hero-heading text-center text-ink-primary">Guides</h1>
-            <p className="text-center text-lead">
-              Plain answers about AI agents, calendars and coordinating meetings with other people.
-            </p>
-          </div>
+      <section className="band-dark">
+        <div className="shell py-16 text-center">
+          <p className="eyebrow text-gold-300">Guides</p>
+          <h1 className="display-l mt-4 text-white">Guides</h1>
+          <p className="mx-auto mt-4 max-w-2xl text-lg text-on-dark-muted">
+            Plain answers about AI agents, calendars and coordinating meetings with other people.
+          </p>
         </div>
       </section>
 
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
-          <div className="mx-auto max-w-[640px]">
-            <GuideList guides={englishGuides} />
-
-            <h2 className="section-heading mt-14 text-ink-primary">En français</h2>
-            <div className="mt-7">
-              <GuideList guides={frenchGuides} />
-            </div>
-
-            <div className="mt-10">
-              <Button href="/connect">Connect your agent</Button>
-            </div>
+      <section className="bg-white">
+        <div className="shell py-16">
+          <div className="grid gap-6 md:grid-cols-2">
+            {englishGuides.slice(5, 7).map((guide) => (
+              <Link key={guide.href} href={guide.href} className="card-light block">
+                <h2 className="font-display text-2xl text-ink-primary">{guide.title}</h2>
+                <p className="mt-3 text-copy-primary">{guide.summary}</p>
+                <p className="mt-4 font-semibold text-action-primary">Read →</p>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {[...englishGuides.slice(0, 5), ...englishGuides.slice(7)].map((guide) => (
+              <Link key={guide.href} href={guide.href} className="card-light block">
+                <h2 className="font-display text-xl text-ink-primary">{guide.title}</h2>
+                <p className="mt-3 text-copy-primary">{guide.summary}</p>
+                <p className="mt-4 font-semibold text-action-primary">Read →</p>
+              </Link>
+            ))}
+          </div>
+          <h2 id="fr" className="section-heading mt-16 text-ink-primary">En français</h2>
+          <div className="mt-6 grid gap-6 md:grid-cols-2">
+            {frenchGuides.map((guide) => (
+              <Link key={guide.href} href={guide.href} hrefLang="fr" lang="fr" className="card-light block">
+                <h3 className="font-display text-xl text-ink-primary">{guide.title}</h3>
+                <p className="mt-3 text-copy-primary">{guide.summary}</p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import ExplanationPageHero from '../components/ExplanationPageHero';
 import Button from '../components/Button';
+import ClosingCta from '../components/layer/ClosingCta';
+import NextCard from '../components/layer/NextCard';
 import InlineContactLink from '../connect/InlineContactLink';
 import { ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
@@ -51,11 +52,10 @@ function McpEndpoint({ title, url }: { title: string; url: string }) {
 
 export default function DeveloperPage() {
   return (
-    <div className="min-h-screen bg-surface-soft">
+    <div className="developer-page min-h-screen">
       <ReferenceArticleJsonLd config={referenceArticle} />
-      <ExplanationPageHero backLabel="Back to previous page" />
 
-      <section className="section-standard bg-surface-soft">
+      <section className="section-standard">
         <div className="container-4xl">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
             <h1 className="explanation-article-title text-ink-primary">{referenceArticle.headline}</h1>
@@ -152,6 +152,8 @@ export default function DeveloperPage() {
           </article>
         </div>
       </section>
+      <NextCard href="/how-it-works" title="How it works" line="One Envoy, three ways in." />
+      <ClosingCta />
     </div>
   );
 }

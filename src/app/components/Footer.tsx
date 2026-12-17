@@ -8,11 +8,56 @@ type FooterProps = {
   versionLabel: string;
 };
 
+const columns = [
+  {
+    title: 'Product',
+    links: [
+      { label: 'How it works', href: '/how-it-works' },
+      { label: 'Your agent · Connect', href: '/connect' },
+      { label: 'Your Envoy card', href: '/envoy-card' },
+      { label: 'Trust & Control', href: '/trust-and-control' },
+      { label: 'Pricing', href: '/pricing' },
+      { label: 'Get started', href: '/getting-started' },
+    ],
+  },
+  {
+    title: 'Developers',
+    links: [
+      { label: 'Developer', href: '/developer' },
+      { label: 'Connector address', href: '/connect#connector' },
+    ],
+  },
+  {
+    title: 'Guides',
+    links: [
+      { label: 'All guides', href: '/guides' },
+      { label: 'Can AI agents schedule meetings with each other?', href: '/agent-to-agent-meeting-scheduling' },
+      { label: "How can someone's AI agent book a meeting with you?", href: '/how-can-an-ai-agent-book-a-meeting-with-you' },
+      { label: 'En français', href: '/guides#fr' },
+    ],
+  },
+  {
+    title: 'Company',
+    links: [
+      { label: 'About', href: '/about' },
+      { label: 'Milestones', href: '/milestones' },
+      { label: 'Contact', href: '#', contact: true },
+    ],
+  },
+  {
+    title: 'Legal',
+    links: [
+      { label: 'Privacy Policy', href: '/privacy' },
+      { label: 'Terms of Service', href: '/terms' },
+    ],
+  },
+] as const;
+
 export default function Footer({ versionLabel }: FooterProps) {
   const currentYear = new Date().getFullYear();
 
-  const handleContactClick = async (e: React.MouseEvent<HTMLAnchorElement>) => {
-    e.preventDefault();
+  const handleContactClick = async (event: React.MouseEvent<HTMLAnchorElement>) => {
+    event.preventDefault();
     try {
       const platformContactUrl = await getPlatformUrl('contact');
       window.open(platformContactUrl, '_blank', 'noopener,noreferrer');
@@ -23,67 +68,54 @@ export default function Footer({ versionLabel }: FooterProps) {
   };
 
   return (
-    <footer className="w-full bg-surface-base border-t border-line-default shadow-[0_-1px_6px_rgba(15,23,42,0.05)]">
-      <div className="container">
-        <div className="py-5 md:py-6">
-          <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
-            <div className="stack-xs text-center md:text-left">
-              <Image
-                src="/logo/ask-my-envoy-logo.png"
-                alt="Ask My Envoy"
-                width={375}
-                height={170}
-                className="h-8 w-auto mx-auto md:mx-0"
-              />
-              <p className="text-meta text-copy-primary">
-                The trusted coordination layer between your agent and your network.
-              </p>
-              <p className="text-meta text-action-primary">
-                Your agent doesn&apos;t need everyone&apos;s calendar.
-                <br />
-                It needs your Envoy.
-              </p>
-            </div>
-
-            <nav aria-label="Footer" className="mx-auto grid w-fit grid-cols-2 gap-x-8 md:mx-0">
-              <div className="flex flex-col">
-                <Link href="/about" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  About
-                </Link>
-                <Link href="/milestones" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Milestones
-                </Link>
-                <Link href="/guides" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Guides
-                </Link>
-                <Link href="/developer" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Developer
-                </Link>
-              </div>
-              <div className="flex flex-col items-end text-right">
-                <a
-                  href="#"
-                  onClick={handleContactClick}
-                  className="text-meta text-action-primary hover:text-ink-primary transition-colors cursor-pointer"
-                >
-                  Contact
-                </a>
-                <Link href="/privacy" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Privacy Policy
-                </Link>
-                <Link href="/terms" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Terms of Service
-                </Link>
-              </div>
+    <footer className="bg-night-950 text-on-dark-muted">
+      <div className="border-b border-white/10">
+        <div className="shell py-10 text-center">
+          <p className="display-l text-white">
+            Your agent doesn&apos;t need everyone&apos;s calendar.{' '}
+            <span className="text-gold-500">It needs your Envoy.</span>
+          </p>
+        </div>
+      </div>
+      <div className="shell py-12">
+        <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
+          {columns.map((column) => (
+            <nav key={column.title} aria-label={column.title}>
+              <p className="text-sm font-semibold text-white">{column.title}</p>
+              <ul className="mt-3 space-y-2">
+                {column.links.map((link) => (
+                  <li key={link.label}>
+                    {'contact' in link && link.contact ? (
+                      <a href={link.href} onClick={handleContactClick} className="text-sm hover:text-white focus-ring">
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link href={link.href} className="text-sm hover:text-white focus-ring">
+                        {link.label}
+                      </Link>
+                    )}
+                  </li>
+                ))}
+              </ul>
             </nav>
-          </div>
-
-          {/* Bottom Bar */}
-          <div className="mt-3 pt-3 border-t border-line-default">
-            <p className="text-xs text-ink-primary/70 text-center">
-              © {currentYear} Ask My Envoy. All rights reserved. {versionLabel}
+          ))}
+        </div>
+        <div className="mt-10 flex flex-col gap-4 border-t border-white/10 pt-6 md:flex-row md:items-end md:justify-between">
+          <div>
+            <Image
+              src="/logo/ask-my-envoy-logo.png"
+              alt="Ask My Envoy"
+              width={375}
+              height={170}
+              className="h-8 w-auto brightness-0 invert"
+            />
+            <p className="mt-3 max-w-sm text-sm">
+              The trusted coordination layer between your agent and your network.
             </p>
           </div>
+          <p className="text-xs text-on-dark-faint">
+            © {currentYear} Ask My Envoy. All rights reserved. {versionLabel}
+          </p>
         </div>
       </div>
     </footer>

@@ -1,81 +1,105 @@
 import type { Metadata } from 'next';
-import Card from '../components/Card';
+import Link from 'next/link';
+import { Bot, KeyRound, Plug, ShieldCheck, Users } from 'lucide-react';
+import ClosingCta from '../components/layer/ClosingCta';
+import NextCard from '../components/layer/NextCard';
+
+const description =
+  "Your trust layer decides who can reach your Envoy and what they may do. Other people's Envoys only see free or busy. Nobody books you without your permission.";
 
 export const metadata: Metadata = {
   title: 'Trust & Control',
-  description:
-    "Each person decides in their Trust Center which Envoys can coordinate with them. Envoys get only what they need, such as whether you're free.",
-  alternates: {
-    canonical: 'https://askmyenvoy.com/trust-and-control',
-  },
+  description,
+  alternates: { canonical: 'https://askmyenvoy.com/trust-and-control' },
   openGraph: {
     title: 'Trust & Control | Ask My Envoy',
-    description:
-      "Each person decides in their Trust Center which Envoys can coordinate with them. Envoys get only what they need, such as whether you're free.",
+    description,
     url: 'https://askmyenvoy.com/trust-and-control',
     type: 'website',
     siteName: 'Ask My Envoy',
     locale: 'en_US',
-    images: [
-      {
-        url: '/og-card.png',
-        width: 1200,
-        height: 630,
-        alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
-      },
-    ],
+    images: [{ url: '/og-card.png', width: 1200, height: 630, alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy." }],
   },
+  twitter: { card: 'summary_large_image', title: 'Trust & Control | Ask My Envoy', description, images: ['/og-card.png'] },
   robots: 'index, follow',
 };
 
 export default function TrustAndControlPage() {
   return (
-    <div className="min-h-screen">
-      <section className="section-hero-compact bg-surface-base">
-        <div className="container-4xl">
-          <div className="flow-md items-center">
-            <h1 className="hero-heading text-center text-ink-primary max-w-4xl">
-              An Envoy should never know more than it needs to.
-            </h1>
-
-            <p className="text-lead text-center text-copy-muted max-w-4xl">
-              You control who gets access to your calendar and what they can do with it. Your own Envoy may need broader access to work for you. Someone else&apos;s Envoy only needs what&apos;s necessary to coordinate with you.
-            </p>
-          </div>
+    <div>
+      <section className="band-dark">
+        <div className="shell py-16 md:py-20">
+          <p className="text-sm text-on-dark-faint">Product / Trust &amp; Control</p>
+          <p className="eyebrow mt-4 text-gold-300">Trust &amp; Control</p>
+          <h1 className="display-l mt-4 max-w-4xl text-white">An Envoy should never know more than it needs to.</h1>
+          <p className="mt-5 max-w-3xl text-lg text-on-dark-muted">
+            You control who gets access to your calendar and what they can do with it. Your own Envoy may need broader access to work for you. Someone else&apos;s Envoy only needs what&apos;s necessary to coordinate with you.
+          </p>
+          <p className="mt-6 text-sm text-gold-300">Who&apos;s asking · Your trusted list · Your rules</p>
         </div>
       </section>
 
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
-          <div className="flow-xl items-center">
-            <h2 className="section-heading text-ink-primary text-center">What each Envoy can access</h2>
-
-            <div className="w-full max-w-4xl grid-two">
-              <Card className="rounded-xl p-6 md:p-8">
-                <p className="item-heading text-ink-primary mb-3">
-                  If someone else&apos;s Envoy needs your availability
-                </p>
-                <p className="text-body text-copy-primary">
-                  It can only access whether you are free or busy during the requested period. It cannot read your meeting titles, participants, descriptions, locations or any other event details in your calendar.
-                </p>
-              </Card>
-
-              <Card className="rounded-xl p-6 md:p-8">
-                <p className="item-heading text-ink-primary mb-3">
-                  If it&apos;s your own Envoy
-                </p>
-                <p className="text-body text-copy-primary">
-                  It can access the full details of your calendar, including meeting titles, participants, descriptions and other information it needs to manage your meetings on your behalf.
-                </p>
-              </Card>
-            </div>
-
-            <p className="max-w-4xl text-lead text-center">
-              In both cases, you decide who gets access and what they&apos;re allowed to do.
-            </p>
-          </div>
+      <section className="bg-white">
+        <div className="shell py-16">
+          <h2 className="h2-layer text-ink-primary">Who&apos;s asking comes first.</h2>
+          <p className="mt-4 max-w-3xl text-lg text-copy-primary">
+            Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. But your trust layer first asks who&apos;s asking. Depending on your settings, that means signing in to confirm who they are. If they aren&apos;t on your trusted list yet, they send a request, and you decide.
+          </p>
+          <ol className="mt-8 grid gap-4 md:grid-cols-3">
+            <li className="card-light">Who&apos;s asking?</li>
+            <li className="card-light">On your trusted list?</li>
+            <li className="card-light">Yes: they can book. No: they send a request, and you decide.</li>
+          </ol>
         </div>
       </section>
+
+      <section className="band-paper">
+        <div className="shell py-16">
+          <h2 className="h2-layer text-center text-ink-primary">What each Envoy can access</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            <article className="card-light">
+              <p className="font-mono text-xs text-copy-primary">free / busy only</p>
+              <h3 className="mt-3 font-display text-xl text-ink-primary">If someone else&apos;s Envoy needs your availability</h3>
+              <p className="mt-3 text-copy-primary">It can only access whether you are free or busy during the requested period. It cannot read your meeting titles, participants, descriptions, locations or any other event details in your calendar.</p>
+            </article>
+            <article className="card-featured">
+              <p className="font-mono text-xs text-gold-700">full details, for you</p>
+              <h3 className="mt-3 font-display text-xl text-ink-primary">If it&apos;s your own Envoy</h3>
+              <p className="mt-3 text-copy-primary">It can access the full details of your calendar, including meeting titles, participants, descriptions and other information it needs to manage your meetings on your behalf.</p>
+            </article>
+          </div>
+          <p className="mt-8 text-center text-lg text-copy-primary">In both cases, you decide who gets access and what they&apos;re allowed to do.</p>
+        </div>
+      </section>
+
+      <section className="bg-white">
+        <div className="shell space-y-8 py-16">
+          <h2 className="h2-layer text-ink-primary">Your network, your list</h2>
+          {[
+            [Users, 'Your network is a list you control.', 'Connections run one way or both ways.'],
+            [KeyRound, 'Nobody books you without your permission.', 'Your Trust Center decides who can reach your Envoy and what they may do.'],
+            [Bot, "Your agent can't go around it.", 'It asks your Envoy, and only after the trust connection is in place. It changes nothing without your yes.'],
+            [Plug, 'Connect once.', 'Connect your calendar to your Envoy instead of to every app and agent that wants your time.'],
+          ].map(([Icon, title, line]) => {
+            const Glyph = Icon as typeof ShieldCheck;
+            return (
+              <div key={String(title)} className="flex gap-4">
+                <Glyph className="h-10 w-10 shrink-0 text-action-primary" aria-hidden="true" />
+                <div>
+                  <h3 className="font-display text-xl text-ink-primary">{title as string}</h3>
+                  <p className="mt-1 text-copy-primary">{line as string}</p>
+                </div>
+              </div>
+            );
+          })}
+          <p>
+            <Link href="/privacy" className="font-semibold text-action-primary hover:underline">How we handle your data: Privacy Policy →</Link>
+          </p>
+        </div>
+      </section>
+
+      <NextCard href="/developer" title="Developers" line="Two MCP servers, in production." />
+      <ClosingCta />
     </div>
   );
 }

@@ -34,14 +34,14 @@ export default function PricingPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="section-hero-compact bg-surface-base">
-        <div className="container-4xl">
+      <section className="band-dark">
+        <div className="shell py-16">
           <div className="flow-md items-center">
-            <h1 className="hero-heading text-center text-ink-primary">
+            <h1 className="hero-heading text-center text-white">
               Three ways to use Ask My Envoy
             </h1>
 
-            <p className="text-lead text-center text-copy-muted max-w-3xl">
+            <p className="text-lead text-center text-on-dark-muted max-w-3xl">
               Connect your calendar for free, or get your own Envoy and pay per completion or through a monthly subscription.
             </p>
           </div>

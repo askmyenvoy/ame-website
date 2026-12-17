@@ -34,16 +34,16 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="section-hero-compact bg-surface-base flex justify-center items-center">
-        <div className="container-4xl">
+      <section className="band-dark">
+        <div className="shell py-16">
           <div className="flow-md items-center">
-            {/* Main Headline */}
-            <h1 className="hero-heading text-center text-ink-primary">
+            <p className="eyebrow text-center text-gold-300">About</p>
+            <h1 className="hero-heading text-center text-white">
               Why I built Ask My Envoy
             </h1>
             
             {/* Subheadline */}
-            <div className="max-w-3xl text-center text-copy-muted stack-sm">
+            <div className="max-w-3xl text-center text-on-dark-muted stack-sm">
               <p className="text-lead">
                 The time and cognitive load required to schedule a meeting between people who have already agreed to meet has always made no sense to me.
               </p>

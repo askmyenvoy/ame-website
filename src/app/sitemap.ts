@@ -22,6 +22,7 @@ const referenceArticlePages = referenceArticleSitemapEntries([
 const staticPages: Array<{ path: string; lastModified: string }> = [
   { path: '/', lastModified: '2026-12-06' },
   { path: '/connect', lastModified: '2026-12-06' },
+  { path: '/envoy-card', lastModified: '2026-12-17' },
   { path: '/how-it-works', lastModified: '2026-09-03' },
   { path: '/trust-and-control', lastModified: '2026-09-03' },
   { path: '/pricing', lastModified: '2026-12-06' },
