@@ -1,4 +1,7 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import {
   Bot,
@@ -51,6 +54,8 @@ export const metadata: Metadata = {
 };
 
 const connector = 'https://connect.askmyenvoy.com/mcp';
+const heroImageFile = path.join(process.cwd(), 'public/assets/images/homepage/hero.webp');
+const hasHeroImage = fs.existsSync(heroImageFile);
 
 export default function Home() {
   return (
@@ -78,7 +83,18 @@ export default function Home() {
             Your first 5 completed bookings are free. No credit card required.
           </p>
           <div className="mt-12">
-            <HeroDiagram />
+            {hasHeroImage ? (
+              <Image
+                src="/assets/images/homepage/hero.webp"
+                alt="Your agent, you, and their agent reach Your Envoy. Your rules decide, then the meeting is booked. Neither calendar is shared."
+                width={1600}
+                height={900}
+                priority
+                className="mx-auto aspect-video h-auto w-full rounded-[20px] object-cover"
+              />
+            ) : (
+              <HeroDiagram />
+            )}
           </div>
         </Container>
       </section>
