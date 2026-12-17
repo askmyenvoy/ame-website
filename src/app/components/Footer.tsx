@@ -29,7 +29,7 @@ const columns = [
     ],
   },
   {
-    title: 'Guides',
+    title: 'Learn',
     links: [
       { label: 'All guides', href: '/guides' },
       { label: 'Can AI agents schedule meetings with each other?', href: '/agent-to-agent-meeting-scheduling' },

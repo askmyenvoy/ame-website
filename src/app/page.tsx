@@ -302,7 +302,7 @@ export default function Home() {
 
       <section className="section-y bg-white">
         <Container>
-          <p className="eyebrow text-action-primary">Guides</p>
+          <p className="eyebrow text-action-primary">Learn</p>
           <h2 className="text-section mt-3 text-ink-primary">Plain answers on agents and calendars.</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {[

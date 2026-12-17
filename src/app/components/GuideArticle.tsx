@@ -99,7 +99,7 @@ export function GuideArticle({
       <section className="section-y band-dark">
         <Container>
           <p className="text-label text-on-dark-muted">
-            <Link href="/guides" className="hover:text-white">Guides</Link>
+            <Link href="/guides" className="hover:text-white">Learn</Link>
             {' / '}
             <span>{config.headline}</span>
           </p>

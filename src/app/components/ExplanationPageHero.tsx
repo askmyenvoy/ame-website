@@ -17,7 +17,7 @@ export default function ExplanationPageHero({
     <section className="section-y band-dark">
       <Container className="flex items-center justify-between gap-4">
         <p className="text-label text-on-dark-muted">
-          <Link href="/guides" className="hover:text-white">Guides</Link>
+          <Link href="/guides" className="hover:text-white">Learn</Link>
           {french ? ' / En français' : ''}
         </p>
         {alternateLanguageHref && alternateLanguageLabel ? (

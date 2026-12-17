@@ -105,8 +105,8 @@ export default function GuidesPage() {
     <div className="min-h-screen">
       <section className="section-y band-dark">
         <Container className="text-center">
-          <p className="eyebrow text-on-dark-muted">Guides</p>
-          <h1 className="text-page mt-4 text-white">Guides</h1>
+          <p className="eyebrow text-on-dark-muted">Learn</p>
+          <h1 className="text-page mt-4 text-white">Learn</h1>
           <p className="mx-auto mt-4 max-w-2xl text-body text-on-dark-muted">
             Plain answers about AI agents, calendars and coordinating meetings with other people.
           </p>

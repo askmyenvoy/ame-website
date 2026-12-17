@@ -195,7 +195,7 @@ export default function Header() {
             Developers
           </Link>
           <Link href="/guides" className={desktopLink(guidesActive)}>
-            Guides
+            Learn
           </Link>
           <Link href="/pricing" className={desktopLink(pathname === '/pricing')}>
             Pricing
@@ -239,7 +239,7 @@ export default function Header() {
           </div>
           <div className="mt-4 space-y-1 border-t border-white/10 pt-4">
             <Link href="/developer" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Developers</Link>
-            <Link href="/guides" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Guides</Link>
+            <Link href="/guides" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Learn</Link>
             <Link href="/pricing" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Pricing</Link>
             <LoginButton variant="text" className="!px-0 !py-3 !text-body !text-on-dark-muted" onClick={() => setMobileOpen(false)}>
               Sign in
