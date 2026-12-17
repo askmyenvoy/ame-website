@@ -15,7 +15,7 @@ export default function NextCard({
       <div className="shell py-12">
         <Link href={href} className="group flex items-center justify-between gap-6 rounded-[20px] focus-ring">
           <span>
-            <span className="eyebrow text-gold-300">Next</span>
+            <span className="text-[13px] font-semibold text-gold-300">Keep reading</span>
             <span className="mt-2 block font-display text-2xl font-semibold text-white">{title}</span>
             <span className="mt-2 block text-on-dark-muted">{line}</span>
           </span>

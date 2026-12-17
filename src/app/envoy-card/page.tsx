@@ -50,17 +50,24 @@ export default function EnvoyCardPage() {
               <Link href="/how-it-works#their-agent" className="btn-secondary-dark">How it works</Link>
             </div>
           </div>
-          <div className="card-dark" aria-hidden="true">
-            <div className="flex aspect-[3/2] flex-col justify-between rounded-2xl border border-white/10 p-5">
-              <p className="font-display text-lg text-white">Ask My Envoy</p>
-              <div className="h-16 w-16 rounded-lg border border-white/20" />
-              <div className="space-y-2">
-                <div className="h-2 w-32 rounded bg-white/20" />
-                <div className="h-2 w-20 rounded bg-white/10" />
+          <figure className="card-dark" aria-label="Illustration of an Envoy card. The name Alex Martin is a placeholder, with a decorative QR block and the line Ask my Envoy.">
+            <div className="rounded-2xl border border-white/15 bg-night-950/50 p-6">
+              <p className="font-display text-2xl font-semibold text-white">Alex Martin</p>
+              <div className="mt-5 grid w-24 grid-cols-5 gap-1" aria-hidden="true">
+                {[
+                  1, 1, 1, 0, 1,
+                  1, 0, 1, 0, 1,
+                  1, 1, 1, 0, 1,
+                  0, 0, 1, 1, 0,
+                  1, 0, 1, 0, 1,
+                ].map((cell, index) => (
+                  <span key={index} className={`h-4 rounded-[2px] ${cell ? 'bg-white' : 'bg-white/15'}`} />
+                ))}
               </div>
+              <p className="mt-5 text-sm text-on-dark-muted">Ask my Envoy</p>
             </div>
-            <p className="mt-4 text-sm text-on-dark-muted">Their agent → your card → your Envoy, through your rules.</p>
-          </div>
+            <figcaption className="mt-3 text-xs text-on-dark-faint">Illustration</figcaption>
+          </figure>
         </div>
       </section>
 

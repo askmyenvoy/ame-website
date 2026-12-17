@@ -322,24 +322,10 @@
   mask-image: radial-gradient(closest-side, #000 40%, transparent 100%);
 }
 
-.diagram-booked,
-.diagram-caption,
-.diagram-trusted {
-  opacity: 0;
-  animation: diagram-hold 7s ease-in-out infinite;
-}
-.diagram-booked { animation-delay: 3.6s; }
-.diagram-caption { animation-delay: 4.4s; }
-.diagram-trusted { animation-delay: 1.2s; }
 .diagram-pulse {
   offset-path: path('M0,0 L0,70');
   offset-distance: 0%;
   animation: diagram-travel 7s ease-in-out infinite;
-}
-@keyframes diagram-hold {
-  0%, 40% { opacity: 0; }
-  55%, 88% { opacity: 1; }
-  100% { opacity: 0; }
 }
 @keyframes diagram-travel {
   0%, 8% { offset-distance: 0%; opacity: 0; }

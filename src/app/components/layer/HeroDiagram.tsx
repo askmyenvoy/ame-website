@@ -5,17 +5,11 @@ import { useEffect, useRef, useState } from 'react';
 
 function CalendarTile({ label }: { label: string }) {
   return (
-    <div className="w-[132px] rounded-2xl bg-white px-3 py-3 text-ink-primary shadow-[0_8px_24px_rgba(15,12,46,0.25)] sm:w-[150px]">
+    <div className="w-[148px] rounded-2xl bg-white px-3 py-3 text-ink-primary shadow-[0_8px_24px_rgba(15,12,46,0.25)] sm:w-[168px]">
       <p className="text-center text-[13px] font-semibold">{label}</p>
-      <div className="mt-2 grid grid-cols-3 gap-1">
-        {Array.from({ length: 9 }, (_, index) => (
-          <span
-            key={index}
-            className={`h-4 rounded ${index === 4 ? 'diagram-booked border border-live-700 bg-live-400/25' : 'bg-[#E4E2EF]'}`}
-          />
-        ))}
+      <div className="mt-3 rounded-lg border border-live-700 bg-live-400/20 px-2 py-2 text-center">
+        <p className="text-[12px] font-semibold text-live-700">Booked</p>
       </div>
-      <p className="diagram-booked mt-2 text-center text-[11px] font-semibold text-live-700">Booked</p>
     </div>
   );
 }
@@ -70,7 +64,7 @@ export default function HeroDiagram() {
         </div>
 
         <div className="relative w-full max-w-sm rounded-[28px] border border-glow/70 bg-gradient-to-br from-[#6A5FE0] via-action-primary to-night-700 px-6 py-8 text-center shadow-[0_0_0_1px_rgba(123,112,240,0.45),0_12px_48px_rgba(75,63,191,0.55)]">
-          <p className="diagram-trusted absolute -top-3 right-4 rounded-lg border border-gold-500 bg-night-950 px-2 py-1 text-xs font-semibold text-gold-300">
+          <p className="absolute -top-3 right-4 rounded-lg border border-gold-500 bg-night-950 px-2 py-1 text-xs font-semibold text-gold-300">
             ✓ Trusted
           </p>
           <p className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-1 rounded-full bg-gold-500 px-3 py-1 text-xs font-bold text-night-950">
@@ -85,7 +79,7 @@ export default function HeroDiagram() {
           <CalendarTile label="Your calendar" />
           <CalendarTile label="Their calendar" />
         </div>
-        <p className="diagram-caption rounded-full border border-white/15 bg-night-950 px-4 py-1.5 text-sm text-on-dark-muted">
+        <p className="rounded-full border border-white/15 bg-night-950 px-4 py-1.5 text-sm text-on-dark-muted">
           Neither calendar is shared.
         </p>
       </div>
