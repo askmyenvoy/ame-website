@@ -10,5 +10,4 @@ export const referenceArticle = {
   datePublished: '2026-09-02',
   dateModified: '2026-12-16',
   language: 'en',
-  hreflang: { page: 'meetingCoordination', locale: 'en' },
 } satisfies ReferenceArticleConfig;

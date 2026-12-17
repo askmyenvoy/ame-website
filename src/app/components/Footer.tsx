@@ -34,7 +34,6 @@ const columns = [
       { label: 'All guides', href: '/guides' },
       { label: 'Can AI agents schedule meetings with each other?', href: '/agent-to-agent-meeting-scheduling' },
       { label: "How can someone's AI agent book a meeting with you?", href: '/how-can-an-ai-agent-book-a-meeting-with-you' },
-      { label: 'En français', href: '/guides#fr' },
     ],
   },
   {

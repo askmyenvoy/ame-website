@@ -2,8 +2,6 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { referenceArticle as bookingLinksArticle } from '../booking-links-and-meeting-coordination/reference-article.config';
 import { referenceArticle as costArticle } from '../cost-of-meeting-coordination/reference-article.config';
-import { referenceArticle as costArticleFr } from '../fr/cout-coordination-reunions/reference-article.config';
-import { referenceArticle as meetingArticleFr } from '../fr/coordination-reunions/reference-article.config';
 import { referenceArticle as meetingArticle } from '../meeting-coordination/reference-article.config';
 import Container from '../components/Container';
 
@@ -102,20 +100,6 @@ const englishGuides = [
   },
 ];
 
-const frenchGuides = [
-  {
-    href: '/fr/coordination-reunions',
-    title: meetingArticleFr.headline,
-    summary:
-      'Organiser une réunion avec des clients ou partenaires demande encore des emails, des relances et des échanges de disponibilités.',
-  },
-  {
-    href: '/fr/cout-coordination-reunions',
-    title: costArticleFr.headline,
-    summary: firstSentence(costArticleFr.description),
-  },
-];
-
 export default function GuidesPage() {
   return (
     <div className="min-h-screen">
@@ -146,15 +130,6 @@ export default function GuidesPage() {
                 <h2 className="font-display text-card text-ink-primary">{guide.title}</h2>
                 <p className="mt-3 text-copy-primary">{guide.summary}</p>
                 <p className="mt-4 font-semibold text-action-primary">Read →</p>
-              </Link>
-            ))}
-          </div>
-          <h2 id="fr" className="text-section mt-16 text-ink-primary">En français</h2>
-          <div className="mt-6 grid gap-6 md:grid-cols-2">
-            {frenchGuides.map((guide) => (
-              <Link key={guide.href} href={guide.href} hrefLang="fr" lang="fr" className="card-light block">
-                <h3 className="font-display text-card text-ink-primary">{guide.title}</h3>
-                <p className="mt-3 text-copy-primary">{guide.summary}</p>
               </Link>
             ))}
           </div>

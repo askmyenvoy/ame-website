@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import ArticleProductCard from '../components/layer/ArticleProductCard';
 import ExplanationPageHero from '../components/ExplanationPageHero';
-import { explanationPages } from '@/lib/explanation-pages';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
 import Container from '../components/Container';
@@ -286,11 +285,7 @@ export default function MeetingCoordinationPage() {
   return (
     <div className="min-h-screen bg-surface-soft">
       <ReferenceArticleJsonLd config={referenceArticle} />
-      <ExplanationPageHero
-        backLabel="Back to previous page"
-        alternateLanguageHref={explanationPages.meetingCoordination.fr.path}
-        alternateLanguageLabel="→ Lire en Français"
-      />
+      <ExplanationPageHero backLabel="Back to previous page" />
 
       <section className="section-y section-standard bg-surface-soft">
         <Container width="read">

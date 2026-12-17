@@ -5,9 +5,6 @@ import { referenceArticle as bookingLinksAndMeetingCoordinationArticle } from '.
 import { referenceArticle as developerArticle } from './developer/reference-article.config';
 import { referenceArticle as costOfMeetingCoordinationArticle } from './cost-of-meeting-coordination/reference-article.config';
 import { referenceArticle as meetingCoordinationArticle } from './meeting-coordination/reference-article.config';
-import { referenceArticle as coordinationReunionsArticle } from './fr/coordination-reunions/reference-article.config';
-import { referenceArticle as coutCoordinationReunionsArticle } from './fr/cout-coordination-reunions/reference-article.config';
-
 const BASE_URL = 'https://askmyenvoy.com';
 
 const referenceArticlePages = referenceArticleSitemapEntries([
@@ -15,8 +12,6 @@ const referenceArticlePages = referenceArticleSitemapEntries([
   costOfMeetingCoordinationArticle,
   bookingLinksAndMeetingCoordinationArticle,
   developerArticle,
-  coordinationReunionsArticle,
-  coutCoordinationReunionsArticle,
 ]);
 
 const staticPages: Array<{ path: string; lastModified: string }> = [
