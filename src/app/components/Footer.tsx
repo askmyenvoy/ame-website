@@ -35,6 +35,9 @@ export default function Footer({ versionLabel }: FooterProps) {
                 height={170}
                 className="h-8 w-auto mx-auto md:mx-0"
               />
+              <p className="text-meta text-copy-primary">
+                The trusted coordination layer between your agent and your network.
+              </p>
               <p className="text-meta text-action-primary">
                 Your agent doesn&apos;t need everyone&apos;s calendar.
                 <br />
