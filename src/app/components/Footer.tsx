@@ -103,11 +103,11 @@ export default function Footer({ versionLabel }: FooterProps) {
         <div className="mt-10 flex flex-col gap-4 border-t border-white/10 pt-6 md:flex-row md:items-end md:justify-between">
           <div>
             <Image
-              src="/logo/ask-my-envoy-logo.png"
+              src="/logo/ask-my-envoy-logo-white.svg"
               alt="Ask My Envoy"
-              width={375}
-              height={170}
-              className="h-8 w-auto brightness-0 invert"
+              width={1032}
+              height={287}
+              className="h-8 w-auto"
             />
             <p className="mt-3 max-w-sm text-sm">
               The trusted coordination layer between your agent and your network.

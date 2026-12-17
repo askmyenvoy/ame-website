@@ -126,11 +126,11 @@ export default function Header() {
       <div className="shell flex h-[72px] items-center justify-between gap-4">
         <Link href="/" className="shrink-0 focus-ring rounded-md" aria-label="Ask My Envoy">
           <Image
-            src="/logo/ask-my-envoy-logo.png"
+            src="/logo/ask-my-envoy-logo-white.svg"
             alt=""
-            width={375}
-            height={170}
-            className="h-8 w-auto brightness-0 invert"
+            width={1032}
+            height={287}
+            className="h-8 w-auto"
             priority
           />
         </Link>
