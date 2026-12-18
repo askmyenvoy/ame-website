@@ -13,7 +13,15 @@ notes: |
     - Added /envoy-card and included it in the sitemap
     - Restyled pricing, guides, milestones, about, getting started, legal pages and the 404 without changing frozen guide copy
     - Fixed the Connect heading to "Connect your agent in a few minutes."
-
+    - Used the official white logo on the dark header and footer
+    - Matched colour tokens to the pitch deck and removed hard-coded hex from components
+    - Removed Live badges and kept the underlying facts as plain text
+    - Set five text styles for the whole site
+    - Used a 1120px story width, an 832px reading width, and one section spacing
+    - Reserved a homepage hero image slot at public/assets/images/homepage/hero.webp
+    - Redirected the French articles to their English pages
+    - Renamed the Guides label to Learn without changing the URLs
+    
   Release Notes 0.2.30
     - Updated `/meeting-coordination` and `/fr/coordination-reunions` with a new title and meta description, two new sections, and the full top navigation
     - Added guide `/agent-to-agent-meeting-scheduling`
