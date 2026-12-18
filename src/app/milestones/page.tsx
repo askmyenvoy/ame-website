@@ -146,24 +146,17 @@ export const metadata: Metadata = {
 export default function MilestonesPage() {
   return (
     <div className="min-h-screen">
-      <section className="section-y band-dark">
-        <Container>
-          <div className="flow-md items-center text-center">
-            <h1 className="text-page text-white">Building Ask My Envoy</h1>
-            <div className="max-w-3xl text-on-dark-muted stack-sm">
-              <p className="text-body">
-                Ask My Envoy grew from an early multi-calendar scheduling experiment into a purpose-built platform for meeting coordination.
-              </p>
-              <p className="text-body">
-                These are the milestones that changed what an Envoy can do.
-              </p>
-            </div>
-          </div>
-        </Container>
-      </section>
-
-      <section className="section-y section-standard bg-surface-soft">
+      <section className="section-y section-standard bg-white">
         <Container width="read">
+          <h1 className="page-title mb-6 text-center text-ink-primary">Milestones</h1>
+          <div className="mx-auto mb-10 max-w-3xl text-center text-body text-copy-primary stack-sm">
+            <p>
+              Ask My Envoy grew from an early multi-calendar scheduling experiment into a purpose-built platform for meeting coordination.
+            </p>
+            <p>
+              These are the milestones that changed what an Envoy can do.
+            </p>
+          </div>
           <article className="mx-auto mb-14 max-w-4xl stack-sm text-body text-copy-primary">
             <p>
               The first working prototype dates back to June 2025, built on top of the TsunAImi platform. It already connected Google and Microsoft calendars through MCP and could coordinate a basic booking across multiple calendars.

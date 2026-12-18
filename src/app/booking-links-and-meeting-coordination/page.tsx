@@ -9,15 +9,15 @@ export const metadata = buildReferenceArticleMetadata(referenceArticle);
 
 export default function BookingLinksVsMeetingCoordinationPage() {
   return (
-    <div className="min-h-screen bg-surface-soft">
+    <div className="min-h-screen bg-white">
       <ReferenceArticleJsonLd config={referenceArticle} />
 
       <ExplanationPageHero backLabel="Back to previous page" />
 
-      <section className="section-y section-standard bg-surface-soft">
+      <section className="section-y section-standard bg-white">
         <Container width="read">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
-            <h1 className="text-page text-ink-primary">
+            <h1 className="page-title text-ink-primary">
               {referenceArticle.headline}
             </h1>
             <p className="italic text-copy-muted">{referenceArticle.description}</p>

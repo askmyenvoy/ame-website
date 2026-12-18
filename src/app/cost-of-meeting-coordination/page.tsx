@@ -8,11 +8,11 @@ export const metadata = buildReferenceArticleMetadata(referenceArticle);
 
 export default function CostOfMeetingCoordinationPage() {
   return (
-    <div className="min-h-screen bg-surface-soft">
+    <div className="min-h-screen bg-white">
       <ReferenceArticleJsonLd config={referenceArticle} />
       <ExplanationPageHero backLabel="Back to previous page" />
 
-      <section className="section-y section-standard bg-surface-soft">
+      <section className="section-y section-standard bg-white">
         <Container width="read">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
             <h2 className="text-card text-ink-primary">TL;DR</h2>
@@ -24,7 +24,7 @@ export default function CostOfMeetingCoordinationPage() {
               agent handle the coordination. The value is not that the old process becomes slightly
               faster. It is that much of the process no longer needs to involve people at all.
             </p>
-            <h1 className="text-card text-ink-primary pt-4">{referenceArticle.headline}</h1>
+            <h1 className="page-title text-ink-primary pt-4">{referenceArticle.headline}</h1>
 
             <p>
               Planning a meeting with people outside your organization usually starts with a simple

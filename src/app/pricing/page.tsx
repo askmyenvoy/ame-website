@@ -34,24 +34,10 @@ export const metadata: Metadata = {
 export default function PricingPage() {
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
-      <section className="section-y band-dark">
-        <Container>
-          <div className="flow-md items-center">
-            <h1 className="text-page text-center text-white">
-              Three ways to use Ask My Envoy
-            </h1>
-
-            <p className="text-body text-center text-on-dark-muted max-w-3xl">
-              Connect your calendar for free, or get your own Envoy and pay per completion or through a monthly subscription.
-            </p>
-          </div>
-        </Container>
-      </section>
-
       {/* Pricing Cards */}
-      <section className="section-y section-loose bg-surface-soft">
+      <section className="section-y section-loose bg-white">
         <Container>
+          <h1 className="page-title mb-10 text-center text-ink-primary">Pricing</h1>
           <div className="grid-three items-stretch pt-3">
             <div className="bg-surface-base rounded-2xl p-8 md:p-10 flex flex-col h-full border border-line-default shadow-sm">
               <h2 className="text-card text-ink-primary mb-6">
@@ -59,7 +45,7 @@ export default function PricingPage() {
               </h2>
 
               <div className="mb-2">
-                <span className="text-page font-semibold text-ink-primary">Free</span>
+                <span className="text-section text-page font-semibold text-ink-primary">Free</span>
               </div>
 
               <p className="text-body text-copy-muted mb-6">
@@ -93,9 +79,8 @@ export default function PricingPage() {
             <div className="relative flex flex-col h-full">
               <p
                 className="absolute -top-3 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full bg-emphasis-primary px-4 py-1.5 text-label font-semibold uppercase text-copy-inverse shadow-sm"
-                aria-hidden="true"
               >
-                Web Summit promo
+                Recommended
               </p>
 
               <div className="bg-surface-base rounded-2xl p-8 md:p-10 flex flex-col h-full flex-1 border-2 border-emphasis-primary shadow-md">
@@ -105,16 +90,12 @@ export default function PricingPage() {
 
               <div className="mb-2">
                 <span className="text-section text-page font-semibold text-ink-primary ">
-                  €0.30 / booking
+                  €0.50 / booking
                 </span>
               </div>
 
-              <p className="text-body text-copy-muted mb-4">
+              <p className="text-body text-copy-muted mb-6">
                 First 5 bookings free. No subscription.
-              </p>
-
-              <p className="text-label text-copy-primary mb-6">
-                Sign up by December 31, 2026, and keep this price permanently. €0.50/booking thereafter for new customers.
               </p>
 
               <p className="text-body text-copy-primary mb-8">
@@ -209,39 +190,13 @@ export default function PricingPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="section-y section-standard bg-surface-base">
+      <section className="section-y section-standard bg-surface-soft">
         <Container width="read">
           <h2 className="text-section text-center text-ink-primary">
             Frequently asked questions
           </h2>
 
           <div className="mt-7 w-full divide-y divide-line-default border-y border-line-default text-left">
-            <div className="py-6">
-              <h3 className="text-card text-ink-primary">
-                Is there a special offer for{' '}
-                <a
-                  href="https://websummit.com/appearances/lis26/93d5c8e6-1afa-4f7a-afc4-548ec7738710/ask-my-envoy-/"
-                  className="text-action-primary hover:underline"
-                >
-                  Web Summit 2026
-                </a>
-                ?
-              </h3>
-              <p className="text-body mt-2 text-copy-primary">
-                Yes! To celebrate our participation in{' '}
-                <a
-                  href="https://websummit.com/appearances/lis26/93d5c8e6-1afa-4f7a-afc4-548ec7738710/ask-my-envoy-/"
-                  className="text-action-primary hover:underline"
-                >
-                  Web Summit 2026
-                </a>
-                , we&apos;re offering Pay Per Completion at €0.30 instead of €0.50 per completed booking.
-              </p>
-              <p className="text-body mt-2 text-copy-primary">
-                Sign up before December 31, 2026, and keep this discounted rate permanently.
-              </p>
-            </div>
-
             <div className="py-6">
               <h3 className="text-card text-ink-primary">
                 Can I try Ask My Envoy for free?
@@ -256,25 +211,25 @@ export default function PricingPage() {
                 What happens after my 5 free bookings?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                After your first 5 free bookings, you can continue with Pay Per Completion or choose a monthly subscription. With Pay Per Completion, simply add credit to your account, starting at €5. Each completed booking is deducted from your balance. You can top up your credit whenever you need.
+                After your first 5 free bookings, you can continue with Pay per booking or choose a monthly subscription. With Pay per booking, simply add credit to your account, starting at €5. Each completed booking is deducted from your balance. You can top up your credit whenever you need.
               </p>
             </div>
 
             <div className="py-6">
               <h3 className="text-card text-ink-primary">
-                How does Pay Per Completion work?
+                How does Pay per booking work?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                With Pay Per Completion, you pay €0.50 each time your Envoy successfully completes a booking. No subscription required, and no charge for unsuccessful attempts.
+                With Pay per booking, you pay €0.50 each time your Envoy successfully completes a booking. No subscription required, and no charge for unsuccessful attempts.
               </p>
             </div>
 
             <div className="py-6">
               <h3 className="text-card text-ink-primary">
-                What&apos;s the difference between Pay Per Completion and a subscription?
+                What&apos;s the difference between Pay per booking and a subscription?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                Pay Per Completion charges you for each completed booking, while a subscription gives you unlimited bookings for €29/month.
+                Pay per booking charges you for each completed booking, while a subscription gives you unlimited bookings for €29/month.
               </p>
             </div>
 
@@ -283,7 +238,7 @@ export default function PricingPage() {
                 Can I cancel anytime?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                Yes. There is no long-term commitment. If you cancel your subscription, it remains active until the end of your current billing period. With Pay Per Completion, there is no subscription to cancel.
+                Yes. There is no long-term commitment. If you cancel your subscription, it remains active until the end of your current billing period. With Pay per booking, there is no subscription to cancel.
               </p>
             </div>
 
@@ -325,19 +280,10 @@ export default function PricingPage() {
 
             <div className="py-6">
               <h3 className="text-card text-ink-primary">
-                Can I get more than one Envoy?
+                Can I have more than one Envoy?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                Yes. You can have multiple Envoys, each with its own Pay Per Completion or subscription plan.
-              </p>
-            </div>
-
-            <div className="py-6">
-              <h3 className="text-card text-ink-primary">
-                Can I add more Envoys?
-              </h3>
-              <p className="text-body mt-2 text-copy-primary">
-                Yes. You can start with one Envoy and add more as your needs grow. Each Envoy can coordinate meetings on behalf of a different person.
+                No. Each email address has one Envoy. If you are a company, you can add more people to your company, and each person gets their own Envoy.
               </p>
             </div>
 
@@ -354,7 +300,7 @@ export default function PricingPage() {
       </section>
 
       {/* Contact CTA */}
-      <section className="section-y section-loose bg-surface-soft">
+      <section className="section-y section-loose bg-white">
         <Container width="read">
           <div className="max-w-3xl mx-auto rounded-2xl border border-line-default bg-surface-soft p-8 md:p-10 text-center transition-all duration-300 hover:scale-105 hover:shadow-xl cursor-pointer">
             <h2 className="text-section text-ink-primary mb-4">

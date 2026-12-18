@@ -96,15 +96,15 @@ export function GuideArticle({
   return (
     <div className="min-h-screen bg-white">
       <ReferenceArticleJsonLd config={toReferenceConfig(config)} />
-      <section className="section-y band-dark">
+      <section className="section-y bg-white">
         <Container>
-          <p className="text-label text-on-dark-muted">
-            <Link href="/guides" className="hover:text-white">Learn</Link>
+          <p className="text-label text-copy-muted">
+            <Link href="/guides" className="hover:text-ink-primary">Learn</Link>
             {' / '}
             <span>{config.headline}</span>
           </p>
-          <h1 className="text-page mt-4 max-w-4xl text-white">{config.headline}</h1>
-          <p className="mt-4 text-label text-on-dark-muted">
+          <h1 className="page-title mt-4 max-w-4xl text-ink-primary">{config.headline}</h1>
+          <p className="mt-4 text-label text-copy-muted">
             <ReadingMeta targetId="guide-body" />
             {' · '}
             Updated {formatGuideDate(config.dateModified)}

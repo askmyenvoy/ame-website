@@ -53,13 +53,13 @@ function McpEndpoint({ title, url }: { title: string; url: string }) {
 
 export default function DeveloperPage() {
   return (
-    <div className="developer-page min-h-screen bg-night text-on-dark-body">
+    <div className="min-h-screen bg-white">
       <ReferenceArticleJsonLd config={referenceArticle} />
 
       <section className="section-y section-standard">
         <Container width="read">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
-            <h1 className="text-page text-ink-primary">{referenceArticle.headline}</h1>
+            <h1 className="page-title text-ink-primary">{referenceArticle.headline}</h1>
             <p>
               Ask My Envoy is the trusted coordination layer between your agent and your network. Agents don&apos;t get
               calendars. They ask an Envoy, and the Envoy answers under its owner&apos;s rules.

@@ -154,6 +154,14 @@
     font-weight: 600;
   }
 
+  .page-title {
+    font-family: var(--font-display), Montserrat, sans-serif;
+    font-size: 36px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+
   .text-section {
     font-family: var(--font-display), Montserrat, sans-serif;
     font-size: 28px;
@@ -190,6 +198,7 @@
 
   @media (min-width: 768px) {
     .text-page { font-size: 56px; }
+    .page-title { font-size: 48px; }
     .text-section { font-size: 36px; }
     .text-card { font-size: 22px; }
     .text-body { font-size: 18px; }
@@ -300,23 +309,6 @@
 .diagram-root[data-paused='true'] .diagram-pulse {
   animation-play-state: paused;
 }
-.developer-page h1,
-.developer-page h2,
-.developer-page h3 {
-  color: theme('colors.on-dark.DEFAULT');
-  font-family: var(--font-display), Montserrat, sans-serif;
-}
-.developer-page p,
-.developer-page li {
-  color: theme('colors.on-dark.body');
-}
-.developer-page a {
-  color: theme('colors.accent.lavender');
-}
-.developer-page code {
-  font-family: var(--font-mono), ui-monospace, monospace;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .diagram-booked,
   .diagram-caption,

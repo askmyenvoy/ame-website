@@ -118,7 +118,7 @@ export default function Header() {
   }, [productOpen]);
 
   const desktopLink = (active: boolean) =>
-    `text-lg font-medium px-1 py-2 transition-colors focus-ring ${
+    `text-base font-medium px-1 py-2 transition-colors focus-ring ${
       active ? 'text-white underline decoration-accent-lavender decoration-2 underline-offset-8' : 'text-on-dark-muted hover:text-white'
     }`;
 
@@ -203,11 +203,8 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3">
-          <LoginButton variant="text" className="hidden !h-10 !px-3 !text-on-dark-muted hover:!text-white lg:inline-flex">
-            Sign in
-          </LoginButton>
           <LoginButton size="default" className="!h-10 !rounded-xl !px-4 !text-label">
-            Get my Envoy
+            Sign in
           </LoginButton>
           <button
             type="button"

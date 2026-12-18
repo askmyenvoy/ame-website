@@ -30,13 +30,14 @@ export const metadata: Metadata = {
 export default function ConnectPage() {
   return (
     <div>
-      <section className="section-y band-dark">
+      <section className="section-y bg-white">
+        <Container>
+          <h1 className="page-title mb-10 text-center text-ink-primary">Connect your agent</h1>
+        </Container>
         <Container className="grid items-start gap-10 lg:grid-cols-2">
           <div>
-            <p className="text-label text-on-dark-muted">Product / Your agent</p>
-            <p className="mt-4 text-label text-on-dark-muted">Connect MCP</p>
-            <h1 className="text-page mt-4 text-white">Connect your agent in a few minutes.</h1>
-            <p className="mt-5 text-body text-on-dark-muted">
+            <p className="text-card text-ink-primary">Connect your agent in a few minutes.</p>
+            <p className="mt-5 text-body text-copy-primary">
               Add Ask My Envoy as a connector. Once the people in your network have established the trust connection, your agent can ask your Envoy to coordinate with them.
             </p>
           </div>
@@ -50,7 +51,7 @@ export default function ConnectPage() {
           </div>
         </Container>
         <Container width="read">
-          <p className="text-label text-on-dark-muted">Your agent → Your Envoy (Your rules) → Their Trust Center.</p>
+          <p className="mt-8 text-label text-copy-muted">Your agent → Your Envoy (Your rules) → Their Trust Center.</p>
         </Container>
       </section>
 

@@ -28,15 +28,14 @@ export const metadata: Metadata = {
 export default function TrustAndControlPage() {
   return (
     <div>
-      <section className="section-y band-dark">
+      <section className="section-y bg-white">
         <Container>
-          <p className="text-label text-on-dark-muted">Product / Trust &amp; Control</p>
-          <p className="eyebrow mt-4 text-on-dark-muted">Trust &amp; Control</p>
-          <h1 className="text-page mt-4 max-w-4xl text-white">An Envoy should never know more than it needs to.</h1>
-          <p className="mt-5 max-w-3xl text-body text-on-dark-muted">
+          <h1 className="page-title text-center text-ink-primary">Trust &amp; Control</h1>
+          <p className="mx-auto mt-5 max-w-3xl text-center text-card text-ink-primary">An Envoy should never know more than it needs to.</p>
+          <p className="mx-auto mt-5 max-w-3xl text-center text-body text-copy-primary">
             You control who gets access to your calendar and what they can do with it. Your own Envoy may need broader access to work for you. Someone else&apos;s Envoy only needs what&apos;s necessary to coordinate with you.
           </p>
-          <p className="mt-6 text-label text-on-dark-muted">Who&apos;s asking · Your trusted list · Your rules</p>
+          <p className="mt-6 text-center text-label text-copy-muted">Who&apos;s asking · Your trusted list · Your rules</p>
         </Container>
       </section>
 

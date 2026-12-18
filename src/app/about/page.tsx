@@ -34,31 +34,18 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
-      <section className="section-y band-dark">
-        <Container>
-          <div className="flow-md items-center">
-            <p className="eyebrow text-center text-on-dark-muted">About</p>
-            <h1 className="text-page text-center text-white">
-              Why I built Ask My Envoy
-            </h1>
-            
-            {/* Subheadline */}
-            <div className="max-w-3xl text-center text-on-dark-muted stack-sm">
-              <p className="text-body">
-                The time and cognitive load required to schedule a meeting between people who have already agreed to meet has always made no sense to me.
-              </p>
-              <p className="text-body">
-                With AI, I could see a better way to do it. So I decided to build it.
-              </p>
-            </div>
-          </div>
-        </Container>
-      </section>
-
       {/* Founder Story Section */}
-      <section className="section-y section-standard bg-surface-soft">
+      <section className="section-y section-standard bg-white">
         <Container width="read">
+          <h1 className="page-title mb-6 text-center text-ink-primary">About</h1>
+          <div className="mx-auto mb-10 max-w-3xl text-center text-body text-copy-primary stack-sm">
+            <p>
+              The time and cognitive load required to schedule a meeting between people who have already agreed to meet has always made no sense to me.
+            </p>
+            <p>
+              With AI, I could see a better way to do it. So I decided to build it.
+            </p>
+          </div>
           <div className="split-layout">
             {/* Founder Image */}
             <div className="w-full lg:w-1/2 flex justify-center">
@@ -112,7 +99,7 @@ export default function AboutPage() {
       </section>
 
       {/* Join Us CTA */}
-      <section className="section-y section-standard bg-surface-base">
+      <section className="section-y section-standard bg-surface-soft">
         <Container width="read">
           <div className="cta-row justify-center">
             <LoginButton size="large" className="px-10">

@@ -32,24 +32,10 @@ export const metadata: Metadata = {
 export default function GettingStartedPage() {
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
-      <section className="section-y band-dark">
-        <Container>
-          <div className="flow-md items-center">
-            <h1 className="text-page text-center text-white">
-              Getting started
-            </h1>
-
-            <p className="text-body text-center text-on-dark-muted max-w-3xl">
-              Set up your account, connect your calendar, and get your Envoy ready to work.
-            </p>
-          </div>
-        </Container>
-      </section>
-
       {/* Step 1 */}
-      <section className="section-y section-standard bg-surface-soft">
+      <section className="section-y section-standard bg-white">
         <Container width="read">
+          <h1 className="page-title mb-10 text-center text-ink-primary">Getting started</h1>
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="w-full rounded-2xl border border-line-default bg-surface-base p-2 shadow-sm">
@@ -79,7 +65,7 @@ export default function GettingStartedPage() {
       </section>
 
       {/* Step 2 */}
-      <section className="section-y section-standard bg-surface-base">
+      <section className="section-y section-standard bg-surface-soft">
         <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
@@ -109,7 +95,7 @@ export default function GettingStartedPage() {
       </section>
 
       {/* Step 3 */}
-      <section className="section-y section-standard bg-surface-soft">
+      <section className="section-y section-standard bg-white">
         <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
@@ -139,7 +125,7 @@ export default function GettingStartedPage() {
       </section>
 
       {/* Step 4 */}
-      <section className="section-y section-standard bg-surface-base">
+      <section className="section-y section-standard bg-surface-soft">
         <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">

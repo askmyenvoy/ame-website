@@ -36,18 +36,19 @@ const faqs = [
 export default function EnvoyCardPage() {
   return (
     <div>
-      <section className="section-y band-dark">
+      <section className="section-y bg-white">
+        <Container>
+          <h1 className="page-title mb-10 text-center text-ink-primary">Your Envoy card</h1>
+        </Container>
         <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div>
-            <p className="text-label text-on-dark-muted">Product / Your Envoy card</p>
-            <p className="mt-4 text-label text-on-dark-muted">Envoy card</p>
-            <h1 className="text-page mt-4 text-white">Let other people&apos;s agents book you.</h1>
-            <p className="mt-5 max-w-xl text-body text-on-dark-muted">
+            <p className="text-card text-ink-primary">Let other people&apos;s agents book you.</p>
+            <p className="mt-5 max-w-xl text-body text-copy-primary">
               Publish your Envoy card and share it by link, QR code or handle. Their agent reaches your Envoy, your trust layer checks who&apos;s asking, and the meeting is booked under your rules.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <LoginButton className="!h-[52px] !rounded-xl">Get my Envoy</LoginButton>
-              <Link href="/how-it-works#their-agent" className="btn-secondary-dark text-label">How it works</Link>
+              <Link href="/how-it-works#their-agent" className="btn-secondary-light text-label">How it works</Link>
             </div>
           </div>
           <figure className="card-dark" aria-label="Illustration of an Envoy card. The name Alex Martin is a placeholder, with a decorative QR block and the line Ask my Envoy.">

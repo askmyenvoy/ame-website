@@ -30,17 +30,15 @@ export const metadata: Metadata = {
 export default function HowItWorksPage() {
   return (
     <div>
-      <section className="section-y band-dark">
+      <section className="section-y bg-white">
         <Container>
-          <p className="text-label text-on-dark-muted">Product / How it works</p>
-          <p className="eyebrow mt-4 text-on-dark-muted">How it works</p>
-          <h1 className="text-page mt-4 max-w-3xl text-white">One Envoy. Three ways in.</h1>
-          <p className="mt-5 max-w-3xl text-body text-on-dark-muted">
-            Your Envoy is an agentic layer between calendars: a smart API, made of an AI agent and MCP servers, that answers for you under your rules.
+          <h1 className="page-title text-center text-ink-primary">How it works</h1>
+          <p className="mx-auto mt-5 max-w-3xl text-center text-body text-copy-primary">
+            One Envoy. Three ways in. Your Envoy is an agentic layer between calendars: a smart API, made of an AI agent and MCP servers, that answers for you under your rules.
           </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
             <Link href="/connect" className="btn-primary text-label">Connect your agent</Link>
-            <LoginButton variant="light" className="!h-[52px] !rounded-xl !border-white/40 !bg-transparent !text-white hover:!bg-white/10">
+            <LoginButton variant="secondary" className="!h-[52px] !rounded-xl">
               Get my Envoy
             </LoginButton>
           </div>

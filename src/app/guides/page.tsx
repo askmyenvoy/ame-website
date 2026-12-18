@@ -103,18 +103,9 @@ const englishGuides = [
 export default function GuidesPage() {
   return (
     <div className="min-h-screen">
-      <section className="section-y band-dark">
-        <Container className="text-center">
-          <p className="eyebrow text-on-dark-muted">Learn</p>
-          <h1 className="text-page mt-4 text-white">Learn</h1>
-          <p className="mx-auto mt-4 max-w-2xl text-body text-on-dark-muted">
-            Plain answers about AI agents, calendars and coordinating meetings with other people.
-          </p>
-        </Container>
-      </section>
-
       <section className="section-y bg-white">
         <Container>
+          <h1 className="page-title mb-10 text-center text-ink-primary">Learn</h1>
           <div className="grid gap-6 md:grid-cols-2">
             {englishGuides.slice(5, 7).map((guide) => (
               <Link key={guide.href} href={guide.href} className="card-light block">

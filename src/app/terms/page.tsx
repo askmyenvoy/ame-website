@@ -14,16 +14,12 @@ export const metadata: Metadata = {
 export default function TermsPage() {
   return (
     <div className="min-h-screen bg-white">
-      <section className="section-y band-dark">
-        <Container>
-          <h1 className="text-page text-white mb-4">
-              Terms of Service
-            </h1>
-            <p className="text-label text-on-dark-muted">Last updated: October 2026</p>
-          </Container>
-      </section>
       <section className="section-y bg-white">
         <Container>
+          <h1 className="page-title mb-4 text-ink-primary">
+              Terms of Service
+            </h1>
+            <p className="mb-10 text-label text-copy-muted">Last updated: October 2026</p>
           <div className="prose prose-gray max-w-none stack-xl text-body text-copy-primary">
 
             <p>
