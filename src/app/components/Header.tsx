@@ -118,7 +118,7 @@ export default function Header() {
   }, [productOpen]);
 
   const desktopLink = (active: boolean) =>
-    `text-label px-1 py-2 transition-colors focus-ring ${
+    `text-lg font-medium px-1 py-2 transition-colors focus-ring ${
       active ? 'text-white underline decoration-accent-lavender decoration-2 underline-offset-8' : 'text-on-dark-muted hover:text-white'
     }`;
 
@@ -129,9 +129,9 @@ export default function Header() {
           <Image
             src="/logo/ask-my-envoy-logo-white.svg"
             alt=""
-            width={1032}
-            height={287}
-            className="h-8 w-auto"
+            width={1000}
+            height={179}
+            className="h-8 w-auto sm:h-9"
             priority
           />
         </Link>
@@ -152,7 +152,7 @@ export default function Header() {
             >
               <span className="inline-flex items-center gap-1">
                 Product
-                <ChevronDown className="h-4 w-4" aria-hidden="true" />
+                <ChevronDown className="h-5 w-5" aria-hidden="true" />
               </span>
             </button>
             {productOpen ? (

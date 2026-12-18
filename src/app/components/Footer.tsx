@@ -105,8 +105,8 @@ export default function Footer({ versionLabel }: FooterProps) {
             <Image
               src="/logo/ask-my-envoy-logo-white.svg"
               alt="Ask My Envoy"
-              width={1032}
-              height={287}
+              width={1000}
+              height={179}
               className="h-8 w-auto"
             />
             <p className="mt-3 max-w-sm text-label">
