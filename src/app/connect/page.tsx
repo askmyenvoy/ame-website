@@ -114,15 +114,30 @@ export default function ConnectPage() {
         </Container>
       </section>
 
-      <section className="section-y band-paper">
+      <section className="section-y section-standard bg-surface-soft">
         <Container width="read">
           <h2 className="text-section text-center text-ink-primary">If something looks off</h2>
-          <div className="mx-auto mt-8 max-w-3xl divide-y divide-line-default border-y border-line-default">
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">I opened the address in my browser and saw code.</summary><p className="mt-2 text-copy-primary">That&apos;s expected. The address is for your agent, not for a browser. Add it to your agent as a connector instead of opening it.</p></details>
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">My agent won&apos;t let me add a connector.</summary><p className="mt-2 text-copy-primary">Some agents limit which connectors you can add. If yours does, use your Envoy in the app below. Still stuck? <InlineContactLink>Contact us.</InlineContactLink></p></details>
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">Someone hasn&apos;t approved my Envoy yet.</summary><p className="mt-2 text-copy-primary">Your Envoy sends them an access request. You&apos;ll get times once they accept.</p></details>
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">Can my agent change my settings on its own?</summary><p className="mt-2 text-copy-primary">No. It shows you each change first and applies it after your yes.</p></details>
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">Do the people I meet need an Envoy?</summary><p className="mt-2 text-copy-primary">No. They can connect a calendar and manage their own Trust Center.</p></details>
+          <div className="mt-7 w-full divide-y divide-line-default border-y border-line-default text-left">
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">I opened the address in my browser and saw code.</h3>
+              <p className="text-body mt-2 text-copy-primary">That&apos;s expected. The address is for your agent, not for a browser. Add it to your agent as a connector instead of opening it.</p>
+            </div>
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">My agent won&apos;t let me add a connector.</h3>
+              <p className="text-body mt-2 text-copy-primary">Some agents limit which connectors you can add. If yours does, use your Envoy in the app below. Still stuck? <InlineContactLink>Contact us.</InlineContactLink></p>
+            </div>
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">Someone hasn&apos;t approved my Envoy yet.</h3>
+              <p className="text-body mt-2 text-copy-primary">Your Envoy sends them an access request. You&apos;ll get times once they accept.</p>
+            </div>
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">Can my agent change my settings on its own?</h3>
+              <p className="text-body mt-2 text-copy-primary">No. It shows you each change first and applies it after your yes.</p>
+            </div>
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">Do the people I meet need an Envoy?</h3>
+              <p className="text-body mt-2 text-copy-primary">No. They can connect a calendar and manage their own Trust Center.</p>
+            </div>
           </div>
         </Container>
       </section>

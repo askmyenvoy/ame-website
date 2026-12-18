@@ -19,8 +19,6 @@ const linkColumns: FooterLink[][] = [
   [
     { label: 'About', href: '/about' },
     { label: 'Milestones', href: '/milestones' },
-    { label: 'Guides', href: '/guides' },
-    { label: 'Developer', href: '/developer' },
   ],
   [
     { label: 'Contact', href: '#', contact: true },
