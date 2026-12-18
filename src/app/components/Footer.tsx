@@ -3,16 +3,37 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { getPlatformUrl } from '@/lib/platform-config';
+import Container from './Container';
 
 type FooterProps = {
   versionLabel: string;
 };
 
+type FooterLink = {
+  label: string;
+  href: string;
+  contact?: boolean;
+};
+
+const linkColumns: FooterLink[][] = [
+  [
+    { label: 'About', href: '/about' },
+    { label: 'Milestones', href: '/milestones' },
+    { label: 'Guides', href: '/guides' },
+    { label: 'Developer', href: '/developer' },
+  ],
+  [
+    { label: 'Contact', href: '#', contact: true },
+    { label: 'Privacy Policy', href: '/privacy' },
+    { label: 'Terms of Service', href: '/terms' },
+  ],
+];
+
 export default function Footer({ versionLabel }: FooterProps) {
   const currentYear = new Date().getFullYear();
 
-  const handleContactClick = async (e: React.MouseEvent<HTMLAnchorElement>) => {
-    e.preventDefault();
+  const handleContactClick = async (event: React.MouseEvent<HTMLAnchorElement>) => {
+    event.preventDefault();
     try {
       const platformContactUrl = await getPlatformUrl('contact');
       window.open(platformContactUrl, '_blank', 'noopener,noreferrer');
@@ -23,66 +44,49 @@ export default function Footer({ versionLabel }: FooterProps) {
   };
 
   return (
-    <footer className="w-full bg-surface-base border-t border-line-default shadow-[0_-1px_6px_rgba(15,23,42,0.05)]">
-      <div className="container">
-        <div className="py-5 md:py-6">
-          <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
-            <div className="stack-xs text-center md:text-left">
-              <Image
-                src="/logo/ask-my-envoy-logo.png"
-                alt="Ask My Envoy"
-                width={375}
-                height={170}
-                className="h-8 w-auto mx-auto md:mx-0"
-              />
-              <p className="text-meta text-action-primary">
-                Your agent doesn&apos;t need everyone&apos;s calendar.
-                <br />
-                It needs your Envoy.
-              </p>
-            </div>
-
-            <nav aria-label="Footer" className="mx-auto grid w-fit grid-cols-2 gap-x-8 md:mx-0">
-              <div className="flex flex-col">
-                <Link href="/about" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  About
-                </Link>
-                <Link href="/milestones" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Milestones
-                </Link>
-                <Link href="/guides" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Guides
-                </Link>
-                <Link href="/developer" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Developer
-                </Link>
-              </div>
-              <div className="flex flex-col items-end text-right">
-                <a
-                  href="#"
-                  onClick={handleContactClick}
-                  className="text-meta text-action-primary hover:text-ink-primary transition-colors cursor-pointer"
-                >
-                  Contact
-                </a>
-                <Link href="/privacy" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Privacy Policy
-                </Link>
-                <Link href="/terms" className="text-meta text-action-primary hover:text-ink-primary transition-colors">
-                  Terms of Service
-                </Link>
-              </div>
-            </nav>
-          </div>
-
-          {/* Bottom Bar */}
-          <div className="mt-3 pt-3 border-t border-line-default">
-            <p className="text-xs text-ink-primary/70 text-center">
-              © {currentYear} Ask My Envoy. All rights reserved. {versionLabel}
+    <footer className="bg-night-800 text-on-dark-muted">
+      <Container className="pt-6 pb-6">
+        <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
+          <div>
+            <Image
+              src="/logo/ask-my-envoy-logo-white.svg"
+              alt="Ask My Envoy"
+              width={1000}
+              height={179}
+              className="h-8 w-auto"
+            />
+            <p className="mt-3 max-w-xs text-label leading-tight">
+              Your agent doesn&apos;t need everyone&apos;s calendar.
+              <br />
+              It needs your Envoy.
             </p>
           </div>
+          <nav aria-label="Footer" className="grid grid-cols-2 gap-x-12 gap-y-2 sm:gap-x-20">
+            {linkColumns.map((column) => (
+              <ul key={column[0].label} className="space-y-2 text-label leading-none">
+                {column.map((link) => (
+                  <li key={link.label}>
+                    {link.contact ? (
+                      <a href={link.href} onClick={handleContactClick} className="text-label leading-none hover:text-white focus-ring">
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link href={link.href} className="text-label leading-none hover:text-white focus-ring">
+                        {link.label}
+                      </Link>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            ))}
+          </nav>
         </div>
-      </div>
+        <div className="mt-8 border-t border-white/10 pt-6">
+          <p className="text-center text-label">
+            © {currentYear} Ask My Envoy. All rights reserved. {versionLabel}
+          </p>
+        </div>
+      </Container>
     </footer>
   );
 }

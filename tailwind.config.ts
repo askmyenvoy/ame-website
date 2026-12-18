@@ -13,6 +13,22 @@ const config = {
           primary: '#4B3FBF',
           hover: '#3C3198',
         },
+        night: {
+          800: '#2B2469',
+          700: '#3B3195',
+          card: '#29216B',
+        },
+        'on-dark': {
+          DEFAULT: '#FFFFFF',
+          body: '#EFEFEF',
+          muted: '#D9D9D9',
+        },
+        accent: {
+          lavender: '#A49DEA',
+          green: '#53D874',
+          sky: '#9CDBFE',
+          'sky-soft': '#C9DAF8',
+        },
         ink: {
           primary: '#292363',
         },
@@ -40,10 +56,15 @@ const config = {
         },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-inter)', 'Inter', 'system-ui', 'sans-serif'],
+        display: ['var(--font-display)', 'Montserrat', 'sans-serif'],
+        mono: ['var(--font-mono)', 'JetBrains Mono', 'ui-monospace', 'monospace'],
       },
       maxWidth: {
         'container': '1280px',
+      },
+      backgroundImage: {
+        night: 'linear-gradient(225deg, theme("colors.night.800"), theme("colors.night.700"), theme("colors.night.800"))',
       },
     },
   },

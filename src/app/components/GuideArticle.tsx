@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import Button from './Button';
+import LoginButton from './LoginButton';
+import { ArticleToc, ReadingMeta } from './layer/ArticleExtras';
+import Container from './Container';
 import {
   ReferenceArticleJsonLd,
   type ReferenceArticleConfig,
@@ -17,7 +19,17 @@ export type GuideArticleConfig = {
   authorName: string;
 };
 
-const linkClass = 'text-action-primary hover:underline';
+const linkClass = 'text-action-primary underline hover:text-action-hover';
+
+const secondaryByPath: Record<string, { href: string; label: string }> = {
+  '/agent-to-agent-meeting-scheduling': { href: '/envoy-card', label: 'Your Envoy card' },
+  '/how-can-an-ai-agent-book-a-meeting-with-you': { href: '/envoy-card', label: 'Your Envoy card' },
+  '/ai-agents-calendar-access': { href: '/connect', label: 'Connect your agent' },
+  '/chatgpt-google-calendar-safety': { href: '/connect', label: 'Connect your agent' },
+  '/google-calendar-mcp-for-scheduling': { href: '/connect', label: 'Connect your agent' },
+  '/can-chatgpt-schedule-meetings': { href: '/connect', label: 'Connect your agent' },
+  '/can-claude-send-calendar-invites': { href: '/connect', label: 'Connect your agent' },
+};
 
 function formatGuideDate(isoDate: string): string {
   const [year, month, day] = isoDate.split('-').map(Number);
@@ -78,30 +90,47 @@ export function GuideArticle({
   config: GuideArticleConfig;
   children: ReactNode;
 }) {
+  const path = new URL(config.canonical).pathname;
+  const secondary = secondaryByPath[path] ?? { href: '/how-it-works', label: 'How it works' };
+
   return (
-    <div className="min-h-screen bg-surface-soft">
+    <div className="min-h-screen bg-white">
       <ReferenceArticleJsonLd config={toReferenceConfig(config)} />
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
-          <article className="mx-auto max-w-[640px] stack-md text-body text-copy-primary">
-            <p>
-              <Link href="/guides" className="text-meta text-copy-muted hover:text-ink-primary hover:underline">
-                ← Guides
-              </Link>
-            </p>
-            <h1 className="explanation-article-title text-ink-primary">{config.headline}</h1>
-            <p className="text-meta text-copy-primary">
-              Published {formatGuideDate(config.datePublished)} · Updated {formatGuideDate(config.dateModified)}
-            </p>
-            {children}
-            <div className="flex flex-col items-start gap-4 pt-4">
-              <Button href="/connect">Connect your agent</Button>
-              <Link href="/trust-and-control" className={`text-base font-semibold ${linkClass}`}>
-                How access works
-              </Link>
+      <section className="section-y bg-white">
+        <Container>
+          <p className="text-label text-copy-muted">
+            <Link href="/guides" className="hover:text-ink-primary">Learn</Link>
+            {' / '}
+            <span>{config.headline}</span>
+          </p>
+          <h1 className="page-title mt-4 max-w-4xl text-ink-primary">{config.headline}</h1>
+          <p className="mt-4 text-label text-copy-muted">
+            <ReadingMeta targetId="guide-body" />
+            {' · '}
+            Updated {formatGuideDate(config.dateModified)}
+          </p>
+        </Container>
+      </section>
+      <Container width="read" className="grid gap-8">
+        <ArticleToc targetId="guide-body" label="On this page" />
+        <article id="guide-body" className="article-prose text-body text-copy-primary">
+          {children}
+        </article>
+      </Container>
+      <section className="section-y">
+        <Container>
+        <div className="card-dark grid items-center gap-6 md:grid-cols-[180px_1fr]">
+          <p className="font-display text-body text-white">Your Envoy</p>
+          <div>
+            <p className="font-display text-card text-white">The agentic layer between calendars.</p>
+            <p className="mt-2 text-on-dark-muted">Your Envoy is a smart API between calendars. Agents book through it, under your rules.</p>
+            <div className="mt-4 flex flex-col gap-3 sm:flex-row">
+              <LoginButton className="!h-10 !rounded-xl">Get my Envoy</LoginButton>
+              <Link href={secondary.href} className="btn-secondary-dark text-label !h-10">{secondary.label}</Link>
             </div>
-          </article>
+          </div>
         </div>
+        </Container>
       </section>
     </div>
   );
@@ -125,7 +154,7 @@ export function GuideExternalLink({ href, children }: { href: string; children: 
 
 export function GuideCode({ children }: { children: string }) {
   return (
-    <code className="rounded bg-surface-base px-1 py-0.5 font-mono text-[0.92em]">{children}</code>
+    <code className="rounded bg-surface-base px-1 py-0.5 font-mono text-label">{children}</code>
   );
 }
 
@@ -138,7 +167,7 @@ export function GuideSources({
 }) {
   return (
     <>
-      <h2 className="explanation-article-heading">Sources</h2>
+      <h2 className="text-section">Sources</h2>
       <ul className="list-disc space-y-2 pl-5">
         {items.map((item) => (
           <li key={item.href}>

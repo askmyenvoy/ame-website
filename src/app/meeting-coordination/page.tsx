@@ -1,8 +1,9 @@
 import Link from 'next/link';
+import ArticleProductCard from '../components/layer/ArticleProductCard';
 import ExplanationPageHero from '../components/ExplanationPageHero';
-import { explanationPages } from '@/lib/explanation-pages';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
+import Container from '../components/Container';
 
 export const metadata = buildReferenceArticleMetadata(referenceArticle);
 
@@ -28,11 +29,11 @@ function CoordinationNestedLayersDiagram({
   tools,
 }: CoordinationNestedLayersDiagramProps) {
   /** Match tailwind.config.ts surface / line / ink tokens */
-  const surfaceBase = '#FFFFFF';
-  const surfaceSoft = '#F7F6FC';
-  const lineDefault = '#E4E2EF';
-  const inkPrimary = '#292363';
-  const copyMuted = '#50576A';
+  const surfaceBase = 'var(--color-surface)';
+  const surfaceSoft = 'var(--color-surface-soft)';
+  const lineDefault = 'var(--color-line)';
+  const inkPrimary = 'var(--color-ink)';
+  const copyMuted = 'var(--color-copy)';
   const font = 'Inter, system-ui, sans-serif';
   const ringStroke = 2;
   const titleId = `${diagramId}-diagram-title`;
@@ -272,7 +273,7 @@ function CoordinationNestedLayersDiagram({
       </svg>
       <figcaption
         id={captionId}
-        className="max-w-md text-center text-sm font-semibold text-ink-primary"
+        className="max-w-md text-center text-label font-semibold text-ink-primary"
       >
         {figureCaption}
       </figcaption>
@@ -282,18 +283,14 @@ function CoordinationNestedLayersDiagram({
 
 export default function MeetingCoordinationPage() {
   return (
-    <div className="min-h-screen bg-surface-soft">
+    <div className="min-h-screen bg-white">
       <ReferenceArticleJsonLd config={referenceArticle} />
-      <ExplanationPageHero
-        backLabel="Back to previous page"
-        alternateLanguageHref={explanationPages.meetingCoordination.fr.path}
-        alternateLanguageLabel="→ Lire en Français"
-      />
+      <ExplanationPageHero backLabel="Back to previous page" />
 
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-white">
+        <Container width="read">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
-            <h1 className="explanation-article-title text-ink-primary">
+            <h1 className="page-title text-ink-primary">
               {referenceArticle.headline}
             </h1>
             <p className="italic text-copy-muted">
@@ -301,7 +298,7 @@ export default function MeetingCoordinationPage() {
               meeting. Meeting scheduling is its final step, not the whole workflow.
             </p>
 
-            <h2 className="explanation-article-heading explanation-article-heading--first">
+            <h2 className="text-section text-section">
               Is coordinating the same as scheduling?
             </h2>
             <p>
@@ -311,7 +308,7 @@ export default function MeetingCoordinationPage() {
               change, and confirming with everyone. Scheduling is the last step of coordination.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               What is the difference between a scheduling tool and a coordination platform?
             </h2>
             <p>
@@ -323,7 +320,7 @@ export default function MeetingCoordinationPage() {
               person through their Trust Center.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Meeting coordination is about managing the unknown
             </h2>
             <p>
@@ -365,7 +362,7 @@ export default function MeetingCoordinationPage() {
               organizational boundaries and the structure has to be discovered along the way.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Processes can be automated. Workflows have to be coordinated.
             </h2>
             <p>
@@ -401,7 +398,7 @@ export default function MeetingCoordinationPage() {
               figureCaption="The relationship between meeting coordination, meeting scheduling and calendar data"
             />
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Different tools operate at different levels of the workflow
             </h2>
             <p>
@@ -465,7 +462,7 @@ export default function MeetingCoordinationPage() {
               }}
             />
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Why meeting coordination remained manual
             </h2>
             <p>
@@ -499,8 +496,9 @@ export default function MeetingCoordinationPage() {
               that status quo.
             </p>
           </article>
-        </div>
+        </Container>
       </section>
+      <ArticleProductCard secondaryHref="/how-it-works" secondaryLabel="How it works" />
     </div>
   );
 }

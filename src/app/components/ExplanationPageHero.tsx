@@ -1,40 +1,31 @@
 import Link from 'next/link';
-import BackLink from './BackLink';
+import Container from './Container';
 
 type ExplanationPageHeroProps = {
-  backLabel: string;
+  backLabel?: string;
   alternateLanguageHref?: string;
   alternateLanguageLabel?: string;
+  french?: boolean;
 };
 
 export default function ExplanationPageHero({
-  backLabel,
   alternateLanguageHref,
   alternateLanguageLabel,
+  french = false,
 }: ExplanationPageHeroProps) {
-  const showLanguageSwitch = alternateLanguageHref && alternateLanguageLabel;
-
   return (
-    <section className="section-hero-content">
-      <div className="container-4xl">
-        <div className="py-4 flex items-center justify-between gap-4">
-          <BackLink
-            label={backLabel}
-            className="text-sm text-copy-muted hover:text-ink-primary hover:underline"
-          />
-          {showLanguageSwitch ? (
-            <Link
-              href={alternateLanguageHref}
-              replace
-              className="text-sm text-copy-muted hover:text-ink-primary hover:underline whitespace-nowrap"
-            >
-              {alternateLanguageLabel}
-            </Link>
-          ) : (
-            <span className="shrink-0" aria-hidden="true" />
-          )}
-        </div>
-      </div>
+    <section className="bg-white pt-8">
+      <Container className="flex items-center justify-between gap-4">
+        <p className="text-label text-copy-muted">
+          <Link href="/guides" className="hover:text-ink-primary">Learn</Link>
+          {french ? ' / En français' : ''}
+        </p>
+        {alternateLanguageHref && alternateLanguageLabel ? (
+          <Link href={alternateLanguageHref} replace className="text-label text-copy-muted hover:text-ink-primary">
+            {alternateLanguageLabel}
+          </Link>
+        ) : null}
+      </Container>
     </section>
   );
 }

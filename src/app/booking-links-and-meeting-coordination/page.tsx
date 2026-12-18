@@ -1,26 +1,28 @@
 import Link from 'next/link';
+import ArticleProductCard from '../components/layer/ArticleProductCard';
 import ExplanationPageHero from '../components/ExplanationPageHero';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
+import Container from '../components/Container';
 
 export const metadata = buildReferenceArticleMetadata(referenceArticle);
 
 export default function BookingLinksVsMeetingCoordinationPage() {
   return (
-    <div className="min-h-screen bg-surface-soft">
+    <div className="min-h-screen bg-white">
       <ReferenceArticleJsonLd config={referenceArticle} />
 
       <ExplanationPageHero backLabel="Back to previous page" />
 
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-white">
+        <Container width="read">
           <article className="max-w-3xl mx-auto stack-md text-body text-copy-primary">
-            <h1 className="explanation-article-title text-ink-primary">
+            <h1 className="page-title text-ink-primary">
               {referenceArticle.headline}
             </h1>
             <p className="italic text-copy-muted">{referenceArticle.description}</p>
 
-            <h2 className="explanation-article-heading explanation-article-heading--first">
+            <h2 className="text-section text-section">
               Meeting coordination starts beyond your company
             </h2>
             <p>
@@ -51,7 +53,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
               .
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Booking links are automation around a predefined process
             </h2>
             <p>Consider a product demo.</p>
@@ -76,7 +78,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
               The software executes that process efficiently.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               When do booking links work best?
             </h2>
             <p>
@@ -100,7 +102,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
               being generic.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Collaboration changes the coordination problem
             </h2>
             <p>
@@ -134,7 +136,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
               </strong>
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Meeting coordination starts with the objective
             </h2>
             <p>
@@ -158,7 +160,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
               path can adapt.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               From automation to delegation
             </h2>
             <p>
@@ -208,11 +210,11 @@ export default function BookingLinksVsMeetingCoordinationPage() {
               something, needs to work through the coordination itself.
             </p>
 
-            <h2 className="explanation-article-heading">
+            <h2 className="text-section">
               Booking links, polling, routing and meeting coordination compared
             </h2>
             <div className="-mx-4 sm:mx-0 overflow-x-auto">
-              <table className="w-full min-w-[640px] text-left text-sm border border-line-default">
+              <table className="w-full min-w-[640px] text-left text-label border border-line-default">
                 <thead>
                   <tr className="bg-surface-base border-b border-line-default">
                     <th scope="col" className="p-3 font-semibold text-ink-primary">
@@ -297,7 +299,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
               They come from two different ways of looking at the problem.
             </p>
 
-            <h2 className="explanation-article-heading">Process versus workflow</h2>
+            <h2 className="text-section">Process versus workflow</h2>
             <p>
               Booking automation asks how to make a known process as efficient as possible. Define
               the rules once, automate the repeatable steps and remove unnecessary work from every
@@ -326,8 +328,9 @@ export default function BookingLinksVsMeetingCoordinationPage() {
               coordination makes the workflow itself something you can delegate.
             </p>
           </article>
-        </div>
+        </Container>
       </section>
+      <ArticleProductCard secondaryHref="/how-it-works" secondaryLabel="How it works" />
     </div>
   );
 }

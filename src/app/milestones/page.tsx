@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import ClosingCta from '../components/layer/ClosingCta';
+import Container from '../components/Container';
 
 type Milestone = {
   period: string;
@@ -144,24 +146,17 @@ export const metadata: Metadata = {
 export default function MilestonesPage() {
   return (
     <div className="min-h-screen">
-      <section className="section-hero-compact bg-surface-base">
-        <div className="container-4xl">
-          <div className="flow-md items-center text-center">
-            <h1 className="hero-heading text-ink-primary">Building Ask My Envoy</h1>
-            <div className="max-w-3xl text-copy-muted stack-sm">
-              <p className="text-lead">
-                Ask My Envoy grew from an early multi-calendar scheduling experiment into a purpose-built platform for meeting coordination.
-              </p>
-              <p className="text-lead">
-                These are the milestones that changed what an Envoy can do.
-              </p>
-            </div>
+      <section className="section-y section-standard bg-white">
+        <Container width="read">
+          <h1 className="page-title mb-6 text-center text-ink-primary">Milestones</h1>
+          <div className="mx-auto mb-10 max-w-3xl text-center text-body text-copy-primary stack-sm">
+            <p>
+              Ask My Envoy grew from an early multi-calendar scheduling experiment into a purpose-built platform for meeting coordination.
+            </p>
+            <p>
+              These are the milestones that changed what an Envoy can do.
+            </p>
           </div>
-        </div>
-      </section>
-
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
           <article className="mx-auto mb-14 max-w-4xl stack-sm text-body text-copy-primary">
             <p>
               The first working prototype dates back to June 2025, built on top of the TsunAImi platform. It already connected Google and Microsoft calendars through MCP and could coordinate a basic booking across multiple calendars.
@@ -173,12 +168,12 @@ export default function MilestonesPage() {
               <article key={milestone.title}>
                 <time
                   dateTime={milestone.isoDate}
-                  className="text-base font-semibold uppercase tracking-[0.14em] text-action-primary"
+                  className="text-body font-semibold uppercase text-action-primary"
                 >
                   {milestone.period}
                 </time>
                 <div className="mt-2 rounded-xl border border-line-default/70 bg-surface-base p-6 md:p-7">
-                  <h2 className="item-heading text-ink-primary">{milestone.title}</h2>
+                  <h2 className="text-card text-ink-primary">{milestone.title}</h2>
                   <div className="mt-3 stack-sm">
                     {milestone.paragraphs.map((paragraph, index) => (
                       <p key={`${milestone.period}-${index}`} className="text-body text-copy-primary">
@@ -190,8 +185,9 @@ export default function MilestonesPage() {
               </article>
             ))}
           </div>
-        </div>
+        </Container>
       </section>
+      <ClosingCta />
     </div>
   );
 }

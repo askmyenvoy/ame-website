@@ -49,7 +49,7 @@ export default function AiAgentsCalendarAccessPage() {
         </GuideLink>
       </p>
 
-      <h2 className="explanation-article-heading explanation-article-heading--first">
+      <h2 className="text-section text-section">
         Why every agent wants your calendar
       </h2>
       <p>
@@ -61,7 +61,7 @@ export default function AiAgentsCalendarAccessPage() {
       </p>
       <p>Each of these is a reasonable product on its own. The problem shows up when you use more than one.</p>
 
-      <h2 className="explanation-article-heading">
+      <h2 className="text-section">
         Can I share my calendar with ChatGPT? Can I connect my calendar to Claude?
       </h2>
       <p>
@@ -71,7 +71,7 @@ export default function AiAgentsCalendarAccessPage() {
         </GuideLink>
       </p>
 
-      <h2 className="explanation-article-heading">The problem with one calendar grant per agent</h2>
+      <h2 className="text-section">The problem with one calendar grant per agent</h2>
       <p>When you share your calendar with each agent separately:</p>
       <ul className="list-disc space-y-2 pl-5">
         <li>You track several sets of permissions. Each agent has its own settings for reading, writing and approvals.</li>
@@ -123,7 +123,7 @@ export default function AiAgentsCalendarAccessPage() {
         </table>
       </div>
 
-      <h2 className="explanation-article-heading">One trusted layer, decided per relationship</h2>
+      <h2 className="text-section">One trusted layer, decided per relationship</h2>
       <p>The alternative is to separate two things that calendar connectors combine:</p>
       <ol className="list-decimal space-y-2 pl-5">
         <li>Calendar access. Given once, by you, to one coordination layer.</li>
@@ -135,7 +135,7 @@ export default function AiAgentsCalendarAccessPage() {
         make per person, not something every new agent gets by default.
       </p>
 
-      <h2 className="explanation-article-heading">What that looks like with Ask My Envoy</h2>
+      <h2 className="text-section">What that looks like with Ask My Envoy</h2>
       <p>
         Ask My Envoy is that layer, and it is already live. Agents and people go through the same layer: you can use
         your Envoy directly in the Ask My Envoy app, or ask your own agent to use it for you.
@@ -163,7 +163,7 @@ export default function AiAgentsCalendarAccessPage() {
         </li>
       </ul>
 
-      <h2 className="explanation-article-heading">What it doesn&apos;t do</h2>
+      <h2 className="text-section">What it doesn&apos;t do</h2>
       <p>To be clear about the limits:</p>
       <ul className="list-disc space-y-2 pl-5">
         <li>Your calendar still has to be connected to Ask My Envoy. You are choosing one place to connect it, not avoiding the connection altogether.</li>
@@ -171,7 +171,7 @@ export default function AiAgentsCalendarAccessPage() {
         <li>Your agent does not book on its own. You choose the slot and confirm.</li>
       </ul>
 
-      <h2 className="explanation-article-heading">The decision in one line</h2>
+      <h2 className="text-section">The decision in one line</h2>
       <p>
         If you want an agent to answer questions about your own schedule, connecting it directly is fine. If you
         want your agents to set up meetings with other people, remember that those people won&apos;t connect their

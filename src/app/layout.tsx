@@ -1,5 +1,5 @@
 import "./globals.css";
-import { Inter } from "next/font/google";
+import { Inter, JetBrains_Mono, Montserrat } from "next/font/google";
 import { Metadata } from 'next';
 import { headers } from 'next/headers';
 import Header from './components/Header';
@@ -8,15 +8,34 @@ import ClsProbe from './components/ClsProbe';
 import SiteJsonLd from './components/SiteJsonLd';
 import { getWebsiteVersionLabel } from '@/lib/system-version';
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+const jetbrains = JetBrains_Mono({
+  subsets: ["latin"],
+  weight: ["500"],
+  variable: "--font-mono",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://askmyenvoy.com'),
   title: {
-    default: 'Ask My Envoy | AI Scheduling Assistant',
+    default: 'Ask My Envoy',
     template: '%s | Ask My Envoy'
   },
-  description: 'Intelligent meeting scheduling assistant powered by AI. Let your AI envoy handle your calendar.',
+  description: 'The trusted coordination layer between your agent and your network.',
   authors: [{ name: 'Ask My Envoy' }],
   robots: 'index, follow',
   alternates: {
@@ -59,12 +78,13 @@ export default async function RootLayout({
   const lang = pathname.startsWith('/fr') ? 'fr' : 'en';
 
   return (
-    <html className="scroll-smooth" lang={lang}>
-      <body className={inter.className}>
+    <html className={`scroll-smooth ${inter.variable} ${montserrat.variable} ${jetbrains.variable}`} lang={lang}>
+      <body className={`${inter.className} bg-surface-base text-copy-primary`}>
+        <a href="#content" className="skip-link">Skip to content</a>
         <SiteJsonLd />
         <ClsProbe />
         <Header />
-        <main>
+        <main id="content">
           {children}
         </main>
         <Footer versionLabel={versionLabel} />

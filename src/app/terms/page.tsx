@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Container from '../components/Container';
 
 export const metadata: Metadata = {
   title: 'Terms of service',
@@ -12,18 +13,13 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <div className="min-h-screen bg-surface-base">
-      <section className="section-standard">
-        <div className="container-4xl">
-
-          {/* Header */}
-          <div className="mb-12">
-            <h1 className="hero-heading text-ink-primary mb-4">
+    <div className="min-h-screen bg-white">
+      <section className="section-y bg-white">
+        <Container>
+          <h1 className="page-title mb-4 text-ink-primary">
               Terms of Service
             </h1>
-            <p className="text-meta text-copy-muted">Last updated: October 2026</p>
-          </div>
-
+            <p className="mb-10 text-label text-copy-muted">Last updated: October 2026</p>
           <div className="prose prose-gray max-w-none stack-xl text-body text-copy-primary">
 
             <p>
@@ -33,7 +29,7 @@ export default function TermsPage() {
 
             {/* Section 1 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">1. Provider</h2>
+              <h2 className="text-card text-ink-primary mb-3">1. Provider</h2>
               <p>
                 Ask My Envoy is operated by Ask My Envoy, a French SASU with share capital of €1,000, registered with the Paris Trade and Companies Register under SIREN 106 746 670, VAT number FR51 106 746 670, with its registered office at 48 rue de Moscou, 75008 Paris, France ("we", "us").
               </p>
@@ -41,7 +37,7 @@ export default function TermsPage() {
 
             {/* Section 2 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">2. Access and service plans</h2>
+              <h2 className="text-card text-ink-primary mb-3">2. Access and service plans</h2>
               <ul className="stack-xs list-disc list-inside">
                 <li>The Services may evolve as we improve features, reliability and performance.</li>
                 <li>We may update, modify or discontinue features where necessary, subject to applicable law and contractual commitments.</li>
@@ -67,7 +63,7 @@ export default function TermsPage() {
 
             {/* Section 3 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">3. Your account</h2>
+              <h2 className="text-card text-ink-primary mb-3">3. Your account</h2>
               <ul className="stack-xs list-disc list-inside">
                 <li>You're responsible for activity under your account.</li>
                 <li>Don't share access in a way that compromises security.</li>
@@ -76,7 +72,7 @@ export default function TermsPage() {
 
             {/* Section 4 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">4. Acceptable use</h2>
+              <h2 className="text-card text-ink-primary mb-3">4. Acceptable use</h2>
               <p>You agree not to:</p>
               <ul className="mt-3 stack-xs list-disc list-inside">
                 <li>Attempt to bypass security, scrape, reverse engineer, or disrupt the Services.</li>
@@ -87,7 +83,7 @@ export default function TermsPage() {
 
             {/* Section 5 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">5. Calendar connections</h2>
+              <h2 className="text-card text-ink-primary mb-3">5. Calendar connections</h2>
               <p>
                 If you connect a calendar provider such as Google Calendar or Microsoft Outlook, you authorize Ask
                 My Envoy to access and process calendar data as permitted by the permissions you grant.
@@ -111,7 +107,7 @@ export default function TermsPage() {
 
             {/* Section 6 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">6. Availability of the Services</h2>
+              <h2 className="text-card text-ink-primary mb-3">6. Availability of the Services</h2>
               <p>
                 The Services are provided as is and as available. We do not guarantee uninterrupted or error-free operation or continuous availability.
               </p>
@@ -119,7 +115,7 @@ export default function TermsPage() {
 
             {/* Section 7 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">7. Liability</h2>
+              <h2 className="text-card text-ink-primary mb-3">7. Liability</h2>
               <p>
                 To the maximum extent permitted by applicable law, we are not liable for indirect or consequential damages, including loss of data, revenue or profits.
               </p>
@@ -127,7 +123,7 @@ export default function TermsPage() {
 
             {/* Section 8 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">8. Billing and cancellation</h2>
+              <h2 className="text-card text-ink-primary mb-3">8. Billing and cancellation</h2>
               <p>
                 <strong>Pay Per Completion.</strong> Under this plan, you are charged for each successfully completed booking at the rate applicable to your account.
               </p>
@@ -166,7 +162,7 @@ export default function TermsPage() {
 
             {/* Section 9 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">9. Prepaid credits</h2>
+              <h2 className="text-card text-ink-primary mb-3">9. Prepaid credits</h2>
               <p>
                 Pay Per Completion operates through prepaid credits purchased in advance.
               </p>
@@ -198,7 +194,7 @@ export default function TermsPage() {
 
             {/* Section 10 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">10. Consumer withdrawal rights</h2>
+              <h2 className="text-card text-ink-primary mb-3">10. Consumer withdrawal rights</h2>
               <p>
                 If you are a consumer, you may benefit from a statutory right of withdrawal within 14 days of entering into a distance contract, in accordance with applicable French and European Union law.
               </p>
@@ -221,7 +217,7 @@ export default function TermsPage() {
 
             {/* Section 11 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">11. Governing law</h2>
+              <h2 className="text-card text-ink-primary mb-3">11. Governing law</h2>
               <p>
                 These Terms are governed by French law, without prejudice to any mandatory consumer protection
                 rights that may apply under the laws of your country of residence.
@@ -230,7 +226,7 @@ export default function TermsPage() {
 
             {/* Section 12 */}
             <div>
-              <h2 className="item-heading text-ink-primary mb-3">12. Contact</h2>
+              <h2 className="text-card text-ink-primary mb-3">12. Contact</h2>
               <p>
                 Questions:{' '}
                 <a href="mailto:legal@askmyenvoy.com" className="text-ink-primary underline underline-offset-2">
@@ -240,7 +236,7 @@ export default function TermsPage() {
             </div>
 
           </div>
-        </div>
+        </Container>
       </section>
     </div>
   );

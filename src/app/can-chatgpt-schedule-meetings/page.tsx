@@ -34,7 +34,7 @@ export default function CanChatgptScheduleMeetingsPage() {
       </p>
       <p>Ask My Envoy is the trusted coordination layer between your agent and your network.</p>
 
-      <h2 className="explanation-article-heading explanation-article-heading--first">
+      <h2 className="text-section text-section">
         Can ChatGPT schedule meetings?
       </h2>
       <p>
@@ -52,7 +52,7 @@ export default function CanChatgptScheduleMeetingsPage() {
         That still uses your own calendar, not the other person&apos;s.
       </p>
 
-      <h2 className="explanation-article-heading">Can Claude schedule meetings for me?</h2>
+      <h2 className="text-section">Can Claude schedule meetings for me?</h2>
       <p>It depends on which Anthropic page you read, and they do not fully agree.</p>
       <ul className="list-disc space-y-2 pl-5">
         <li>
@@ -74,7 +74,7 @@ export default function CanChatgptScheduleMeetingsPage() {
         each action needs your explicit approval by default, outside Auto mode.
       </p>
 
-      <h2 className="explanation-article-heading">
+      <h2 className="text-section">
         Can ChatGPT or Claude schedule meetings in Outlook?
       </h2>
       <p>
@@ -90,7 +90,7 @@ export default function CanChatgptScheduleMeetingsPage() {
         account does not include &quot;finding times when other people are free.&quot;
       </p>
 
-      <h2 className="explanation-article-heading">Where it stops: the other person</h2>
+      <h2 className="text-section">Where it stops: the other person</h2>
       <p>
         Scheduling with someone else has two parts: knowing when they are free, and getting their agreement to a time.
       </p>
@@ -109,7 +109,7 @@ export default function CanChatgptScheduleMeetingsPage() {
         them.
       </p>
 
-      <h2 className="explanation-article-heading">What scheduling with someone else actually needs</h2>
+      <h2 className="text-section">What scheduling with someone else actually needs</h2>
       <p>For your agent to arrange a meeting with another person, something on the other side has to:</p>
       <ol className="list-decimal space-y-2 pl-5">
         <li>know that person&apos;s availability, without handing their calendar to your agent;</li>
@@ -121,7 +121,7 @@ export default function CanChatgptScheduleMeetingsPage() {
         A calendar connector on your side gives you none of these for the other person. It gives you your own calendar.
       </p>
 
-      <h2 className="explanation-article-heading">How Ask My Envoy handles it</h2>
+      <h2 className="text-section">How Ask My Envoy handles it</h2>
       <p>
         Ask My Envoy is the trusted coordination layer between your agent and your network, and it is already live. You
         connect your own calendar, Google or Microsoft, to Ask My Envoy yourself, on Google&apos;s or Microsoft&apos;s

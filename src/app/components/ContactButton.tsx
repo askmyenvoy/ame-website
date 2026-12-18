@@ -30,10 +30,10 @@ export default function ContactButton({
 
   const sizeStyles =
     size === 'large'
-      ? 'px-8 py-4 button-text'
+      ? 'px-8 py-4 text-label'
       : size === 'small'
-        ? 'px-0 py-0 text-sm font-semibold'
-        : 'px-6 py-2 text-base font-semibold';
+        ? 'px-0 py-0 text-label font-semibold'
+        : 'px-6 py-2 text-body font-semibold';
 
   const baseStyles = 'inline-flex items-center justify-center rounded-md transition-all duration-300 hover:scale-105 hover:shadow-xl';
 

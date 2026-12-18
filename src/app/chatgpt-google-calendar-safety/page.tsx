@@ -40,7 +40,7 @@ export default function ChatgptGoogleCalendarSafetyPage() {
         when that is the better option.
       </p>
 
-      <h2 className="explanation-article-heading explanation-article-heading--first">
+      <h2 className="text-section text-section">
         What you are actually granting
       </h2>
       <p>
@@ -75,7 +75,7 @@ export default function ChatgptGoogleCalendarSafetyPage() {
         retrieved through connectors is stored with the chat it was used in.
       </p>
 
-      <h2 className="explanation-article-heading">
+      <h2 className="text-section">
         Is it safe to give Claude or ChatGPT access to your calendar?
       </h2>
       <p>The sign-in itself is not the risk. These are the things to weigh:</p>
@@ -103,7 +103,7 @@ export default function ChatgptGoogleCalendarSafetyPage() {
         None of these is a reason to panic. They are reasons to decide on purpose what each agent actually needs.
       </p>
 
-      <h2 className="explanation-article-heading">
+      <h2 className="text-section">
         Can I give ChatGPT access to my calendar if I use Outlook or Apple?
       </h2>
       <p>People ask the same question about Outlook and Apple calendars.</p>
@@ -120,7 +120,7 @@ export default function ChatgptGoogleCalendarSafetyPage() {
       </p>
       <p>Whichever calendar you use, the decision is the same.</p>
 
-      <h2 className="explanation-article-heading">How to decide</h2>
+      <h2 className="text-section">How to decide</h2>
       <p>Connecting your agent directly makes sense if:</p>
       <ul className="list-disc space-y-2 pl-5">
         <li>you mainly want to ask about your own schedule (&quot;what&apos;s on tomorrow&quot;, &quot;do I have conflicts next week&quot;);</li>
@@ -143,7 +143,7 @@ export default function ChatgptGoogleCalendarSafetyPage() {
         person is free, and it does not apply your rules about who can book you.
       </p>
 
-      <h2 className="explanation-article-heading">
+      <h2 className="text-section">
         The alternative: ask your agent to book through your Envoy
       </h2>
       <p>

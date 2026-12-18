@@ -39,7 +39,7 @@ export default function CopyConnectorButton({ value }: CopyConnectorButtonProps)
         <ClipboardDocumentIcon className="h-4 w-4" aria-hidden="true" />
       </button>
       {copied ? (
-        <span className="absolute -top-7 right-0 rounded bg-ink-primary px-2 py-1 text-xs font-medium text-copy-inverse">
+        <span className="absolute -top-7 right-0 rounded bg-ink-primary px-2 py-1 text-label font-medium text-copy-inverse">
           Copied
         </span>
       ) : null}

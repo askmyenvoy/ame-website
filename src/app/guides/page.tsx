@@ -1,11 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import Button from '../components/Button';
 import { referenceArticle as bookingLinksArticle } from '../booking-links-and-meeting-coordination/reference-article.config';
 import { referenceArticle as costArticle } from '../cost-of-meeting-coordination/reference-article.config';
-import { referenceArticle as costArticleFr } from '../fr/cout-coordination-reunions/reference-article.config';
-import { referenceArticle as meetingArticleFr } from '../fr/coordination-reunions/reference-article.config';
 import { referenceArticle as meetingArticle } from '../meeting-coordination/reference-article.config';
+import Container from '../components/Container';
 
 export const metadata: Metadata = {
   title: 'Guides',
@@ -102,73 +100,31 @@ const englishGuides = [
   },
 ];
 
-const frenchGuides = [
-  {
-    href: '/fr/coordination-reunions',
-    title: meetingArticleFr.headline,
-    summary:
-      'Organiser une réunion avec des clients ou partenaires demande encore des emails, des relances et des échanges de disponibilités.',
-  },
-  {
-    href: '/fr/cout-coordination-reunions',
-    title: costArticleFr.headline,
-    summary: firstSentence(costArticleFr.description),
-  },
-];
-
-function GuideList({
-  guides,
-}: {
-  guides: Array<{ href: string; title: string; summary: string }>;
-}) {
-  return (
-    <div className="w-full divide-y divide-line-default border-y border-line-default text-left">
-      {guides.map((guide) => (
-        <div key={guide.href} className="py-6">
-          <h2 className="item-heading">
-            <Link
-              href={guide.href}
-              className="block text-ink-primary hover:text-action-primary hover:underline"
-            >
-              {guide.title}
-            </Link>
-          </h2>
-          <p className="text-body mt-2 text-copy-primary">{guide.summary}</p>
-        </div>
-      ))}
-    </div>
-  );
-}
-
 export default function GuidesPage() {
   return (
     <div className="min-h-screen">
-      <section className="section-hero-compact bg-surface-base">
-        <div className="container-4xl">
-          <div className="mx-auto max-w-[640px] flow-md items-center">
-            <h1 className="hero-heading text-center text-ink-primary">Guides</h1>
-            <p className="text-center text-lead">
-              Plain answers about AI agents, calendars and coordinating meetings with other people.
-            </p>
+      <section className="section-y bg-white">
+        <Container>
+          <h1 className="page-title mb-10 text-center text-ink-primary">Learn</h1>
+          <div className="grid gap-6 md:grid-cols-2">
+            {englishGuides.slice(5, 7).map((guide) => (
+              <Link key={guide.href} href={guide.href} className="card-light block">
+                <h2 className="font-display text-card text-ink-primary">{guide.title}</h2>
+                <p className="mt-3 text-copy-primary">{guide.summary}</p>
+                <p className="mt-4 font-semibold text-action-primary">Read →</p>
+              </Link>
+            ))}
           </div>
-        </div>
-      </section>
-
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
-          <div className="mx-auto max-w-[640px]">
-            <GuideList guides={englishGuides} />
-
-            <h2 className="section-heading mt-14 text-ink-primary">En français</h2>
-            <div className="mt-7">
-              <GuideList guides={frenchGuides} />
-            </div>
-
-            <div className="mt-10">
-              <Button href="/connect">Connect your agent</Button>
-            </div>
+          <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {[...englishGuides.slice(0, 5), ...englishGuides.slice(7)].map((guide) => (
+              <Link key={guide.href} href={guide.href} className="card-light block">
+                <h2 className="font-display text-card text-ink-primary">{guide.title}</h2>
+                <p className="mt-3 text-copy-primary">{guide.summary}</p>
+                <p className="mt-4 font-semibold text-action-primary">Read →</p>
+              </Link>
+            ))}
           </div>
-        </div>
+        </Container>
       </section>
     </div>
   );

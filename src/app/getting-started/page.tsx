@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Container from '../components/Container';
 
 export const metadata: Metadata = {
   title: 'Get started with Ask My Envoy',
@@ -31,24 +32,10 @@ export const metadata: Metadata = {
 export default function GettingStartedPage() {
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
-      <section className="section-hero-compact bg-surface-base flex justify-center items-center">
-        <div className="container-4xl">
-          <div className="flow-md items-center">
-            <h1 className="hero-heading text-center text-ink-primary">
-              Getting started
-            </h1>
-
-            <p className="text-lead text-center text-copy-muted max-w-3xl">
-              Set up your account, connect your calendar, and get your Envoy ready to work.
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* Step 1 */}
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-white">
+        <Container width="read">
+          <h1 className="page-title mb-10 text-center text-ink-primary">Getting started</h1>
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="w-full rounded-2xl border border-line-default bg-surface-base p-2 shadow-sm">
@@ -65,7 +52,7 @@ export default function GettingStartedPage() {
 
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
-                <h2 className="section-subheading text-ink-primary">
+                <h2 className="text-card text-ink-primary">
                   1. Sign in to Ask My Envoy
                 </h2>
                 <p className="text-body text-copy-primary max-w-xl">
@@ -74,16 +61,16 @@ export default function GettingStartedPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Step 2 */}
-      <section className="section-standard bg-surface-base">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
-                <h2 className="section-subheading text-ink-primary">
+                <h2 className="text-card text-ink-primary">
                   2. Choose how you want to start
                 </h2>
                 <p className="text-body text-copy-primary max-w-xl">
@@ -104,12 +91,12 @@ export default function GettingStartedPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Step 3 */}
-      <section className="section-standard bg-surface-soft">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-white">
+        <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="w-full rounded-2xl border border-line-default bg-surface-base p-2 shadow-sm">
@@ -125,7 +112,7 @@ export default function GettingStartedPage() {
 
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
-                <h2 className="section-subheading text-ink-primary">
+                <h2 className="text-card text-ink-primary">
                   3. Connect your calendar
                 </h2>
                 <p className="text-body text-copy-primary max-w-xl">
@@ -134,21 +121,21 @@ export default function GettingStartedPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
 
       {/* Step 4 */}
-      <section className="section-standard bg-surface-base">
-        <div className="container-4xl">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
           <div className="split-layout">
             <div className="w-full lg:w-1/2">
               <div className="flow-sm">
-                <h2 className="section-subheading text-ink-primary">
+                <h2 className="text-card text-ink-primary">
                   4. Control who can coordinate with you
                 </h2>
                 <div className="text-body text-copy-primary max-w-xl stack-sm">
                   <p>
-                    Open the menu, then go to <strong>My Space -&gt; Trust Center</strong>.
+                    Open the menu, then go to <code className="rounded bg-surface-soft px-1.5 py-0.5 font-mono text-label text-ink-primary">My Space -&gt; Trust Center</code>.
                   </p>
                   <p>
                     By default, only invited contacts can access your availability. If someone wants their Envoy to coordinate meetings with you, they send you an access request and you decide whether to approve it.
@@ -169,7 +156,7 @@ export default function GettingStartedPage() {
               </div>
             </div>
           </div>
-        </div>
+        </Container>
       </section>
     </div>
   );

@@ -41,10 +41,10 @@ export default function AgentToAgentMeetingSchedulingPage() {
       </p>
       <p>Ask My Envoy is the trusted coordination layer between your agent and your network.</p>
 
-      <h2 className="explanation-article-heading explanation-article-heading--first">
+      <h2 className="text-section text-section">
         Why two agents shouldn&apos;t just trade calendars
       </h2>
-      <h3 className="explanation-article-subheading">Each agent sees one calendar</h3>
+      <h3 className="text-card">Each agent sees one calendar</h3>
       <p>
         A calendar connection works inside the visibility of the account it is connected to. OpenAI says ChatGPT
         &quot;can access only content available to the account you connect, after you authorize access.&quot; Anthropic
@@ -63,7 +63,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         account doesn&apos;t include … finding times when other people are free.&quot;
       </p>
 
-      <h3 className="explanation-article-subheading">Trading calendars is the wrong way</h3>
+      <h3 className="text-card">Trading calendars is the wrong way</h3>
       <p>
         The wrong way is for two agents to hand each other their calendars. Each person would be exposing far more than
         a time. Calendars hold attendee names, email addresses, locations and meeting links. For what a connection can
@@ -78,7 +78,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         <GuideLink href="/ai-agents-calendar-access">Do you have to give every AI agent your calendar?</GuideLink>
       </p>
 
-      <h3 className="explanation-article-subheading">Nobody&apos;s rules travel with the calendar</h3>
+      <h3 className="text-card">Nobody&apos;s rules travel with the calendar</h3>
       <p>
         Who is allowed to book a person is not part of a calendar grant. Even a connection that could read
         someone&apos;s calendar wouldn&apos;t know whether that person wants your agent to book them at all. The same
@@ -88,7 +88,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         </GuideLink>
       </p>
 
-      <h2 className="explanation-article-heading">What agents need to schedule with other people</h2>
+      <h2 className="text-section">What agents need to schedule with other people</h2>
       <p>For your agent to arrange a meeting with another person, something has to:</p>
       <ol className="list-decimal space-y-2 pl-5">
         <li>know that person&apos;s availability, without handing their calendar to your agent;</li>
@@ -101,7 +101,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         calendar.
       </p>
 
-      <h2 className="explanation-article-heading">How it works with Ask My Envoy today</h2>
+      <h2 className="text-section">How it works with Ask My Envoy today</h2>
       <p>
         Ask My Envoy is already live. Agents and people go through the same layer: you can use your Envoy directly in
         the Ask My Envoy app, or ask your own agent to use it for you. Here is the flow for your agent:
@@ -134,7 +134,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
       </ol>
       <p>Your agent doesn&apos;t need everyone&apos;s calendar. It needs your Envoy.</p>
 
-      <h3 className="explanation-article-subheading">What the other person controls</h3>
+      <h3 className="text-card">What the other person controls</h3>
       <ul className="list-disc space-y-2 pl-5">
         <li>
           <strong>Their Trust Center.</strong> Each person owns access in their Trust Center and decides whom to
@@ -154,7 +154,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         </li>
       </ul>
 
-      <h3 className="explanation-article-subheading">What it doesn&apos;t do</h3>
+      <h3 className="text-card">What it doesn&apos;t do</h3>
       <ul className="list-disc space-y-2 pl-5">
         <li>Your own calendar still has to be connected to Ask My Envoy.</li>
         <li>Your Envoy coordinates only with people who have established the trust connection.</li>
@@ -166,13 +166,13 @@ export default function AgentToAgentMeetingSchedulingPage() {
         <GuideLink href="/how-it-works">how it works</GuideLink>. Same Envoy, same rules.
       </p>
 
-      <h2 className="explanation-article-heading">The other way round</h2>
+      <h2 className="text-section">The other way round</h2>
       <p>
         Share your public Envoy card by link, QR code or handle. Someone else&apos;s agent can read it and book a
         meeting with you through your Envoy, under your rules. They don&apos;t need an Envoy of their own.
       </p>
 
-      <h2 className="explanation-article-heading">How to decide</h2>
+      <h2 className="text-section">How to decide</h2>
       <p>
         <strong>Connecting directly is fine</strong> if you only ask your agent about your own schedule.
       </p>
@@ -182,8 +182,8 @@ export default function AgentToAgentMeetingSchedulingPage() {
         once to Ask My Envoy and let your agent ask your Envoy.
       </p>
 
-      <h2 className="explanation-article-heading">Questions people ask</h2>
-      <h3 className="explanation-article-subheading">
+      <h2 className="text-section">Questions people ask</h2>
+      <h3 className="text-card">
         Can my AI agent book a meeting with someone who uses a different agent?
       </h3>
       <p>
@@ -191,13 +191,13 @@ export default function AgentToAgentMeetingSchedulingPage() {
         network who have established the trust connection. The other person decides in their Trust Center whom to
         approve, and they don&apos;t need an Envoy of their own.
       </p>
-      <h3 className="explanation-article-subheading">Does my agent see the other person&apos;s calendar?</h3>
+      <h3 className="text-card">Does my agent see the other person&apos;s calendar?</h3>
       <p>
         No. Someone else&apos;s Envoy only sees whether you are free or busy for the requested period. It can&apos;t
         read meeting titles, participants, descriptions or locations. Your own Envoy sees the full details of your own
         calendar, so it can manage your meetings for you.
       </p>
-      <h3 className="explanation-article-subheading">Can an AI agent book a meeting without asking me?</h3>
+      <h3 className="text-card">Can an AI agent book a meeting without asking me?</h3>
       <p>
         Not through Ask My Envoy. Your agent asks who the meeting is with, how long it should be and which day or part
         of the day. Your Envoy offers slots, you choose one, and you confirm the slot and the title. Nothing is booked
