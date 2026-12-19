@@ -4,17 +4,18 @@ import LoginButton from '../components/LoginButton';
 import ContactButton from '../components/ContactButton';
 import Container from '../components/Container';
 
+const description =
+  'Connect your calendar for free, or get your Envoy and pay per booking. Your first 5 bookings are free, no credit card required.';
+
 export const metadata: Metadata = {
   title: 'Pricing',
-  description:
-    'Connect your calendar for free, or get your own Envoy and pay per booking or monthly. Your first 5 bookings are free, no credit card required.',
+  description,
   alternates: {
     canonical: 'https://askmyenvoy.com/pricing',
   },
   openGraph: {
     title: 'Pricing | Ask My Envoy',
-    description:
-      'Connect your calendar for free, or get your own Envoy and pay per booking or monthly. Your first 5 bookings are free, no credit card required.',
+    description,
     url: 'https://askmyenvoy.com/pricing',
     type: 'website',
     siteName: 'Ask My Envoy',
@@ -27,6 +28,12 @@ export const metadata: Metadata = {
         alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy.",
       },
     ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Pricing | Ask My Envoy',
+    description,
+    images: ['/og-card.png'],
   },
   robots: 'index, follow',
 };
@@ -41,7 +48,7 @@ export default function PricingPage() {
           <div className="grid-three items-stretch pt-3">
             <div className="bg-surface-base rounded-2xl p-8 md:p-10 flex flex-col h-full border border-line-default shadow-sm">
               <h2 className="text-card text-ink-primary mb-6">
-                Share my calendar
+                Connect your calendar
               </h2>
 
               <div className="mb-2">
@@ -49,11 +56,11 @@ export default function PricingPage() {
               </div>
 
               <p className="text-body text-copy-muted mb-6">
-                Let others coordinate meetings with you.
+                Let approved Envoys book meetings with you.
               </p>
 
               <p className="text-body text-copy-primary mb-8">
-                Connect your calendar so other people&apos;s Envoys can coordinate meetings with you.
+                Connect your calendar once. Your Trust Center decides who can book with you.
               </p>
 
               <h3 className="text-label font-semibold text-ink-primary mb-4 uppercase ">
@@ -64,7 +71,7 @@ export default function PricingPage() {
                 <li className="row-start-tight">
                   <CheckIcon className="w-5 h-5 text-ink-primary flex-shrink-0 mt-0.5" />
                   <span className="text-body text-copy-primary">
-                    Control who can access your calendar availability through your Trust Center.
+                    Your Trust Center controls who can book with you.
                   </span>
                 </li>
               </ul>
@@ -99,7 +106,7 @@ export default function PricingPage() {
               </p>
 
               <p className="text-body text-copy-primary mb-8">
-                Get your own Envoy to coordinate meetings on your behalf. Pay only for completed bookings.
+                Get your Envoy. Your agent asks it to book meetings, under your rules. You pay only for completed bookings.
               </p>
 
               <h3 className="text-label font-semibold text-ink-primary mb-4 uppercase ">
@@ -109,20 +116,20 @@ export default function PricingPage() {
               <ul className="stack-xs">
                 <li className="row-start-tight">
                   <CheckIcon className="w-5 h-5 text-ink-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-body text-copy-primary">Schedule, reschedule and cancel meetings</span>
+                  <span className="text-body text-copy-primary">Book, reschedule and cancel meetings</span>
                 </li>
                 <li className="row-start-tight">
                   <CheckIcon className="w-5 h-5 text-ink-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-body text-copy-primary">Coordinate across Google Calendar and Microsoft Outlook</span>
+                  <span className="text-body text-copy-primary">Google Calendar and Microsoft Outlook</span>
                 </li>
                 <li className="row-start-tight">
                   <CheckIcon className="w-5 h-5 text-ink-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-body text-copy-primary">Coordinate across organizations and time zones</span>
+                  <span className="text-body text-copy-primary">Across organizations and time zones</span>
                 </li>
                 <li className="row-start-tight">
                   <CheckIcon className="w-5 h-5 text-ink-primary flex-shrink-0 mt-0.5" />
                   <span className="text-body text-copy-primary">
-                    Control who can access your calendar availability through your Trust Center
+                    Your Trust Center decides who can book with you
                   </span>
                 </li>
               </ul>
@@ -137,21 +144,21 @@ export default function PricingPage() {
 
             <div className="bg-surface-base rounded-2xl p-8 md:p-10 flex flex-col h-full border border-line-default shadow-sm">
               <h2 className="text-card text-ink-primary mb-6">
-                Unlimited bookings
+                For builders
               </h2>
 
               <div className="mb-2">
                 <span className="text-section text-page font-semibold text-ink-primary ">
-                  €29 / month
+                  Contact us
                 </span>
               </div>
 
               <p className="text-body text-copy-muted mb-6">
-                Unlimited bookings. Cancel anytime.
+                Priced case by case, based on the meetings your platform brings.
               </p>
 
               <p className="text-body text-copy-primary mb-8">
-                Get your own Envoy to coordinate as many meetings as you need for a fixed monthly price.
+                Your platform brings people together. One Envoy books the meeting after they agree to meet, and your users connect their calendar once.
               </p>
 
               <h3 className="text-label font-semibold text-ink-primary mb-4 uppercase ">
@@ -161,28 +168,22 @@ export default function PricingPage() {
               <ul className="stack-xs">
                 <li className="row-start-tight">
                   <CheckIcon className="w-5 h-5 text-ink-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-body text-copy-primary">Schedule, reschedule and cancel meetings</span>
+                  <span className="text-body text-copy-primary">One connection for your users</span>
                 </li>
                 <li className="row-start-tight">
                   <CheckIcon className="w-5 h-5 text-ink-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-body text-copy-primary">Coordinate across Google Calendar and Microsoft Outlook</span>
+                  <span className="text-body text-copy-primary">Your platform stays on its core feature</span>
                 </li>
                 <li className="row-start-tight">
                   <CheckIcon className="w-5 h-5 text-ink-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-body text-copy-primary">Coordinate across organizations and time zones</span>
-                </li>
-                <li className="row-start-tight">
-                  <CheckIcon className="w-5 h-5 text-ink-primary flex-shrink-0 mt-0.5" />
-                  <span className="text-body text-copy-primary">
-                    Control who can access your calendar availability through your Trust Center
-                  </span>
+                  <span className="text-body text-copy-primary">Terms agreed with you</span>
                 </li>
               </ul>
 
               <div className="mt-auto pt-10 flow-xs items-center">
-                <LoginButton size="large" className="px-10">
-                  Get my Envoy
-                </LoginButton>
+                <ContactButton size="large" className="px-10">
+                  Get in touch
+                </ContactButton>
               </div>
             </div>
           </div>
@@ -211,7 +212,7 @@ export default function PricingPage() {
                 What happens after my 5 free bookings?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                After your first 5 free bookings, you can continue with Pay per booking or choose a monthly subscription. With Pay per booking, simply add credit to your account, starting at €5. Each completed booking is deducted from your balance. You can top up your credit whenever you need.
+                You continue with Pay per booking. Add credit to your account, starting at €5. Each completed booking is deducted from your balance. You can top up whenever you need.
               </p>
             </div>
 
@@ -220,16 +221,16 @@ export default function PricingPage() {
                 How does Pay per booking work?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                With Pay per booking, you pay €0.50 each time your Envoy successfully completes a booking. No subscription required, and no charge for unsuccessful attempts.
+                You pay €0.50 each time your Envoy completes a booking. No subscription is required, and unsuccessful attempts are not charged.
               </p>
             </div>
 
             <div className="py-6">
               <h3 className="text-card text-ink-primary">
-                What&apos;s the difference between Pay per booking and a subscription?
+                Can I get unlimited bookings?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                Pay per booking charges you for each completed booking, while a subscription gives you unlimited bookings for €29/month.
+                Yes, as an upgrade. Once you have an Envoy on Pay per booking, you can move to unlimited bookings for €29 a month. You can cancel anytime.
               </p>
             </div>
 
@@ -238,7 +239,7 @@ export default function PricingPage() {
                 Can I cancel anytime?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                Yes. There is no long-term commitment. If you cancel your subscription, it remains active until the end of your current billing period. With Pay per booking, there is no subscription to cancel.
+                Yes. There is no long-term commitment. If you cancel the unlimited upgrade, it stays active until the end of your current billing period. With Pay per booking, there is no subscription to cancel.
               </p>
             </div>
 
@@ -247,7 +248,7 @@ export default function PricingPage() {
                 What if I only want to connect my calendar?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                You can connect your calendar for free so approved Envoys can take your availability into account when coordinating with you. You don&apos;t need a subscription or an Envoy of your own.
+                You can connect your calendar for free so approved Envoys can book meetings with you. You do not need an Envoy of your own.
               </p>
             </div>
 
@@ -256,25 +257,25 @@ export default function PricingPage() {
                 Who can see what&apos;s in my calendar once I connect it?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                Connecting your calendar does not make its contents visible to other people. Approved Envoys only get the information they need to coordinate with you, such as whether you are available at a given time. You control who can coordinate with you through your Trust Center.
+                Connecting your calendar does not make its contents visible to other people. Approved Envoys only get the information they need to book with you, such as whether you are available at a given time. You control who can book with you through your Trust Center.
               </p>
             </div>
 
             <div className="py-6">
               <h3 className="text-card text-ink-primary">
-                Do people I schedule with need their own Envoy?
+                Do people I book with need their own Envoy?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                No. They can connect their calendar to Ask My Envoy for free, without having an Envoy of their own. This lets approved Envoys take their availability into account when coordinating meetings with them.
+                No. They can connect their calendar for free, without an Envoy of their own. Approved Envoys can then book meetings with them.
               </p>
             </div>
 
             <div className="py-6">
               <h3 className="text-card text-ink-primary">
-                How does my Envoy get access to someone else&apos;s availability?
+                How does my Envoy book with someone else?
               </h3>
               <p className="text-body mt-2 text-copy-primary">
-                You can invite people you work with through the Trust Center. They connect their calendar and explicitly choose to share their availability with your Envoy. They don&apos;t need an Envoy of their own, and your Envoy only gets the access they approve.
+                You can invite people you work with through the Trust Center. They connect their calendar and choose to share their availability with your Envoy. They do not need an Envoy of their own, and your Envoy only gets the access they approve.
               </p>
             </div>
 
@@ -293,6 +294,15 @@ export default function PricingPage() {
               </h3>
               <p className="text-body mt-2 text-copy-primary">
                 Ask My Envoy works across Google Calendar and Microsoft Outlook.
+              </p>
+            </div>
+
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">
+                How is pricing for builders set?
+              </h3>
+              <p className="text-body mt-2 text-copy-primary">
+                Case by case, based on the meetings your platform brings. Get in touch and tell us how your platform brings people together.
               </p>
             </div>
           </div>
