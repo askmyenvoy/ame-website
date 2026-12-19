@@ -153,7 +153,7 @@ export default function Home() {
               It isn&apos;t a plain endpoint. It&apos;s an AI agent with its own MCP servers that understands the request, checks who&apos;s asking, and books only what your rules allow. Neither calendar is ever shared.
             </p>
             <p className="mt-6">
-              <Link href="/developer" className="font-semibold text-accent-lavender hover:underline focus-ring">
+              <Link href="/builders" className="font-semibold text-accent-lavender hover:underline focus-ring">
                 For developers →
               </Link>
             </p>
@@ -285,7 +285,7 @@ export default function Home() {
               <h3 className="text-card text-white">Their agent → your Envoy</h3>
               <p className="mt-3 text-on-dark-muted">Through your published Envoy card. Your trust layer checks who&apos;s asking.</p>
               <p className="mt-4">
-                <Link href="/developer" className="font-semibold text-accent-lavender hover:underline">Details on Developers →</Link>
+                <Link href="/builders" className="font-semibold text-accent-lavender hover:underline">Details on Developers →</Link>
               </p>
             </article>
           </div>
@@ -295,7 +295,7 @@ export default function Home() {
               If your product knows when two people agreed to meet, hand it to each person&apos;s Envoy.{' '}
               <span className="font-semibold">One generic handoff.</span>
             </p>
-            <Link href="/developer" className="shrink-0 font-semibold text-accent-lavender hover:underline">For developers →</Link>
+            <Link href="/builders" className="shrink-0 font-semibold text-accent-lavender hover:underline">For developers →</Link>
           </div>
         </Container>
       </section>

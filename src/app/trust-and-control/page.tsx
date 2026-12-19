@@ -98,7 +98,7 @@ export default function TrustAndControlPage() {
         </Container>
       </section>
 
-      <NextCard href="/developer" title="Developers" line="Two MCP servers." />
+      <NextCard href="/builders" title="Developers" line="Two MCP servers." />
       <ClosingCta />
     </div>
   );

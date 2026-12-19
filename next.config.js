@@ -22,6 +22,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/developer',
+        destination: '/builders',
+        permanent: true,
+      },
+      {
         source: '/booking-links-vs-meeting-coordination',
         destination: '/booking-links-and-meeting-coordination',
         permanent: true,

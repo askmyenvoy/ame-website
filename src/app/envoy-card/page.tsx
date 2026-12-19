@@ -137,7 +137,7 @@ export default function EnvoyCardPage() {
               <p className="mt-2">
                 <Link href="/how-can-an-ai-agent-book-a-meeting-with-you" className="text-action-primary hover:underline">How can someone&apos;s AI agent book a meeting with you?</Link>
                 {' · '}
-                <Link href="/developer" className="text-action-primary hover:underline">For developers</Link>
+                <Link href="/builders" className="text-action-primary hover:underline">For developers</Link>
               </p>
             </div>
           </div>

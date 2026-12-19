@@ -29,8 +29,8 @@ export const explanationPages = {
   },
   developer: {
     en: {
-      path: '/developer',
-      url: `${BASE_URL}/developer`,
+      path: '/builders',
+      url: `${BASE_URL}/builders`,
     },
   },
 } as const;

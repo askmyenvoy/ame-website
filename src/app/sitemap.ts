@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { referenceArticleSitemapEntries } from '@/lib/reference-article';
 import { isSearchIndexingDisabled } from '@/lib/search-indexing';
 import { referenceArticle as bookingLinksAndMeetingCoordinationArticle } from './booking-links-and-meeting-coordination/reference-article.config';
-import { referenceArticle as developerArticle } from './developer/reference-article.config';
+import { referenceArticle as developerArticle } from './builders/reference-article.config';
 import { referenceArticle as costOfMeetingCoordinationArticle } from './cost-of-meeting-coordination/reference-article.config';
 import { referenceArticle as meetingCoordinationArticle } from './meeting-coordination/reference-article.config';
 const BASE_URL = 'https://askmyenvoy.com';

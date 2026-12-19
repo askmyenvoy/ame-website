@@ -161,13 +161,13 @@ ame-website/
 | `/getting-started` | Onboarding content |
 | `/about` | Company / organization |
 | `/trust-and-control` | Privacy and control narrative |
-| `/developer` | Agents, MCP, interoperability |
+| `/builders` | For builders |
 | `/meeting-coordination`, `/booking-links-and-meeting-coordination`, `/cost-of-meeting-coordination` | Reference / SEO articles |
 | `/milestones` | Product milestones |
 | `/privacy`, `/terms` | Legal |
 | `/coming-soon` | Coming-soon landing (when used) |
 
-Permanent redirects (see `next.config.js`) include `/product` → `/how-it-works`.
+Permanent redirects (see `next.config.js`) include `/product` → `/how-it-works` and `/developer` → `/builders`.
 
 ## Brand colors
 
