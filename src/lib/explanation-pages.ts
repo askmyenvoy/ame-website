@@ -3,8 +3,8 @@ const BASE_URL = 'https://askmyenvoy.com';
 export const explanationPages = {
   meetingCoordination: {
     en: {
-      path: '/meeting-coordination',
-      url: `${BASE_URL}/meeting-coordination`,
+      path: '/articles/meeting-coordination',
+      url: `${BASE_URL}/articles/meeting-coordination`,
     },
     fr: {
       path: '/fr/coordination-reunions',
@@ -13,8 +13,8 @@ export const explanationPages = {
   },
   costOfMeetingCoordination: {
     en: {
-      path: '/cost-of-meeting-coordination',
-      url: `${BASE_URL}/cost-of-meeting-coordination`,
+      path: '/articles/cost-of-meeting-coordination',
+      url: `${BASE_URL}/articles/cost-of-meeting-coordination`,
     },
     fr: {
       path: '/fr/cout-coordination-reunions',
@@ -23,8 +23,8 @@ export const explanationPages = {
   },
   bookingLinksAndMeetingCoordination: {
     en: {
-      path: '/booking-links-and-meeting-coordination',
-      url: `${BASE_URL}/booking-links-and-meeting-coordination`,
+      path: '/articles/booking-links-and-meeting-coordination',
+      url: `${BASE_URL}/articles/booking-links-and-meeting-coordination`,
     },
   },
   developer: {

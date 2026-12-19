@@ -5,14 +5,14 @@ import {
   GuideSources,
   buildGuideArticleMetadata,
   type GuideArticleConfig,
-} from '../components/GuideArticle';
+} from '../../components/GuideArticle';
 
 const article = {
   headline: 'Is it safe to connect ChatGPT to Google Calendar?',
   seoTitle: 'Is ChatGPT safe with Google Calendar? | Ask My Envoy',
   description:
     'Connecting ChatGPT to Google Calendar is mostly safe if you know what you grant. What it can read, what write access risks, and when to skip it.',
-  canonical: 'https://askmyenvoy.com/chatgpt-google-calendar-safety',
+  canonical: 'https://askmyenvoy.com/articles/chatgpt-google-calendar-safety',
   datePublished: '2026-12-06',
   dateModified: '2026-12-06',
   authorName: 'Eric Chevallet',
@@ -94,7 +94,7 @@ export default function ChatgptGoogleCalendarSafetyPage() {
           instructions,&quot; and Google advises you to review every action an AI application takes for you.
         </li>
         <li>
-          <GuideLink href="/ai-agents-calendar-access">Every agent is another grant</GuideLink>. One connection is
+          <GuideLink href="/articles/ai-agents-calendar-access">Every agent is another grant</GuideLink>. One connection is
           easy to keep track of. A chat agent, a coding agent, a browser agent and a team bot each holding their own
           calendar access is harder to keep track of.
         </li>
@@ -131,7 +131,7 @@ export default function ChatgptGoogleCalendarSafetyPage() {
       <ul className="list-disc space-y-2 pl-5">
         <li>
           what you really want is for your agent to{' '}
-          <GuideLink href="/can-chatgpt-schedule-meetings">set up meetings with other people</GuideLink>, especially
+          <GuideLink href="/articles/can-chatgpt-schedule-meetings">set up meetings with other people</GuideLink>, especially
           outside your organization;
         </li>
         <li>you use, or expect to use, several agents, each of which would want its own access;</li>
@@ -175,15 +175,15 @@ export default function ChatgptGoogleCalendarSafetyPage() {
       <p>You can also use your Envoy directly in the Ask My Envoy app. Same Envoy, same rules.</p>
       <p>
         Related:{' '}
-        <GuideLink href="/ai-agents-calendar-access">
+        <GuideLink href="/articles/ai-agents-calendar-access">
           Do you have to give every AI agent your calendar?
         </GuideLink>
         {' · '}
-        <GuideLink href="/can-chatgpt-schedule-meetings">
+        <GuideLink href="/articles/can-chatgpt-schedule-meetings">
           Can ChatGPT schedule meetings with other people?
         </GuideLink>
         {' · '}
-        <GuideLink href="/google-calendar-mcp-for-scheduling">
+        <GuideLink href="/articles/google-calendar-mcp-for-scheduling">
           Google Calendar MCP for scheduling: what it does and what it doesn&apos;t
         </GuideLink>
       </p>

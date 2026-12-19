@@ -135,7 +135,7 @@ export default function EnvoyCardPage() {
             <div className="py-4 text-copy-primary">
               <p className="font-semibold text-ink-primary">Where can I read more?</p>
               <p className="mt-2">
-                <Link href="/how-can-an-ai-agent-book-a-meeting-with-you" className="text-action-primary hover:underline">How can someone&apos;s AI agent book a meeting with you?</Link>
+                <Link href="/articles/how-can-an-ai-agent-book-a-meeting-with-you" className="text-action-primary hover:underline">How can someone&apos;s AI agent book a meeting with you?</Link>
                 {' · '}
                 <Link href="/builders" className="text-action-primary hover:underline">For developers</Link>
               </p>

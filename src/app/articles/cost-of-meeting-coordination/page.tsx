@@ -1,8 +1,8 @@
-import ExplanationPageHero from '../components/ExplanationPageHero';
-import ArticleProductCard from '../components/layer/ArticleProductCard';
+import ExplanationPageHero from '../../components/ExplanationPageHero';
+import ArticleProductCard from '../../components/layer/ArticleProductCard';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
-import Container from '../components/Container';
+import Container from '../../components/Container';
 
 export const metadata = buildReferenceArticleMetadata(referenceArticle);
 

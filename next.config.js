@@ -27,8 +27,63 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/guides',
+        destination: '/articles',
+        permanent: true,
+      },
+      {
+        source: '/ai-agents-calendar-access',
+        destination: '/articles/ai-agents-calendar-access',
+        permanent: true,
+      },
+      {
+        source: '/can-chatgpt-schedule-meetings',
+        destination: '/articles/can-chatgpt-schedule-meetings',
+        permanent: true,
+      },
+      {
+        source: '/chatgpt-google-calendar-safety',
+        destination: '/articles/chatgpt-google-calendar-safety',
+        permanent: true,
+      },
+      {
+        source: '/google-calendar-mcp-for-scheduling',
+        destination: '/articles/google-calendar-mcp-for-scheduling',
+        permanent: true,
+      },
+      {
+        source: '/can-claude-send-calendar-invites',
+        destination: '/articles/can-claude-send-calendar-invites',
+        permanent: true,
+      },
+      {
+        source: '/agent-to-agent-meeting-scheduling',
+        destination: '/articles/agent-to-agent-meeting-scheduling',
+        permanent: true,
+      },
+      {
+        source: '/how-can-an-ai-agent-book-a-meeting-with-you',
+        destination: '/articles/how-can-an-ai-agent-book-a-meeting-with-you',
+        permanent: true,
+      },
+      {
+        source: '/meeting-coordination',
+        destination: '/articles/meeting-coordination',
+        permanent: true,
+      },
+      {
+        source: '/cost-of-meeting-coordination',
+        destination: '/articles/cost-of-meeting-coordination',
+        permanent: true,
+      },
+      {
+        source: '/booking-links-and-meeting-coordination',
+        destination: '/articles/booking-links-and-meeting-coordination',
+        permanent: true,
+      },
+      {
         source: '/booking-links-vs-meeting-coordination',
-        destination: '/booking-links-and-meeting-coordination',
+        destination: '/articles/booking-links-and-meeting-coordination',
         permanent: true,
       },
     ];

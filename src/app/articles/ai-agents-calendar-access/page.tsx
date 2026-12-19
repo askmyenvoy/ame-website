@@ -5,14 +5,14 @@ import {
   GuideSources,
   buildGuideArticleMetadata,
   type GuideArticleConfig,
-} from '../components/GuideArticle';
+} from '../../components/GuideArticle';
 
 const article = {
   headline: 'Do you have to give every AI agent your calendar?',
   seoTitle: 'AI agents and calendar access: give it once | Ask My Envoy',
   description:
     "You don't have to give every AI agent your calendar. Connect it once to a trusted layer, and let your agents ask your Envoy. Here's how it works.",
-  canonical: 'https://askmyenvoy.com/ai-agents-calendar-access',
+  canonical: 'https://askmyenvoy.com/articles/ai-agents-calendar-access',
   datePublished: '2026-12-06',
   dateModified: '2026-12-06',
   authorName: 'Eric Chevallet',
@@ -36,15 +36,15 @@ export default function AiAgentsCalendarAccessPage() {
       </p>
       <p>
         Related:{' '}
-        <GuideLink href="/chatgpt-google-calendar-safety">
+        <GuideLink href="/articles/chatgpt-google-calendar-safety">
           Is it safe to connect ChatGPT to Google Calendar?
         </GuideLink>
         {' · '}
-        <GuideLink href="/can-chatgpt-schedule-meetings">
+        <GuideLink href="/articles/can-chatgpt-schedule-meetings">
           Can ChatGPT schedule meetings with other people?
         </GuideLink>
         {' · '}
-        <GuideLink href="/google-calendar-mcp-for-scheduling">
+        <GuideLink href="/articles/google-calendar-mcp-for-scheduling">
           Google Calendar MCP for scheduling: what it does and what it doesn&apos;t
         </GuideLink>
       </p>
@@ -66,7 +66,7 @@ export default function AiAgentsCalendarAccessPage() {
       </h2>
       <p>
         Yes to both, and each product&apos;s own docs cover how. Before you do, read what the connection grants:{' '}
-        <GuideLink href="/chatgpt-google-calendar-safety">
+        <GuideLink href="/articles/chatgpt-google-calendar-safety">
           Is it safe to connect ChatGPT to Google Calendar?
         </GuideLink>
       </p>

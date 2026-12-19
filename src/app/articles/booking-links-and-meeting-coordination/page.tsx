@@ -1,9 +1,9 @@
 import Link from 'next/link';
-import ArticleProductCard from '../components/layer/ArticleProductCard';
-import ExplanationPageHero from '../components/ExplanationPageHero';
+import ArticleProductCard from '../../components/layer/ArticleProductCard';
+import ExplanationPageHero from '../../components/ExplanationPageHero';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
-import Container from '../components/Container';
+import Container from '../../components/Container';
 
 export const metadata = buildReferenceArticleMetadata(referenceArticle);
 
@@ -43,7 +43,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
             <p>
               These approaches solve real problems, and modern scheduling products increasingly
               combine several of them. But they do not approach the problem in the same way as{' '}
-              <Link href="/meeting-coordination" className="text-action-primary hover:underline">
+              <Link href="/articles/meeting-coordination" className="text-action-primary hover:underline">
                 meeting coordination
               </Link>
               . The distinction is not simply self-service versus delegation. It is{' '}
@@ -167,7 +167,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
               This is where an AI agent changes the model. For what ChatGPT can do with someone
               else&apos;s time, see{' '}
               <Link
-                href="/can-chatgpt-schedule-meetings"
+                href="/articles/can-chatgpt-schedule-meetings"
                 className="text-action-primary hover:underline"
               >
                 Can ChatGPT schedule meetings with other people?

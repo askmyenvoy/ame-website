@@ -50,21 +50,7 @@ export default function Header() {
   const productRef = useRef<HTMLDivElement>(null);
   const mobileRef = useRef<HTMLDivElement>(null);
   const productActive = productPaths.includes(pathname as (typeof productPaths)[number]);
-  const guidesActive =
-    pathname === '/guides' ||
-    pathname.startsWith('/fr/') ||
-    [
-      '/ai-agents-calendar-access',
-      '/can-chatgpt-schedule-meetings',
-      '/chatgpt-google-calendar-safety',
-      '/google-calendar-mcp-for-scheduling',
-      '/can-claude-send-calendar-invites',
-      '/agent-to-agent-meeting-scheduling',
-      '/how-can-an-ai-agent-book-a-meeting-with-you',
-      '/meeting-coordination',
-      '/cost-of-meeting-coordination',
-      '/booking-links-and-meeting-coordination',
-    ].includes(pathname);
+  const articlesActive = pathname === '/articles' || pathname.startsWith('/articles/');
 
   useEffect(() => {
     setProductOpen(false);
@@ -194,11 +180,11 @@ export default function Header() {
           <Link href="/builders" className={desktopLink(pathname === '/builders')}>
             Builders
           </Link>
-          <Link href="/guides" className={desktopLink(guidesActive)}>
-            Learn
-          </Link>
           <Link href="/pricing" className={desktopLink(pathname === '/pricing')}>
             Pricing
+          </Link>
+          <Link href="/articles" className={desktopLink(articlesActive)}>
+            Articles
           </Link>
         </nav>
 
@@ -236,8 +222,8 @@ export default function Header() {
           </div>
           <div className="mt-4 space-y-1 border-t border-white/10 pt-4">
             <Link href="/builders" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Builders</Link>
-            <Link href="/guides" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Learn</Link>
             <Link href="/pricing" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Pricing</Link>
+            <Link href="/articles" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Articles</Link>
             <LoginButton variant="text" className="!px-0 !py-3 !text-body !text-on-dark-muted" onClick={() => setMobileOpen(false)}>
               Sign in
             </LoginButton>

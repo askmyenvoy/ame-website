@@ -4,14 +4,14 @@ import {
   GuideLink,
   buildGuideArticleMetadata,
   type GuideArticleConfig,
-} from '../components/GuideArticle';
+} from '../../components/GuideArticle';
 
 const article = {
   headline: "How can someone's AI agent book a meeting with you?",
   seoTitle: "How Someone's AI Agent Can Book a Meeting With You",
   description:
     "Share your public Envoy card. Other people's agents can book a meeting with you through it, under your rules, without seeing your calendar.",
-  canonical: 'https://askmyenvoy.com/how-can-an-ai-agent-book-a-meeting-with-you',
+  canonical: 'https://askmyenvoy.com/articles/how-can-an-ai-agent-book-a-meeting-with-you',
   datePublished: '2026-12-16',
   dateModified: '2026-12-16',
   authorName: 'Eric Chevallet',
@@ -132,11 +132,11 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         The two directions meet at the Envoy. When your agent wants to meet someone, it asks your Envoy. When someone
         else&apos;s agent wants to meet you, it books a meeting with you through your Envoy card. For how agents can
         agree a time with each other, see{' '}
-        <GuideLink href="/agent-to-agent-meeting-scheduling">
+        <GuideLink href="/articles/agent-to-agent-meeting-scheduling">
           Can AI agents schedule meetings with each other?
         </GuideLink>
         . For the wider workflow from &ldquo;let&apos;s meet&rdquo; to a confirmed meeting, see{' '}
-        <GuideLink href="/meeting-coordination">Meeting coordination vs meeting scheduling</GuideLink>.
+        <GuideLink href="/articles/meeting-coordination">Meeting coordination vs meeting scheduling</GuideLink>.
       </p>
 
       <h2 className="text-section">Questions people ask</h2>
@@ -159,13 +159,13 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
       </p>
       <p>
         Related:{' '}
-        <GuideLink href="/agent-to-agent-meeting-scheduling">
+        <GuideLink href="/articles/agent-to-agent-meeting-scheduling">
           Can AI agents schedule meetings with each other?
         </GuideLink>
         {' · '}
-        <GuideLink href="/meeting-coordination">Meeting coordination vs meeting scheduling</GuideLink>
+        <GuideLink href="/articles/meeting-coordination">Meeting coordination vs meeting scheduling</GuideLink>
         {' · '}
-        <GuideLink href="/ai-agents-calendar-access">
+        <GuideLink href="/articles/ai-agents-calendar-access">
           Do you have to give every AI agent your calendar?
         </GuideLink>
       </p>

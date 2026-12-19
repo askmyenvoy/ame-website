@@ -16,7 +16,7 @@ export default function NotFound() {
         <p className="mt-4 text-copy-primary">The page you&apos;re looking for doesn&apos;t exist or has been moved.</p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link href="/" className="btn-primary text-label">Back to home</Link>
-          <Link href="/guides" className="btn-secondary-light text-label">Browse guides</Link>
+          <Link href="/articles" className="btn-secondary-light text-label">Browse articles</Link>
         </div>
       </Container>
     </div>

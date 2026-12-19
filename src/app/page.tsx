@@ -302,13 +302,13 @@ export default function Home() {
 
       <section className="section-y bg-white">
         <Container>
-          <p className="eyebrow text-action-primary">Learn</p>
+          <p className="eyebrow text-action-primary">Articles</p>
           <h2 className="text-section mt-3 text-ink-primary">Plain answers on agents and calendars.</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {[
-              ['/agent-to-agent-meeting-scheduling', 'Can AI agents schedule meetings with each other?', 'Yes, if they trade calendars. The better way is an Envoy between the two calendars.'],
-              ['/how-can-an-ai-agent-book-a-meeting-with-you', "How can someone's AI agent book a meeting with you?", "How someone else's agent can book a meeting with you through your public Envoy card, under your rules and without seeing your calendar."],
-              ['/ai-agents-calendar-access', 'Do you have to give every AI agent your calendar?', 'Why you can connect your calendar once and let your agent ask your Envoy.'],
+              ['/articles/agent-to-agent-meeting-scheduling', 'Can AI agents schedule meetings with each other?', 'Yes, if they trade calendars. The better way is an Envoy between the two calendars.'],
+              ['/articles/how-can-an-ai-agent-book-a-meeting-with-you', "How can someone's AI agent book a meeting with you?", "How someone else's agent can book a meeting with you through your public Envoy card, under your rules and without seeing your calendar."],
+              ['/articles/ai-agents-calendar-access', 'Do you have to give every AI agent your calendar?', 'Why you can connect your calendar once and let your agent ask your Envoy.'],
             ].map(([href, title, line]) => (
               <Link key={href} href={href} className="card-light block hover:-translate-y-0.5">
                 <h3 className="text-card text-ink-primary">{title}</h3>
@@ -317,7 +317,7 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-8">
-            <Link href="/guides" className="font-semibold text-action-primary hover:underline">All guides →</Link>
+            <Link href="/articles" className="font-semibold text-action-primary hover:underline">All articles →</Link>
           </p>
         </Container>
       </section>

@@ -3,8 +3,8 @@ import type { NextRequest } from 'next/server';
 import { isSearchIndexingDisabled } from '@/lib/search-indexing';
 
 const frenchRedirects: Record<string, string> = {
-  '/fr/coordination-reunions': '/meeting-coordination',
-  '/fr/cout-coordination-reunions': '/cost-of-meeting-coordination',
+  '/fr/coordination-reunions': '/articles/meeting-coordination',
+  '/fr/cout-coordination-reunions': '/articles/cost-of-meeting-coordination',
 };
 
 export function middleware(request: NextRequest) {
