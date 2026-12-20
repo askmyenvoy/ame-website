@@ -83,9 +83,6 @@ export default function HeroDiagram() {
           Neither calendar is shared.
         </p>
       </div>
-      <figcaption className="mx-auto mt-6 max-w-2xl text-center text-label text-on-dark-muted">
-        Agents talk to your Envoy. Your Envoy books under your rules. Neither calendar is shared.
-      </figcaption>
     </figure>
   );
 }
