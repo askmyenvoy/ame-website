@@ -5,14 +5,14 @@ import {
   GuideSources,
   buildGuideArticleMetadata,
   type GuideArticleConfig,
-} from '../components/GuideArticle';
+} from '../../components/GuideArticle';
 
 const article = {
   headline: "Google Calendar MCP for scheduling: what it does and what it doesn't",
   seoTitle: 'Google Calendar MCP for scheduling meetings | Ask My Envoy',
   description:
     "A Google Calendar MCP lets an AI agent read and edit your events. It doesn't coordinate a meeting with other people. Here's the difference and the fix.",
-  canonical: 'https://askmyenvoy.com/google-calendar-mcp-for-scheduling',
+  canonical: 'https://askmyenvoy.com/articles/google-calendar-mcp-for-scheduling',
   datePublished: '2026-12-06',
   dateModified: '2026-12-06',
   authorName: 'Eric Chevallet',
@@ -128,7 +128,7 @@ export default function GoogleCalendarMcpForSchedulingPage() {
               <th className="py-3 pr-4 font-semibold text-ink-primary">Coordinate a time with the other attendees</th>
               <td className="py-3 pr-4">No, it acts on calendars, not with people</td>
               <td className="py-3">
-                Each person decides in their <GuideLink href="/trust-and-control">Trust Center</GuideLink> whom to
+                Each person decides in their <GuideLink href="/trust-center">Trust Center</GuideLink> whom to
                 approve
               </td>
             </tr>
@@ -183,7 +183,7 @@ export default function GoogleCalendarMcpForSchedulingPage() {
         </li>
         <li>
           The people you meet decide. Each person owns access in their{' '}
-          <GuideLink href="/trust-and-control">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
+          <GuideLink href="/trust-center">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
           need an Envoy of their own. Through the connector your agent can read your network but cannot change who can
           reach you.
         </li>
@@ -203,15 +203,15 @@ export default function GoogleCalendarMcpForSchedulingPage() {
       </p>
       <p>
         Related:{' '}
-        <GuideLink href="/can-chatgpt-schedule-meetings">
+        <GuideLink href="/articles/can-chatgpt-schedule-meetings">
           Can ChatGPT schedule meetings with other people?
         </GuideLink>
         {' · '}
-        <GuideLink href="/ai-agents-calendar-access">
+        <GuideLink href="/articles/ai-agents-calendar-access">
           Do you have to give every AI agent your calendar?
         </GuideLink>
         {' · '}
-        <GuideLink href="/chatgpt-google-calendar-safety">
+        <GuideLink href="/articles/chatgpt-google-calendar-safety">
           Is it safe to connect ChatGPT to Google Calendar?
         </GuideLink>
       </p>

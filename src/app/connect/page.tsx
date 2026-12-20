@@ -32,15 +32,13 @@ export default function ConnectPage() {
     <div>
       <section className="section-y bg-white">
         <Container>
-          <h1 className="page-title mb-10 text-center text-ink-primary">Connect your agent</h1>
+          <h1 className="page-title text-center text-ink-primary">Connect your agent</h1>
+          <p className="mx-auto mt-6 max-w-3xl text-center text-card text-ink-primary">Connect your agent in a few minutes.</p>
+          <p className="mx-auto mt-4 max-w-3xl text-center text-body text-copy-primary">
+            Add Ask My Envoy as a connector. Once the people in your network have established the trust connection, your agent can ask your Envoy to coordinate with them.
+          </p>
         </Container>
-        <Container className="grid items-start gap-10 lg:grid-cols-2">
-          <div>
-            <p className="text-card text-ink-primary">Connect your agent in a few minutes.</p>
-            <p className="mt-5 text-body text-copy-primary">
-              Add Ask My Envoy as a connector. Once the people in your network have established the trust connection, your agent can ask your Envoy to coordinate with them.
-            </p>
-          </div>
+        <Container className="mt-10">
           <div id="connector" className="card-dark">
             <p className="text-label font-semibold uppercase text-on-dark-muted">Connector address</p>
             <div className="mt-4"><MonoChip value={connectorAddress} /></div>
@@ -49,9 +47,7 @@ export default function ConnectPage() {
             </p>
             <p className="mt-3 text-label text-on-dark-muted">Setup took about three minutes in our test.</p>
           </div>
-        </Container>
-        <Container width="read">
-          <p className="mt-8 text-label text-copy-muted">Your agent → Your Envoy (Your rules) → Their Trust Center.</p>
+          <p className="mt-8 text-center text-label text-copy-muted">Your agent → Your Envoy (Your rules) → Their Trust Center.</p>
         </Container>
       </section>
 
@@ -109,20 +105,35 @@ export default function ConnectPage() {
             </div>
           </div>
           <p className="mt-8 text-center">
-            <Link href="/trust-and-control" className="font-semibold text-action-primary hover:underline">Read how Trust &amp; Control works →</Link>
+            <Link href="/trust-center" className="font-semibold text-action-primary hover:underline">Read how the Trust Center works →</Link>
           </p>
         </Container>
       </section>
 
-      <section className="section-y band-paper">
+      <section className="section-y section-standard bg-surface-soft">
         <Container width="read">
-          <h2 className="text-section text-center text-ink-primary">If something looks off</h2>
-          <div className="mx-auto mt-8 max-w-3xl divide-y divide-line-default border-y border-line-default">
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">I opened the address in my browser and saw code.</summary><p className="mt-2 text-copy-primary">That&apos;s expected. The address is for your agent, not for a browser. Add it to your agent as a connector instead of opening it.</p></details>
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">My agent won&apos;t let me add a connector.</summary><p className="mt-2 text-copy-primary">Some agents limit which connectors you can add. If yours does, use your Envoy in the app below. Still stuck? <InlineContactLink>Contact us.</InlineContactLink></p></details>
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">Someone hasn&apos;t approved my Envoy yet.</summary><p className="mt-2 text-copy-primary">Your Envoy sends them an access request. You&apos;ll get times once they accept.</p></details>
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">Can my agent change my settings on its own?</summary><p className="mt-2 text-copy-primary">No. It shows you each change first and applies it after your yes.</p></details>
-            <details className="py-4"><summary className="cursor-pointer font-semibold text-ink-primary">Do the people I meet need an Envoy?</summary><p className="mt-2 text-copy-primary">No. They can connect a calendar and manage their own Trust Center.</p></details>
+          <h2 className="text-section text-center text-ink-primary">Frequently asked questions</h2>
+          <div className="mt-7 w-full divide-y divide-line-default border-y border-line-default text-left">
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">I opened the address in my browser and saw code.</h3>
+              <p className="text-body mt-2 text-copy-primary">That&apos;s expected. The address is for your agent, not for a browser. Add it to your agent as a connector instead of opening it.</p>
+            </div>
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">My agent won&apos;t let me add a connector.</h3>
+              <p className="text-body mt-2 text-copy-primary">Some agents limit which connectors you can add. If yours does, use your Envoy in the app below. Still stuck? <InlineContactLink>Contact us.</InlineContactLink></p>
+            </div>
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">Someone hasn&apos;t approved my Envoy yet.</h3>
+              <p className="text-body mt-2 text-copy-primary">Your Envoy sends them an access request. You&apos;ll get times once they accept.</p>
+            </div>
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">Can my agent change my settings on its own?</h3>
+              <p className="text-body mt-2 text-copy-primary">No. It shows you each change first and applies it after your yes.</p>
+            </div>
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">Do the people I meet need an Envoy?</h3>
+              <p className="text-body mt-2 text-copy-primary">No. They can connect a calendar and manage their own Trust Center.</p>
+            </div>
           </div>
         </Container>
       </section>
@@ -135,7 +146,7 @@ export default function ConnectPage() {
         </Container>
       </section>
 
-      <NextCard href="/envoy-card" title="Your Envoy card" line="Let other people's agents book you." />
+      <NextCard href="/envoy-card" title="Envoy Card" line="Your public invitation to connect and book a meeting." />
       <ClosingCta />
     </div>
   );

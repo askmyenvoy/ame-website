@@ -1,9 +1,9 @@
 import Link from 'next/link';
-import ArticleProductCard from '../components/layer/ArticleProductCard';
-import ExplanationPageHero from '../components/ExplanationPageHero';
+import ArticleProductCard from '../../components/layer/ArticleProductCard';
+import ExplanationPageHero from '../../components/ExplanationPageHero';
 import { buildReferenceArticleMetadata, ReferenceArticleJsonLd } from '@/lib/reference-article';
 import { referenceArticle } from './reference-article.config';
-import Container from '../components/Container';
+import Container from '../../components/Container';
 
 export const metadata = buildReferenceArticleMetadata(referenceArticle);
 
@@ -445,7 +445,7 @@ export default function MeetingCoordinationPage() {
               collection of separate scheduling tasks. Ask My Envoy operates at that meeting coordination
               layer, using the calendar as infrastructure while coordinating the people and constraints
               around it. Giving that calendar access to every agent is a separate choice:{' '}
-              <Link href="/ai-agents-calendar-access" className="text-action-primary hover:underline">
+              <Link href="/articles/ai-agents-calendar-access" className="text-action-primary hover:underline">
                 Do you have to give every AI agent your calendar?
               </Link>
             </p>

@@ -5,14 +5,14 @@ import {
   GuideSources,
   buildGuideArticleMetadata,
   type GuideArticleConfig,
-} from '../components/GuideArticle';
+} from '../../components/GuideArticle';
 
 const article = {
   headline: 'Do you have to give every AI agent your calendar?',
   seoTitle: 'AI agents and calendar access: give it once | Ask My Envoy',
   description:
     "You don't have to give every AI agent your calendar. Connect it once to a trusted layer, and let your agents ask your Envoy. Here's how it works.",
-  canonical: 'https://askmyenvoy.com/ai-agents-calendar-access',
+  canonical: 'https://askmyenvoy.com/articles/ai-agents-calendar-access',
   datePublished: '2026-12-06',
   dateModified: '2026-12-06',
   authorName: 'Eric Chevallet',
@@ -32,19 +32,19 @@ export default function AiAgentsCalendarAccessPage() {
       <p>
         Ask My Envoy is the trusted coordination layer between your agent and your network: your agent asks
         your Envoy, and your Envoy coordinates with each person through their{' '}
-        <GuideLink href="/trust-and-control">Trust Center</GuideLink>.
+        <GuideLink href="/trust-center">Trust Center</GuideLink>.
       </p>
       <p>
         Related:{' '}
-        <GuideLink href="/chatgpt-google-calendar-safety">
+        <GuideLink href="/articles/chatgpt-google-calendar-safety">
           Is it safe to connect ChatGPT to Google Calendar?
         </GuideLink>
         {' · '}
-        <GuideLink href="/can-chatgpt-schedule-meetings">
+        <GuideLink href="/articles/can-chatgpt-schedule-meetings">
           Can ChatGPT schedule meetings with other people?
         </GuideLink>
         {' · '}
-        <GuideLink href="/google-calendar-mcp-for-scheduling">
+        <GuideLink href="/articles/google-calendar-mcp-for-scheduling">
           Google Calendar MCP for scheduling: what it does and what it doesn&apos;t
         </GuideLink>
       </p>
@@ -66,7 +66,7 @@ export default function AiAgentsCalendarAccessPage() {
       </h2>
       <p>
         Yes to both, and each product&apos;s own docs cover how. Before you do, read what the connection grants:{' '}
-        <GuideLink href="/chatgpt-google-calendar-safety">
+        <GuideLink href="/articles/chatgpt-google-calendar-safety">
           Is it safe to connect ChatGPT to Google Calendar?
         </GuideLink>
       </p>
@@ -115,7 +115,7 @@ export default function AiAgentsCalendarAccessPage() {
               <th className="py-3 pr-4 font-semibold text-ink-primary">What the other person has to do</th>
               <td className="py-3 pr-4">Share their availability some other way, such as a booking link or a poll</td>
               <td className="py-3">
-                Decide in their <GuideLink href="/trust-and-control">Trust Center</GuideLink> whom to approve. They
+                Decide in their <GuideLink href="/trust-center">Trust Center</GuideLink> whom to approve. They
                 don&apos;t need an Envoy of their own.
               </td>
             </tr>
@@ -157,7 +157,7 @@ export default function AiAgentsCalendarAccessPage() {
         </li>
         <li>
           The people you meet decide. Each person owns access in their{' '}
-          <GuideLink href="/trust-and-control">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
+          <GuideLink href="/trust-center">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
           need an Envoy of their own. Through the connector, an agent can read your network but can&apos;t change who
           can reach you.
         </li>

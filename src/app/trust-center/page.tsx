@@ -9,19 +9,19 @@ const description =
   "Your trust layer decides who can reach your Envoy and what they may do. Other people's Envoys only see free or busy. Nobody books you without your permission.";
 
 export const metadata: Metadata = {
-  title: 'Trust & Control',
+  title: 'Trust Center',
   description,
-  alternates: { canonical: 'https://askmyenvoy.com/trust-and-control' },
+  alternates: { canonical: 'https://askmyenvoy.com/trust-center' },
   openGraph: {
-    title: 'Trust & Control | Ask My Envoy',
+    title: 'Trust Center | Ask My Envoy',
     description,
-    url: 'https://askmyenvoy.com/trust-and-control',
+    url: 'https://askmyenvoy.com/trust-center',
     type: 'website',
     siteName: 'Ask My Envoy',
     locale: 'en_US',
     images: [{ url: '/og-card.png', width: 1200, height: 630, alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy." }],
   },
-  twitter: { card: 'summary_large_image', title: 'Trust & Control | Ask My Envoy', description, images: ['/og-card.png'] },
+  twitter: { card: 'summary_large_image', title: 'Trust Center | Ask My Envoy', description, images: ['/og-card.png'] },
   robots: 'index, follow',
 };
 
@@ -30,18 +30,16 @@ export default function TrustAndControlPage() {
     <div>
       <section className="section-y bg-white">
         <Container>
-          <h1 className="page-title text-center text-ink-primary">Trust &amp; Control</h1>
-          <p className="mx-auto mt-5 max-w-3xl text-center text-card text-ink-primary">An Envoy should never know more than it needs to.</p>
-          <p className="mx-auto mt-5 max-w-3xl text-center text-body text-copy-primary">
-            You control who gets access to your calendar and what they can do with it. Your own Envoy may need broader access to work for you. Someone else&apos;s Envoy only needs what&apos;s necessary to coordinate with you.
+          <h1 className="page-title text-center text-ink-primary">Trust Center</h1>
+          <p className="mx-auto mt-6 max-w-3xl text-center text-card text-ink-primary">
+            Manage who can reach you, what you share, and who you trust.
           </p>
-          <p className="mt-6 text-center text-label text-copy-muted">Who&apos;s asking · Your trusted list · Your rules</p>
         </Container>
       </section>
 
       <section className="section-y bg-white">
         <Container width="read">
-          <h2 className="text-section text-ink-primary">Who&apos;s asking comes first.</h2>
+          <h2 className="text-section text-center text-ink-primary">Who&apos;s asking comes first.</h2>
           <p className="mt-4 max-w-3xl text-body text-copy-primary">
             Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. But your trust layer first asks who&apos;s asking. Depending on your settings, that means signing in to confirm who they are. If they aren&apos;t on your trusted list yet, they send a request, and you decide.
           </p>
@@ -74,7 +72,7 @@ export default function TrustAndControlPage() {
 
       <section className="section-y bg-white">
         <Container width="read" className="space-y-8">
-          <h2 className="text-section text-ink-primary">Your network, your list</h2>
+          <h2 className="text-section text-center text-ink-primary">Your network, your list</h2>
           {[
             [Users, 'Your network is a list you control.', 'Connections run one way or both ways.'],
             [KeyRound, 'Nobody books you without your permission.', 'Your Trust Center decides who can reach your Envoy and what they may do.'],
@@ -98,7 +96,7 @@ export default function TrustAndControlPage() {
         </Container>
       </section>
 
-      <NextCard href="/developer" title="Developers" line="Two MCP servers." />
+      <NextCard href="/builders" title="For builders" line="Your platform brings people together. One Envoy books the meeting." />
       <ClosingCta />
     </div>
   );

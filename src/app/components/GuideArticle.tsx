@@ -22,13 +22,13 @@ export type GuideArticleConfig = {
 const linkClass = 'text-action-primary underline hover:text-action-hover';
 
 const secondaryByPath: Record<string, { href: string; label: string }> = {
-  '/agent-to-agent-meeting-scheduling': { href: '/envoy-card', label: 'Your Envoy card' },
-  '/how-can-an-ai-agent-book-a-meeting-with-you': { href: '/envoy-card', label: 'Your Envoy card' },
-  '/ai-agents-calendar-access': { href: '/connect', label: 'Connect your agent' },
-  '/chatgpt-google-calendar-safety': { href: '/connect', label: 'Connect your agent' },
-  '/google-calendar-mcp-for-scheduling': { href: '/connect', label: 'Connect your agent' },
-  '/can-chatgpt-schedule-meetings': { href: '/connect', label: 'Connect your agent' },
-  '/can-claude-send-calendar-invites': { href: '/connect', label: 'Connect your agent' },
+  '/articles/agent-to-agent-meeting-scheduling': { href: '/envoy-card', label: 'Your Envoy card' },
+  '/articles/how-can-an-ai-agent-book-a-meeting-with-you': { href: '/envoy-card', label: 'Your Envoy card' },
+  '/articles/ai-agents-calendar-access': { href: '/connect', label: 'Connect your agent' },
+  '/articles/chatgpt-google-calendar-safety': { href: '/connect', label: 'Connect your agent' },
+  '/articles/google-calendar-mcp-for-scheduling': { href: '/connect', label: 'Connect your agent' },
+  '/articles/can-chatgpt-schedule-meetings': { href: '/connect', label: 'Connect your agent' },
+  '/articles/can-claude-send-calendar-invites': { href: '/connect', label: 'Connect your agent' },
 };
 
 function formatGuideDate(isoDate: string): string {
@@ -99,7 +99,7 @@ export function GuideArticle({
       <section className="section-y bg-white">
         <Container>
           <p className="text-label text-copy-muted">
-            <Link href="/guides" className="hover:text-ink-primary">Learn</Link>
+            <Link href="/articles" className="hover:text-ink-primary">Articles</Link>
             {' / '}
             <span>{config.headline}</span>
           </p>

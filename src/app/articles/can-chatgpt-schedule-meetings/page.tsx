@@ -5,14 +5,14 @@ import {
   GuideSources,
   buildGuideArticleMetadata,
   type GuideArticleConfig,
-} from '../components/GuideArticle';
+} from '../../components/GuideArticle';
 
 const article = {
   headline: 'Can ChatGPT schedule meetings with other people?',
   seoTitle: 'Can ChatGPT schedule meetings with others? | Ask My Envoy',
   description:
     'ChatGPT can add meetings to your own calendar. Agreeing a time with someone else takes more. What works today, and what your agent needs.',
-  canonical: 'https://askmyenvoy.com/can-chatgpt-schedule-meetings',
+  canonical: 'https://askmyenvoy.com/articles/can-chatgpt-schedule-meetings',
   datePublished: '2026-12-06',
   dateModified: '2026-12-06',
   authorName: 'Eric Chevallet',
@@ -104,7 +104,7 @@ export default function CanChatgptScheduleMeetingsPage() {
         Outside your organization, neither part works from your account alone. Your agent cannot see the other
         person&apos;s calendar. It can send an invitation for a time you picked, but that is a proposal, not an agreed
         time. The usual workarounds don&apos;t close that gap. A{' '}
-        <GuideLink href="/booking-links-and-meeting-coordination">booking link</GuideLink> moves the choice to the
+        <GuideLink href="/articles/booking-links-and-meeting-coordination">booking link</GuideLink> moves the choice to the
         other person, and a poll collects everyone&apos;s answers. Neither means your agent scheduled the meeting with
         them.
       </p>
@@ -145,7 +145,7 @@ export default function CanChatgptScheduleMeetingsPage() {
         <li>Your own calendar still has to be connected to Ask My Envoy.</li>
         <li>
           The other person decides. Each person owns access in their{' '}
-          <GuideLink href="/trust-and-control">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
+          <GuideLink href="/trust-center">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
           need an Envoy of their own.
         </li>
         <li>Your agent can see who is in your network. It cannot change who can reach you.</li>
@@ -153,15 +153,15 @@ export default function CanChatgptScheduleMeetingsPage() {
       <p>You can also use your Envoy yourself, directly in the Ask My Envoy app.</p>
       <p>
         Related:{' '}
-        <GuideLink href="/ai-agents-calendar-access">
+        <GuideLink href="/articles/ai-agents-calendar-access">
           Do you have to give every AI agent your calendar?
         </GuideLink>
         {' · '}
-        <GuideLink href="/chatgpt-google-calendar-safety">
+        <GuideLink href="/articles/chatgpt-google-calendar-safety">
           Is it safe to connect ChatGPT to Google Calendar?
         </GuideLink>
         {' · '}
-        <GuideLink href="/google-calendar-mcp-for-scheduling">
+        <GuideLink href="/articles/google-calendar-mcp-for-scheduling">
           Google Calendar MCP for scheduling: what it does and what it doesn&apos;t
         </GuideLink>
       </p>

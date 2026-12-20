@@ -5,14 +5,14 @@ import {
   GuideSources,
   buildGuideArticleMetadata,
   type GuideArticleConfig,
-} from '../components/GuideArticle';
+} from '../../components/GuideArticle';
 
 const article = {
   headline: 'Can Claude send calendar invites?',
   seoTitle: 'Can Claude send calendar invites? | Ask My Envoy',
   description:
     'Claude can put meetings on your own calendar in some setups. Agreeing a time with someone else takes more. What works today, and what your agent needs.',
-  canonical: 'https://askmyenvoy.com/can-claude-send-calendar-invites',
+  canonical: 'https://askmyenvoy.com/articles/can-claude-send-calendar-invites',
   datePublished: '2026-12-16',
   dateModified: '2026-12-16',
   authorName: 'Eric Chevallet',
@@ -49,7 +49,7 @@ export default function CanClaudeSendCalendarInvitesPage() {
       <p>
         So even when Claude can put a meeting on your calendar, that still uses your own calendar, not the other
         person&apos;s. For the wider picture, see{' '}
-        <GuideLink href="/can-chatgpt-schedule-meetings">
+        <GuideLink href="/articles/can-chatgpt-schedule-meetings">
           Can ChatGPT schedule meetings with other people?
         </GuideLink>
       </p>
@@ -80,10 +80,10 @@ export default function CanClaudeSendCalendarInvitesPage() {
       </p>
       <p>
         The usual workarounds don&apos;t close that gap. A{' '}
-        <GuideLink href="/booking-links-and-meeting-coordination">booking link</GuideLink> moves the choice to the
+        <GuideLink href="/articles/booking-links-and-meeting-coordination">booking link</GuideLink> moves the choice to the
         other person, and a poll collects everyone&apos;s answers. Neither means your agent scheduled the meeting with
         them. Calendar access on its own is covered in{' '}
-        <GuideLink href="/google-calendar-mcp-for-scheduling">
+        <GuideLink href="/articles/google-calendar-mcp-for-scheduling">
           Google Calendar MCP for scheduling: what it does and what it doesn&apos;t
         </GuideLink>.
       </p>
@@ -126,7 +126,7 @@ export default function CanClaudeSendCalendarInvitesPage() {
         <li>Your own calendar still has to be connected to Ask My Envoy.</li>
         <li>
           The other person decides. Each person owns access in their{' '}
-          <GuideLink href="/trust-and-control">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
+          <GuideLink href="/trust-center">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
           need an Envoy of their own.
         </li>
         <li>Your agent can see who is in your network. It cannot change who can reach you.</li>
@@ -134,17 +134,17 @@ export default function CanClaudeSendCalendarInvitesPage() {
       <p>You can also use your Envoy yourself, directly in the Ask My Envoy app.</p>
       <p>
         Related:{' '}
-        <GuideLink href="/ai-agents-calendar-access">Do you have to give every AI agent your calendar?</GuideLink>
+        <GuideLink href="/articles/ai-agents-calendar-access">Do you have to give every AI agent your calendar?</GuideLink>
         {' · '}
-        <GuideLink href="/can-chatgpt-schedule-meetings">
+        <GuideLink href="/articles/can-chatgpt-schedule-meetings">
           Can ChatGPT schedule meetings with other people?
         </GuideLink>
         {' · '}
-        <GuideLink href="/chatgpt-google-calendar-safety">
+        <GuideLink href="/articles/chatgpt-google-calendar-safety">
           Is it safe to connect ChatGPT to Google Calendar?
         </GuideLink>
         {' · '}
-        <GuideLink href="/google-calendar-mcp-for-scheduling">
+        <GuideLink href="/articles/google-calendar-mcp-for-scheduling">
           Google Calendar MCP for scheduling: what it does and what it doesn&apos;t
         </GuideLink>
       </p>

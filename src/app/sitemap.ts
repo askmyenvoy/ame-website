@@ -1,10 +1,10 @@
 import type { MetadataRoute } from 'next';
 import { referenceArticleSitemapEntries } from '@/lib/reference-article';
 import { isSearchIndexingDisabled } from '@/lib/search-indexing';
-import { referenceArticle as bookingLinksAndMeetingCoordinationArticle } from './booking-links-and-meeting-coordination/reference-article.config';
-import { referenceArticle as developerArticle } from './developer/reference-article.config';
-import { referenceArticle as costOfMeetingCoordinationArticle } from './cost-of-meeting-coordination/reference-article.config';
-import { referenceArticle as meetingCoordinationArticle } from './meeting-coordination/reference-article.config';
+import { referenceArticle as bookingLinksAndMeetingCoordinationArticle } from './articles/booking-links-and-meeting-coordination/reference-article.config';
+import { referenceArticle as developerArticle } from './builders/reference-article.config';
+import { referenceArticle as costOfMeetingCoordinationArticle } from './articles/cost-of-meeting-coordination/reference-article.config';
+import { referenceArticle as meetingCoordinationArticle } from './articles/meeting-coordination/reference-article.config';
 const BASE_URL = 'https://askmyenvoy.com';
 
 const referenceArticlePages = referenceArticleSitemapEntries([
@@ -18,32 +18,33 @@ const staticPages: Array<{ path: string; lastModified: string }> = [
   { path: '/', lastModified: '2026-12-06' },
   { path: '/connect', lastModified: '2026-12-06' },
   { path: '/envoy-card', lastModified: '2026-12-17' },
+  { path: '/networking-card', lastModified: '2026-12-19' },
   { path: '/how-it-works', lastModified: '2026-09-03' },
-  { path: '/trust-and-control', lastModified: '2026-09-03' },
+  { path: '/trust-center', lastModified: '2026-12-19' },
   { path: '/pricing', lastModified: '2026-12-06' },
   { path: '/getting-started', lastModified: '2026-09-03' },
   { path: '/about', lastModified: '2026-09-03' },
-  { path: '/guides', lastModified: '2026-12-16' },
+  { path: '/articles', lastModified: '2026-12-16' },
   { path: '/milestones', lastModified: '2026-12-06' },
   { path: '/privacy', lastModified: '2026-08-30' },
   { path: '/terms', lastModified: '2026-10-19' },
 ];
 
 const guideArticles: Array<{ path: string; lastModified: string }> = [
-  { path: '/ai-agents-calendar-access', lastModified: '2026-12-06' },
-  { path: '/can-chatgpt-schedule-meetings', lastModified: '2026-12-06' },
-  { path: '/chatgpt-google-calendar-safety', lastModified: '2026-12-06' },
-  { path: '/google-calendar-mcp-for-scheduling', lastModified: '2026-12-06' },
-  { path: '/can-claude-send-calendar-invites', lastModified: '2026-12-16' },
-  { path: '/agent-to-agent-meeting-scheduling', lastModified: '2026-12-16' },
-  { path: '/how-can-an-ai-agent-book-a-meeting-with-you', lastModified: '2026-12-16' },
+  { path: '/articles/ai-agents-calendar-access', lastModified: '2026-12-06' },
+  { path: '/articles/can-chatgpt-schedule-meetings', lastModified: '2026-12-06' },
+  { path: '/articles/chatgpt-google-calendar-safety', lastModified: '2026-12-06' },
+  { path: '/articles/google-calendar-mcp-for-scheduling', lastModified: '2026-12-06' },
+  { path: '/articles/can-claude-send-calendar-invites', lastModified: '2026-12-16' },
+  { path: '/articles/agent-to-agent-meeting-scheduling', lastModified: '2026-12-16' },
+  { path: '/articles/how-can-an-ai-agent-book-a-meeting-with-you', lastModified: '2026-12-16' },
 ];
 
 const pages = [
-  ...staticPages.slice(0, 8),
+  ...staticPages.slice(0, 9),
   ...guideArticles,
   ...referenceArticlePages,
-  ...staticPages.slice(8),
+  ...staticPages.slice(9),
 ];
 
 export const dynamic = 'force-dynamic';

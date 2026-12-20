@@ -160,14 +160,17 @@ ame-website/
 | `/pricing` | Plans and FAQs |
 | `/getting-started` | Onboarding content |
 | `/about` | Company / organization |
-| `/trust-and-control` | Privacy and control narrative |
-| `/developer` | Agents, MCP, interoperability |
-| `/meeting-coordination`, `/booking-links-and-meeting-coordination`, `/cost-of-meeting-coordination` | Reference / SEO articles |
+| `/trust-center` | Trust Center |
+| `/envoy-card` | Envoy Card |
+| `/networking-card` | Networking Card |
+| `/builders` | For builders |
+| `/articles` | Articles |
+| `/articles/meeting-coordination`, `/articles/booking-links-and-meeting-coordination`, `/articles/cost-of-meeting-coordination` | Reference / SEO articles |
 | `/milestones` | Product milestones |
 | `/privacy`, `/terms` | Legal |
 | `/coming-soon` | Coming-soon landing (when used) |
 
-Permanent redirects (see `next.config.js`) include `/product` → `/how-it-works`.
+Permanent redirects (see `next.config.js`) include `/product` → `/how-it-works`, `/developer` → `/builders`, `/trust-and-control` → `/trust-center`, `/guides` → `/articles`, and the old article addresses to `/articles/<slug>`.
 
 ## Brand colors
 

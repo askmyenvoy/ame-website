@@ -7,20 +7,18 @@ import {
   Bot,
   CheckCircle2,
   EyeOff,
+  Handshake,
   QrCode,
   ShieldCheck,
-  Smartphone,
   Workflow,
 } from 'lucide-react';
-import LoginButton from './components/LoginButton';
-import ClosingCta from './components/layer/ClosingCta';
 import HeroDiagram from './components/layer/HeroDiagram';
 import MonoChip from './components/layer/MonoChip';
 import Container from './components/Container';
 
 const pageTitle = 'Ask My Envoy: the agentic layer between calendars';
 const pageDescription =
-  "Your Envoy is a smart API between calendars. Your agent, other people's agents and you book meetings through it, under your rules.";
+  'Your Envoy is the agent between the agents. It is the smart agentic layer between calendars, and your Trust Center guards your time.';
 const ogTitle = 'The agentic layer between calendars. | Ask My Envoy';
 const ogDescription = 'The trusted coordination layer between your agent and your network.';
 
@@ -63,21 +61,20 @@ export default function Home() {
       <section className="section-y band-dark relative overflow-hidden">
         <div className="dot-grid pointer-events-none absolute inset-0" aria-hidden="true" />
         <Container className="relative text-center">
-          <p className="text-label text-on-dark-muted">Agentic infrastructure for meetings</p>
+          <p className="text-label text-on-dark-muted">Meetings, handled for you</p>
           <h1 className="text-page mx-auto mt-6 max-w-5xl text-white">
-            The agentic layer between calendars.
+            The agent between the agents.
           </h1>
           <p className="mx-auto mt-5 max-w-3xl text-body text-on-dark-muted">
-            Your Envoy is an agentic layer between calendars: a smart API, made of an AI agent and MCP servers, that answers for you{' '}
-            <span className="font-semibold">under your rules.</span>
+            Your Envoy is the smart agentic layer between calendars. It quietly helps you with meetings. Your Trust Center guards your time.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Link href="/connect" className="btn-primary text-label w-full shadow-lg sm:w-auto">
-              Connect your agent
+            <Link href="/how-it-works" className="btn-primary text-label w-full shadow-lg sm:w-auto">
+              For you
             </Link>
-            <LoginButton variant="light" className="w-full !h-[52px] !rounded-xl !border-white/40 !bg-transparent !text-white hover:!bg-white/10 sm:w-auto">
-              Get my Envoy
-            </LoginButton>
+            <Link href="/builders" className="inline-flex h-[52px] w-full items-center justify-center rounded-xl border border-white/40 bg-transparent px-6 text-label text-white transition-colors hover:bg-white/10 focus-ring sm:w-auto">
+              For builders
+            </Link>
           </div>
           <p className="mt-4 text-label text-on-dark-muted">
             Your first 5 completed bookings are free. No credit card required.
@@ -123,7 +120,7 @@ export default function Home() {
             Agents are multiplying. Your calendar can&apos;t be handed to all of them.
           </h2>
           <p className="mt-6 max-w-2xl text-body text-copy-primary">
-            Two agents can agree a time if they trade calendars. That&apos;s the wrong way: every agent ends up holding a calendar. The right way is a layer in between.
+            Two agents can agree on a time if they trade calendars. That&apos;s the wrong way, because every agent ends up holding a calendar. The right way is an agent in between.
           </p>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             <div className="card-light">
@@ -147,14 +144,14 @@ export default function Home() {
       <section className="section-y band-night">
         <Container className="grid items-center gap-12 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <p className="eyebrow text-on-dark-muted">The smart API</p>
-            <h2 className="text-section mt-3 text-white">Think of it as a smart API between two calendars.</h2>
+            <p className="eyebrow text-on-dark-muted">What an Envoy is</p>
+            <h2 className="text-section mt-3 text-white">One Envoy. It acts for you.</h2>
             <p className="mt-6 text-body text-on-dark-muted">
-              It isn&apos;t a plain endpoint. It&apos;s an AI agent with its own MCP servers that understands the request, checks who&apos;s asking, and books only what your rules allow. Neither calendar is ever shared.
+              Your Envoy stands between your agent, other people&apos;s agents, and your calendar. It takes the meeting request, and it does not hand your calendar to anyone.
             </p>
             <p className="mt-6">
-              <Link href="/developer" className="font-semibold text-accent-lavender hover:underline focus-ring">
-                For developers →
+              <Link href="/builders" className="font-semibold text-accent-lavender hover:underline focus-ring">
+                For builders →
               </Link>
             </p>
           </div>
@@ -176,27 +173,27 @@ export default function Home() {
 
       <section className="section-y bg-white">
         <Container>
-          <p className="eyebrow text-action-primary">One Envoy. Every way in.</p>
-          <h2 className="text-section mt-3 text-ink-primary">Three ways in. Same Envoy, same rules.</h2>
+          <p className="eyebrow text-action-primary">Ways to reach your Envoy</p>
+          <h2 className="text-section mt-3 text-ink-primary">The same Envoy, whatever the source.</h2>
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
             <article className="card-light flex flex-col">
               <Bot className="h-6 w-6 text-action-primary" aria-hidden="true" />
               <h3 className="text-card mt-4 text-ink-primary">Your agent</h3>
-              <p className="mt-3 text-copy-primary">Ask your agent to book a meeting. It asks your Envoy through Connect.</p>
+              <p className="mt-3 text-copy-primary">Your agent asks your Envoy.</p>
               <div className="mt-4"><MonoChip value={connector} light /></div>
               <Link href="/connect" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">Connect your agent →</Link>
             </article>
             <article className="card-light flex flex-col">
               <QrCode className="h-6 w-6 text-action-primary" aria-hidden="true" />
-              <h3 className="text-card mt-4 text-ink-primary">Other people&apos;s agents</h3>
-              <p className="mt-3 text-copy-primary">Publish your Envoy card and share it by link, QR code or handle. Their agent books a meeting with you through it.</p>
-              <Link href="/envoy-card" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">Your Envoy card →</Link>
+              <h3 className="text-card mt-4 text-ink-primary">Envoy Card</h3>
+              <p className="mt-3 text-copy-primary">Your public invitation to connect and book a meeting.</p>
+              <Link href="/envoy-card" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">Envoy Card →</Link>
             </article>
             <article className="card-light flex flex-col">
-              <Smartphone className="h-6 w-6 text-action-primary" aria-hidden="true" />
-              <h3 className="text-card mt-4 text-ink-primary">You, in the app</h3>
-              <p className="mt-3 text-copy-primary">Ask your Envoy directly. Same Envoy, same rules.</p>
-              <Link href="/how-it-works#in-the-app" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">How it works →</Link>
+              <Handshake className="h-6 w-6 text-action-primary" aria-hidden="true" />
+              <h3 className="text-card mt-4 text-ink-primary">Networking Card</h3>
+              <p className="mt-3 text-copy-primary">Met someone? His agent reaches you to book the follow-up.</p>
+              <Link href="/networking-card" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">Networking Card →</Link>
             </article>
           </div>
         </Container>
@@ -205,8 +202,8 @@ export default function Home() {
       <section className="section-y band-paper">
         <Container className="grid items-start gap-12 lg:grid-cols-2">
           <div>
-            <p className="eyebrow text-action-primary">Trust &amp; Control</p>
-            <h2 className="text-section mt-3 text-ink-primary">Your calendar sits behind your trust layer.</h2>
+            <p className="eyebrow text-action-primary">Trust Center</p>
+            <h2 className="text-section mt-3 text-ink-primary">The guardian of your calendar.</h2>
             <p className="mt-6 text-body text-copy-primary">
               Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. But your trust layer first asks who&apos;s asking. Depending on your settings, that means signing in to confirm who they are. If they aren&apos;t on your trusted list yet, they send a request, and you decide.
             </p>
@@ -225,7 +222,7 @@ export default function Home() {
               </li>
             </ul>
             <p className="mt-6">
-              <Link href="/trust-and-control" className="font-semibold text-action-primary hover:underline">How Trust &amp; Control works →</Link>
+              <Link href="/trust-center" className="font-semibold text-action-primary hover:underline">Trust Center →</Link>
             </p>
           </div>
           <div className="card-light" aria-hidden="true">
@@ -253,9 +250,9 @@ export default function Home() {
           <h2 className="text-section mt-3 text-white">From request to booked, in three steps.</h2>
           <ol className="mt-10 grid gap-8 md:grid-cols-3">
             {[
-              ['1', 'A request reaches your Envoy.', 'From your agent, someone else\'s agent, or you in the app.', false],
-              ['2', "Your Envoy checks who's asking.", 'Then it applies your rules.', false],
-              ['3', 'The meeting is booked. Neither calendar is shared.', "Nobody saw anyone's calendar.", true],
+              ['1', 'A request comes in.', "From you, from your agent, from someone you know, from someone you don't, from someone else's agent, or from an agentic platform.", false],
+              ['2', 'Your Trust Center checks whether it is allowed.', 'It is the guardian of your calendar. If someone asks for access, your Envoy reviews the request with you.', false],
+              ['3', 'The meeting is booked.', 'No back-and-forth, and no micromanaging your agent.', true],
             ].map(([n, title, line, gold]) => (
               <li key={String(n)}>
                 <span className={`inline-flex h-10 w-10 items-center justify-center rounded-full border font-display font-semibold ${gold ? 'border-emphasis-primary bg-emphasis-primary text-ink-primary' : 'border-emphasis-primary text-on-dark-muted'}`}>{n}</span>
@@ -272,9 +269,9 @@ export default function Home() {
 
       <section className="section-y band-night border-t border-white/10">
         <Container>
-          <p className="eyebrow text-on-dark-muted">For developers and platforms</p>
-          <h2 className="text-section mt-3 text-white">Two MCP servers.</h2>
-          <p className="mt-4 max-w-2xl text-body text-on-dark-muted">One for your own agent, one for everyone else&apos;s. Both are listed in the official MCP Registry.</p>
+          <p className="eyebrow text-on-dark-muted">For builders</p>
+          <h2 className="text-section mt-3 text-white">Your platform brings people together. One Envoy books the meeting.</h2>
+          <p className="mt-4 max-w-2xl text-body text-on-dark-muted">Your users connect their calendar once, to their Envoy.</p>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             <article className="card-dark">
               <h3 className="text-card text-white">Your agent → your Envoy</h3>
@@ -285,7 +282,7 @@ export default function Home() {
               <h3 className="text-card text-white">Their agent → your Envoy</h3>
               <p className="mt-3 text-on-dark-muted">Through your published Envoy card. Your trust layer checks who&apos;s asking.</p>
               <p className="mt-4">
-                <Link href="/developer" className="font-semibold text-accent-lavender hover:underline">Details on Developers →</Link>
+                <Link href="/builders" className="font-semibold text-accent-lavender hover:underline">For builders →</Link>
               </p>
             </article>
           </div>
@@ -295,20 +292,20 @@ export default function Home() {
               If your product knows when two people agreed to meet, hand it to each person&apos;s Envoy.{' '}
               <span className="font-semibold">One generic handoff.</span>
             </p>
-            <Link href="/developer" className="shrink-0 font-semibold text-accent-lavender hover:underline">For developers →</Link>
+            <Link href="/builders" className="shrink-0 font-semibold text-accent-lavender hover:underline">For builders →</Link>
           </div>
         </Container>
       </section>
 
       <section className="section-y bg-white">
         <Container>
-          <p className="eyebrow text-action-primary">Learn</p>
+          <p className="eyebrow text-action-primary">Articles</p>
           <h2 className="text-section mt-3 text-ink-primary">Plain answers on agents and calendars.</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {[
-              ['/agent-to-agent-meeting-scheduling', 'Can AI agents schedule meetings with each other?', 'Yes, if they trade calendars. The better way is an Envoy between the two calendars.'],
-              ['/how-can-an-ai-agent-book-a-meeting-with-you', "How can someone's AI agent book a meeting with you?", "How someone else's agent can book a meeting with you through your public Envoy card, under your rules and without seeing your calendar."],
-              ['/ai-agents-calendar-access', 'Do you have to give every AI agent your calendar?', 'Why you can connect your calendar once and let your agent ask your Envoy.'],
+              ['/articles/agent-to-agent-meeting-scheduling', 'Can AI agents schedule meetings with each other?', 'Yes, if they trade calendars. The better way is an Envoy between the two calendars.'],
+              ['/articles/how-can-an-ai-agent-book-a-meeting-with-you', "How can someone's AI agent book a meeting with you?", "How someone else's agent can book a meeting with you through your public Envoy card, under your rules and without seeing your calendar."],
+              ['/articles/ai-agents-calendar-access', 'Do you have to give every AI agent your calendar?', 'Why you can connect your calendar once and let your agent ask your Envoy.'],
             ].map(([href, title, line]) => (
               <Link key={href} href={href} className="card-light block hover:-translate-y-0.5">
                 <h3 className="text-card text-ink-primary">{title}</h3>
@@ -317,12 +314,30 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-8">
-            <Link href="/guides" className="font-semibold text-action-primary hover:underline">All guides →</Link>
+            <Link href="/articles" className="font-semibold text-action-primary hover:underline">All articles →</Link>
           </p>
         </Container>
       </section>
 
-      <ClosingCta showFreeLine />
+      <section className="section-y band-dark">
+        <Container className="text-center">
+          <h2 className="text-page text-white">Get your Envoy.</h2>
+          <p className="mx-auto mt-4 max-w-xl text-body text-on-dark-muted">
+            The trusted coordination layer between your agent and your network.
+          </p>
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Link href="/how-it-works" className="btn-primary text-label w-full sm:w-auto">
+              For you
+            </Link>
+            <Link href="/builders" className="btn-secondary-dark text-label w-full sm:w-auto">
+              For builders
+            </Link>
+          </div>
+          <p className="mt-4 text-label text-on-dark-muted">
+            Your first 5 completed bookings are free. No credit card required.
+          </p>
+        </Container>
+      </section>
     </div>
   );
 }

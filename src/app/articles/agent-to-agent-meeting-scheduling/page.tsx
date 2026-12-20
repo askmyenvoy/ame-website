@@ -5,14 +5,14 @@ import {
   GuideSources,
   buildGuideArticleMetadata,
   type GuideArticleConfig,
-} from '../components/GuideArticle';
+} from '../../components/GuideArticle';
 
 const article = {
   headline: 'Can AI agents schedule meetings with each other?',
   seoTitle: 'Can AI agents schedule meetings with each other? | Ask My Envoy',
   description:
     'Yes, if they trade calendars. The better way: an Envoy, a smart API between two calendars, so agents agree a time under your rules.',
-  canonical: 'https://askmyenvoy.com/agent-to-agent-meeting-scheduling',
+  canonical: 'https://askmyenvoy.com/articles/agent-to-agent-meeting-scheduling',
   datePublished: '2026-12-16',
   dateModified: '2026-12-16',
   authorName: 'Eric Chevallet',
@@ -68,14 +68,14 @@ export default function AgentToAgentMeetingSchedulingPage() {
         The wrong way is for two agents to hand each other their calendars. Each person would be exposing far more than
         a time. Calendars hold attendee names, email addresses, locations and meeting links. For what a connection can
         read, see{' '}
-        <GuideLink href="/chatgpt-google-calendar-safety">
+        <GuideLink href="/articles/chatgpt-google-calendar-safety">
           Is it safe to connect ChatGPT to Google Calendar?
         </GuideLink>
       </p>
       <p>
         And each person would still be trusting every agent that asks. The wider problem of one calendar grant per
         agent is covered in{' '}
-        <GuideLink href="/ai-agents-calendar-access">Do you have to give every AI agent your calendar?</GuideLink>
+        <GuideLink href="/articles/ai-agents-calendar-access">Do you have to give every AI agent your calendar?</GuideLink>
       </p>
 
       <h3 className="text-card">Nobody&apos;s rules travel with the calendar</h3>
@@ -83,7 +83,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         Who is allowed to book a person is not part of a calendar grant. Even a connection that could read
         someone&apos;s calendar wouldn&apos;t know whether that person wants your agent to book them at all. The same
         point comes up in{' '}
-        <GuideLink href="/can-chatgpt-schedule-meetings">
+        <GuideLink href="/articles/can-chatgpt-schedule-meetings">
           Can ChatGPT schedule meetings with other people?
         </GuideLink>
       </p>
@@ -125,7 +125,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         <li>
           <strong>Your Envoy coordinates.</strong> Your agent asks your Envoy. Your Envoy coordinates with the people
           in your network who have established the trust connection, through each person&apos;s{' '}
-          <GuideLink href="/trust-and-control">Trust Center</GuideLink>, and offers free slots.
+          <GuideLink href="/trust-center">Trust Center</GuideLink>, and offers free slots.
         </li>
         <li>
           <strong>You choose and confirm.</strong> You pick a slot and confirm the slot and the title. Nothing is
@@ -147,7 +147,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         <li>
           <strong>Free or busy only.</strong> Someone else&apos;s Envoy only sees whether you are free or busy for the
           requested period. It can&apos;t read your meeting titles, participants, descriptions or locations. See{' '}
-          <GuideLink href="/trust-and-control">How access works</GuideLink>.
+          <GuideLink href="/trust-center">How access works</GuideLink>.
         </li>
         <li>
           <strong>No Envoy needed.</strong> The people you meet don&apos;t need an Envoy of their own.
@@ -205,17 +205,17 @@ export default function AgentToAgentMeetingSchedulingPage() {
       </p>
       <p>
         Related:{' '}
-        <GuideLink href="/ai-agents-calendar-access">Do you have to give every AI agent your calendar?</GuideLink>
+        <GuideLink href="/articles/ai-agents-calendar-access">Do you have to give every AI agent your calendar?</GuideLink>
         {' · '}
-        <GuideLink href="/can-chatgpt-schedule-meetings">
+        <GuideLink href="/articles/can-chatgpt-schedule-meetings">
           Can ChatGPT schedule meetings with other people?
         </GuideLink>
         {' · '}
-        <GuideLink href="/chatgpt-google-calendar-safety">
+        <GuideLink href="/articles/chatgpt-google-calendar-safety">
           Is it safe to connect ChatGPT to Google Calendar?
         </GuideLink>
         {' · '}
-        <GuideLink href="/can-claude-send-calendar-invites">Can Claude send calendar invites?</GuideLink>
+        <GuideLink href="/articles/can-claude-send-calendar-invites">Can Claude send calendar invites?</GuideLink>
       </p>
 
       <GuideSources

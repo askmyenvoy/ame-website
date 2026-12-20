@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState } from 'react';
-import { Bot, ChevronDown, Menu, QrCode, ShieldCheck, Workflow, X } from 'lucide-react';
+import { Bot, ChevronDown, Handshake, Menu, QrCode, ShieldCheck, Workflow, X } from 'lucide-react';
 import LoginButton from './LoginButton';
 import Container from './Container';
 
@@ -16,22 +16,28 @@ const productItems = [
     icon: Workflow,
   },
   {
+    href: '/trust-center',
+    title: 'Trust Center',
+    line: 'Manage who can reach you, what you share, and who you trust.',
+    icon: ShieldCheck,
+  },
+  {
     href: '/connect',
-    title: 'Your agent · Connect',
+    title: 'Connect your agent',
     line: 'Connect your agent in a few minutes.',
     icon: Bot,
   },
   {
     href: '/envoy-card',
-    title: 'Your Envoy card',
-    line: "Let other people's agents book you.",
+    title: 'Envoy Card',
+    line: 'Your public invitation to connect and book a meeting.',
     icon: QrCode,
   },
   {
-    href: '/trust-and-control',
-    title: 'Trust & Control',
-    line: 'Your rules decide who gets through.',
-    icon: ShieldCheck,
+    href: '/networking-card',
+    title: 'Networking Card',
+    line: 'Met someone? Let your agents handle the follow-up.',
+    icon: Handshake,
   },
 ] as const;
 
@@ -50,21 +56,7 @@ export default function Header() {
   const productRef = useRef<HTMLDivElement>(null);
   const mobileRef = useRef<HTMLDivElement>(null);
   const productActive = productPaths.includes(pathname as (typeof productPaths)[number]);
-  const guidesActive =
-    pathname === '/guides' ||
-    pathname.startsWith('/fr/') ||
-    [
-      '/ai-agents-calendar-access',
-      '/can-chatgpt-schedule-meetings',
-      '/chatgpt-google-calendar-safety',
-      '/google-calendar-mcp-for-scheduling',
-      '/can-claude-send-calendar-invites',
-      '/agent-to-agent-meeting-scheduling',
-      '/how-can-an-ai-agent-book-a-meeting-with-you',
-      '/meeting-coordination',
-      '/cost-of-meeting-coordination',
-      '/booking-links-and-meeting-coordination',
-    ].includes(pathname);
+  const articlesActive = pathname === '/articles' || pathname.startsWith('/articles/');
 
   useEffect(() => {
     setProductOpen(false);
@@ -151,7 +143,7 @@ export default function Header() {
               onClick={() => setProductOpen((open) => !open)}
             >
               <span className="inline-flex items-center gap-1">
-                Product
+                Envoy
                 <ChevronDown className="h-5 w-5" aria-hidden="true" />
               </span>
             </button>
@@ -191,14 +183,14 @@ export default function Header() {
               </div>
             ) : null}
           </div>
-          <Link href="/developer" className={desktopLink(pathname === '/developer')}>
-            Developers
-          </Link>
-          <Link href="/guides" className={desktopLink(guidesActive)}>
-            Learn
+          <Link href="/builders" className={desktopLink(pathname === '/builders')}>
+            Builders
           </Link>
           <Link href="/pricing" className={desktopLink(pathname === '/pricing')}>
             Pricing
+          </Link>
+          <Link href="/articles" className={desktopLink(articlesActive)}>
+            Articles
           </Link>
         </nav>
 
@@ -225,7 +217,7 @@ export default function Header() {
           ref={mobileRef}
           className="fixed inset-0 top-[72px] z-40 overflow-y-auto bg-night-800 px-5 py-6 lg:hidden"
         >
-          <p className="eyebrow text-on-dark-muted">Product</p>
+          <p className="eyebrow text-on-dark-muted">Envoy</p>
           <div className="mt-3 space-y-2">
             {productItems.map((item) => (
               <Link key={item.href} href={item.href} className="block rounded-2xl px-2 py-3 focus-ring" onClick={() => setMobileOpen(false)}>
@@ -235,9 +227,9 @@ export default function Header() {
             ))}
           </div>
           <div className="mt-4 space-y-1 border-t border-white/10 pt-4">
-            <Link href="/developer" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Developers</Link>
-            <Link href="/guides" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Learn</Link>
+            <Link href="/builders" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Builders</Link>
             <Link href="/pricing" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Pricing</Link>
+            <Link href="/articles" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Articles</Link>
             <LoginButton variant="text" className="!px-0 !py-3 !text-body !text-on-dark-muted" onClick={() => setMobileOpen(false)}>
               Sign in
             </LoginButton>

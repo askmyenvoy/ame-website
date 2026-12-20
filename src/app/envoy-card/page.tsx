@@ -1,20 +1,19 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { EyeOff, ScanLine, ShieldCheck } from 'lucide-react';
+import { EyeOff, ShieldCheck } from 'lucide-react';
 import LoginButton from '../components/LoginButton';
 import ClosingCta from '../components/layer/ClosingCta';
 import NextCard from '../components/layer/NextCard';
 import Container from '../components/Container';
 
-const description =
-  "Publish your Envoy card and share it by link, QR code or handle. Other people's agents book meetings with you under your rules, without your calendar.";
+const description = 'Your public invitation to connect and book a meeting.';
 
 export const metadata: Metadata = {
-  title: 'Your Envoy card',
+  title: 'Envoy Card',
   description,
   alternates: { canonical: 'https://askmyenvoy.com/envoy-card' },
   openGraph: {
-    title: 'Your Envoy card | Ask My Envoy',
+    title: 'Envoy Card | Ask My Envoy',
     description,
     url: 'https://askmyenvoy.com/envoy-card',
     type: 'website',
@@ -22,7 +21,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     images: [{ url: '/og-card.png', width: 1200, height: 630, alt: "Ask My Envoy. Your agent does not need everyone's calendar. It needs your Envoy." }],
   },
-  twitter: { card: 'summary_large_image', title: 'Your Envoy card | Ask My Envoy', description, images: ['/og-card.png'] },
+  twitter: { card: 'summary_large_image', title: 'Envoy Card | Ask My Envoy', description, images: ['/og-card.png'] },
   robots: 'index, follow',
 };
 
@@ -38,18 +37,24 @@ export default function EnvoyCardPage() {
     <div>
       <section className="section-y bg-white">
         <Container>
-          <h1 className="page-title mb-10 text-center text-ink-primary">Your Envoy card</h1>
+          <h1 className="page-title text-center text-ink-primary">Envoy Card</h1>
+          <p className="mx-auto mt-6 max-w-3xl text-center text-card text-ink-primary">
+            Your public invitation to connect and book a meeting.
+          </p>
+          <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
+            <LoginButton className="!h-[52px] !rounded-xl">Get my Envoy</LoginButton>
+            <Link href="/how-it-works" className="btn-secondary-light text-label">How it works</Link>
+          </div>
         </Container>
+      </section>
+
+      <section className="section-y bg-white">
         <Container className="grid items-center gap-10 lg:grid-cols-2">
           <div>
-            <p className="text-card text-ink-primary">Let other people&apos;s agents book you.</p>
+            <h2 className="text-section text-center text-ink-primary">Publish your name.</h2>
             <p className="mt-5 max-w-xl text-body text-copy-primary">
               Publish your Envoy card and share it by link, QR code or handle. Their agent reaches your Envoy, your trust layer checks who&apos;s asking, and the meeting is booked under your rules.
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <LoginButton className="!h-[52px] !rounded-xl">Get my Envoy</LoginButton>
-              <Link href="/how-it-works#their-agent" className="btn-secondary-light text-label">How it works</Link>
-            </div>
           </div>
           <figure className="card-dark" aria-label="Illustration of an Envoy card. The name Alex Martin is a placeholder, with a decorative QR block and the line Ask my Envoy.">
             <div className="rounded-2xl border border-white/15 bg-night-card p-6">
@@ -74,7 +79,7 @@ export default function EnvoyCardPage() {
 
       <section className="section-y bg-white">
         <Container>
-          <h2 className="text-section text-ink-primary">Share it. Their agent books.</h2>
+          <h2 className="text-section text-center text-ink-primary">Share it. Their agent books.</h2>
           <ol className="mt-8 grid gap-6 md:grid-cols-3">
             {[
               ['1', 'Create and publish your card.', "Every Envoy owner can create a card. It's reachable once you publish it."],
@@ -93,8 +98,8 @@ export default function EnvoyCardPage() {
 
       <section className="section-y band-paper">
         <Container>
-          <h2 className="text-section text-ink-primary">Who&apos;s asking comes first.</h2>
-          <p className="mt-6 max-w-3xl text-body text-copy-primary">
+          <h2 className="text-section text-center text-ink-primary">Who&apos;s asking comes first.</h2>
+          <p className="mx-auto mt-6 max-w-3xl text-center text-body text-copy-primary">
             Their agent doesn&apos;t need an account, an app or an Envoy of its own to reach yours. But your trust layer first asks who&apos;s asking. Depending on your settings, that means signing in to confirm who they are. If they aren&apos;t on your trusted list yet, they send a request, and you decide.
           </p>
         </Container>
@@ -102,11 +107,10 @@ export default function EnvoyCardPage() {
 
       <section className="section-y bg-white">
         <Container className="space-y-8">
-          <h2 className="text-section text-ink-primary">What stays with you</h2>
+          <h2 className="text-section text-center text-ink-primary">What stays with you</h2>
           {[
             [EyeOff, 'Your calendar stays private.', 'Their agent only gets the times your Envoy offers.'],
             [ShieldCheck, 'Your rules, every time.', 'Nobody books you without your permission.'],
-            [ScanLine, 'Made for the moment you meet.', 'Someone scans your QR at an event. Their agent books the follow-up.'],
           ].map(([Icon, title, line]) => {
             const Glyph = Icon as typeof EyeOff;
             return (
@@ -122,29 +126,29 @@ export default function EnvoyCardPage() {
         </Container>
       </section>
 
-      <section className="section-y band-paper">
-        <Container>
-          <h2 className="text-section text-ink-primary">Questions</h2>
-          <div className="mt-6 divide-y divide-line-default border-y border-line-default">
+      <section className="section-y section-standard bg-surface-soft">
+        <Container width="read">
+          <h2 className="text-section text-center text-ink-primary">Frequently asked questions</h2>
+          <div className="mt-7 w-full divide-y divide-line-default border-y border-line-default text-left">
             {faqs.map(([q, a]) => (
-              <details key={q} className="group py-4">
-                <summary className="cursor-pointer list-none font-semibold text-ink-primary focus-ring">{q}</summary>
-                <p className="mt-2 text-copy-primary">{a}</p>
-              </details>
+              <div key={q} className="py-6">
+                <h3 className="text-card text-ink-primary">{q}</h3>
+                <p className="text-body mt-2 text-copy-primary">{a}</p>
+              </div>
             ))}
-            <div className="py-4 text-copy-primary">
-              <p className="font-semibold text-ink-primary">Where can I read more?</p>
-              <p className="mt-2">
-                <Link href="/how-can-an-ai-agent-book-a-meeting-with-you" className="text-action-primary hover:underline">How can someone&apos;s AI agent book a meeting with you?</Link>
+            <div className="py-6">
+              <h3 className="text-card text-ink-primary">Where can I read more?</h3>
+              <p className="text-body mt-2 text-copy-primary">
+                <Link href="/articles/how-can-an-ai-agent-book-a-meeting-with-you" className="text-action-primary hover:underline">How can someone&apos;s AI agent book a meeting with you?</Link>
                 {' · '}
-                <Link href="/developer" className="text-action-primary hover:underline">For developers</Link>
+                <Link href="/builders" className="text-action-primary hover:underline">For builders</Link>
               </p>
             </div>
           </div>
         </Container>
       </section>
 
-      <NextCard href="/trust-and-control" title="Trust & Control" line="Your rules decide who gets through." />
+      <NextCard href="/networking-card" title="Networking Card" line="Met someone? Let your agents handle the follow-up." />
       <ClosingCta />
     </div>
   );
