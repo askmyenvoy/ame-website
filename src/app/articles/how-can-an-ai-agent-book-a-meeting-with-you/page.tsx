@@ -67,11 +67,11 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         talks to your Envoy, and your Envoy deals with your calendar. Your calendar stays where it is.
       </p>
       <p>
-        Your Envoy is an agentic layer between calendars: a smart API, made of an AI agent and MCP servers, that
+        Your Envoy is the smart agentic layer between calendars, made of an AI agent and MCP servers, that
         answers for you under your rules.
       </p>
       <p>
-        Think of it as a smart API between two calendars. It isn&apos;t a plain endpoint. It&apos;s an AI agent with its
+        Think of it as the smart agentic layer between two calendars. It isn&apos;t a plain endpoint. It&apos;s an AI agent with its
         own MCP servers that understands the request, checks who&apos;s asking, and books only what your rules allow.
         Neither calendar is ever shared.
       </p>

@@ -1,8 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Bot, KeyRound, Plug, ShieldCheck, Users } from 'lucide-react';
-import ClosingCta from '../components/layer/ClosingCta';
-import NextCard from '../components/layer/NextCard';
+import StartChoice from '../components/layer/StartChoice';
 import Container from '../components/Container';
 
 const description =
@@ -96,8 +95,7 @@ export default function TrustAndControlPage() {
         </Container>
       </section>
 
-      <NextCard href="/builders" title="For builders" line="Your platform brings people together. One Envoy books the meeting." />
-      <ClosingCta />
+      <StartChoice />
     </div>
   );
 }

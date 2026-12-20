@@ -44,7 +44,7 @@ export function ArticleToc({ targetId, label }: { targetId: string; label: strin
   if (items.length === 0) return null;
 
   return (
-    <nav aria-label={label} className="mb-8 lg:sticky lg:top-24 lg:mb-0">
+    <nav aria-label={label} className="mb-8 lg:mb-0">
       <p className="text-label font-semibold text-ink-primary">{label}</p>
       <ul className="mt-3 space-y-2">
         {items.map((item) => (

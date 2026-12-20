@@ -3,9 +3,8 @@ import { Check, X } from 'lucide-react';
 import Link from 'next/link';
 import LoginButton from '../components/LoginButton';
 import InlineContactLink from './InlineContactLink';
-import ClosingCta from '../components/layer/ClosingCta';
 import MonoChip from '../components/layer/MonoChip';
-import NextCard from '../components/layer/NextCard';
+import StartChoice from '../components/layer/StartChoice';
 import Container from '../components/Container';
 
 const connectorAddress = 'https://connect.askmyenvoy.com/mcp';
@@ -138,16 +137,15 @@ export default function ConnectPage() {
         </Container>
       </section>
 
-      <section className="section-y band-dark">
+      <section className="section-y bg-white">
         <Container width="read" className="text-center">
-          <h2 className="text-section text-white">No agent? Use your Envoy in the app.</h2>
-          <p className="mt-3 text-body text-on-dark-muted">Same Envoy, same rules.</p>
+          <h2 className="text-section text-ink-primary">No agent? Use your Envoy in the app.</h2>
+          <p className="mt-3 text-body text-copy-primary">Same Envoy, same rules.</p>
           <div className="mt-6"><LoginButton className="!h-[52px] !rounded-xl">Get my Envoy</LoginButton></div>
         </Container>
       </section>
 
-      <NextCard href="/envoy-card" title="Envoy Card" line="Your public invitation to connect and book a meeting." />
-      <ClosingCta />
+      <StartChoice />
     </div>
   );
 }
