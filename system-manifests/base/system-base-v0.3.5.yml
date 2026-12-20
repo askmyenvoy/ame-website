@@ -6,6 +6,10 @@ components:
 
 notes: |
   Release Notes 0.3.5
+    - Updated Next.js from 15.5.9 to 15.5.31, the December 2026 security patch on the Next.js 15 line
+    - Updated eslint-config-next to 15.5.31 to match Next.js
+    - Moved the Docker image from Node.js 20 to Node.js 24
+    - Updated the Node.js TypeScript types from 20 to 24
 
   Release Notes 0.3.4
     - Set the homepage title to "Your Envoy is the agentic trust layer between calendars."
