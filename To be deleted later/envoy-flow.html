@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Envoy — Interactive coordination flow</title>
+<style>
+:root{color-scheme:dark;--white:#f7f6ff;--muted:#b7b1df;--violet:#ada0ff;--purple:#7e72ff;--gold:#f5c85d;--green:#79e3ac}
+*{box-sizing:border-box}body{margin:0;background:#262263;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--white)}
+.envoy-demo{width:100%;max-width:1320px;margin:auto;padding:clamp(24px,4vw,58px) clamp(16px,3vw,40px) 34px; background:radial-gradient(ellipse at 52% 47%,#473aa2 0%,#322b80 45%,#24205e 100%);isolation:isolate;overflow:hidden;border-radius:24px}
+.eyebrow{text-align:center;text-transform:uppercase;letter-spacing:.2em;color:#bcb4ff;font-size:11px;font-weight:800;margin:0 0 10px}
+h1{text-align:center;font-size:clamp(27px,3.8vw,49px);letter-spacing:-.045em;line-height:1.12;font-weight:680;margin:0 auto 10px;max-width:900px}
+.subtitle{text-align:center;font-size:clamp(13px,1.3vw,16px);color:#d7d3f6;margin:0 0 22px}
+.switcher{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;position:relative;z-index:2}
+.switcher button{font:inherit;min-height:42px;display:flex;gap:9px;align-items:center;justify-content:center;cursor:pointer;border:1px solid #8f84d254;padding:10px 17px;background:#ffffff08;border-radius:999px;color:#c9c3ee;font-size:13px;font-weight:620;transition:background .3s,border-color .3s,color .3s,box-shadow .3s}
+.switcher button[aria-pressed=true]{background:#b4aaff24;border-color:#b5a5ff;color:white;box-shadow:0 0 22px #9b89ff30}
+.switcher button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.switcher .tiny{font-size:16px;color:#ccbfff}
+.stage-wrap{position:relative;width:100%;margin-top:10px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.label{fill:#fff;font-weight:650;font-size:21px}.sublabel{fill:#bcb6e8;font-size:15px}.small-label{fill:#cac4ef;font-size:14px;letter-spacing:.015em}.center-label{fill:white;font-weight:760;font-size:32px;letter-spacing:-.035em}.center-sub{fill:#c9c2ff;font-size:17px}.calendar-title{fill:#393367;font-size:19px;font-weight:700}.calendar-text{fill:#5b5b84;font-size:13px}.calendar-booked{fill:#087a4f;font-size:15px;font-weight:800}
+.source-card{transition:opacity .4s,filter .4s}.source-card .card-bg{fill:#ffffff0a;stroke:#ada4ec45;stroke-width:1.5}.source-card.selected .card-bg{fill:#a698ff2a;stroke:#d6caff;stroke-width:2}.source-card:not(.selected){opacity:.56}
+.route{fill:none;stroke:#b8acff;stroke-width:2;stroke-linecap:round;opacity:.11;transition:opacity .5s,stroke .5s}.route.active{opacity:.8;stroke:#d6c5ff}.route.outbound.active{stroke:#9cf1bf;opacity:.88}
+.particle{opacity:0;pointer-events:none}.particle.go{opacity:1}
+.trust-orbit{fill:none;stroke:#f4c962;stroke-width:2;stroke-dasharray:7 11;opacity:.22;transform-origin:595px 291px;animation:orbit 38s linear infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.trust-halo{opacity:.2;transition:opacity .5s}.trust-halo.on{opacity:1}
+#trust-pill,#trust-check,#booked-pill,#outcome-note{opacity:0;transition:opacity .5s,transform .5s}#trust-pill.show,#trust-check.show,#booked-pill.show,#outcome-note.show{opacity:1}
+.calendar-card .confirmed{opacity:0;transition:opacity .4s}.calendar-card.done .confirmed{opacity:1}.calendar-card .ghost{transition:opacity .4s}.calendar-card.done .ghost{opacity:.22}
+.progress{max-width:600px;margin:0 auto 9px;display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.progress .bar{height:3px;border-radius:4px;background:#ffffff2c;overflow:hidden}.progress .bar.active{background:#b7a7ff}.progress .bar.done{background:#7ce2ae}
+.status{text-align:center;min-height:57px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}.status strong{font-size:15px;font-weight:730}.status span{font-size:14px;color:#c9c2ee}
+.bottom-note{font-size:13px;text-align:center;color:#d0cafa;margin:8px 0 0}
+@media(max-width:680px){.envoy-demo{border-radius:0;padding:24px 8px 22px}.switcher{gap:5px}.switcher button{padding:8px 10px;font-size:11px;min-height:36px}.switcher .tiny{display:none}.status{padding:0 15px}.status strong,.status span{font-size:12px}.bottom-note{font-size:11px}h1{max-width:350px}.subtitle{padding:0 14px}.stage-wrap{width:116%;margin-left:-8%}}
+@media(prefers-reduced-motion:reduce){.trust-orbit{animation:none}*,*:before,*:after{transition-duration:0.01ms!important;animation-duration:0.01ms!important}}
+</style>
+</head>
+<body>
+<section class="envoy-demo" aria-label="Interactive Envoy meeting coordination demo">
+<p class="eyebrow">See Envoy in action</p>
+<h1>Three ways in. One Envoy. Your rules.</h1>
+<p class="subtitle">Watch a request become a booked meeting — without sharing calendars.</p>
+<div class="switcher" aria-label="Choose where the request starts">
+<button type="button" data-source="0" aria-pressed="false"><span class="tiny">✳</span>Your agent</button>
+<button type="button" data-source="1" aria-pressed="false"><span class="tiny">◉</span>You, in the app</button>
+<button type="button" data-source="2" aria-pressed="true"><span class="tiny">↗</span>Their agent</button>
+</div>
+<div class="stage-wrap">
+<svg viewBox="0 0 1200 585" role="img" aria-labelledby="graphic-title graphic-description" xmlns="http://www.w3.org/2000/svg">
+<title id="graphic-title">A meeting request travels through your Envoy</title>
+<desc id="graphic-description">Three possible request sources connect to your Envoy. Your Trust Center checks access before the booking is confirmed on both calendars, without exposing either calendar to agents.</desc>
+<defs>
+<radialGradient id="envoy-fill"><stop stop-color="#796df3"/><stop offset=".7" stop-color="#5a4bd7"/><stop offset="1" stop-color="#4c3cbd"/></radialGradient>
+<radialGradient id="halo"><stop stop-color="#c7b9ff" stop-opacity=".24"/><stop offset="1" stop-color="#9d87ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="line-grad" x1="0" x2="1"><stop stop-color="#aa99ff"/><stop offset="1" stop-color="#e4dcff"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#0f0b45" flood-opacity=".32"/></filter>
+<pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#aba1eb" opacity=".17"/></pattern>
+</defs>
+<rect width="1200" height="585" fill="url(#dots)" opacity=".85"/>
+<!-- Traces, deliberately behind the nodes -->
+<path id="route0" class="route" d="M 290 130 C 385 130 390 240 465 265"/>
+<path id="route1" class="route" d="M 290 290 C 365 290 395 290 465 290"/>
+<path id="route2" class="route" d="M 290 450 C 385 450 390 340 465 315"/>
+<path id="out0" class="route outbound" d="M 735 268 C 805 268 796 155 901 155"/>
+<path id="out1" class="route outbound" d="M 735 315 C 805 315 798 422 901 422"/>
+<circle r="5" fill="#ded1ff" class="particle" id="incoming-dot"><animateMotion id="incoming-motion" dur="1.35s" begin="indefinite" fill="freeze" path="M 290 450 C 385 450 390 340 465 315" /></circle>
+<circle r="5" fill="#92f1b8" class="particle" id="outgoing-dot-a"><animateMotion id="out-motion-a" dur="1.2s" begin="indefinite" fill="freeze" path="M 735 268 C 805 268 796 155 901 155" /></circle>
+<circle r="5" fill="#92f1b8" class="particle" id="outgoing-dot-b"><animateMotion id="out-motion-b" dur="1.2s" begin="indefinite" fill="freeze" path="M 735 315 C 805 315 798 422 901 422" /></circle>
+<!-- sources -->
+<g class="source-card" id="source0"><rect class="card-bg" x="35" y="83" width="255" height="94" rx="20"/><circle cx="73" cy="130" r="19" fill="#9b8cff25"/><path d="M 66 130 h14 M 73 123 v14" stroke="#cfc5ff" stroke-width="2.4" stroke-linecap="round"/><text x="107" y="126" class="label">Your agent</text><text x="107" y="148" class="sublabel">via Connect</text></g>
+<g class="source-card" id="source1"><rect class="card-bg" x="35" y="243" width="255" height="94" rx="20"/><circle cx="73" cy="290" r="19" fill="#9b8cff25"/><rect x="66" y="279" width="14" height="22" rx="3" stroke="#cfc5ff" stroke-width="2" fill="none"/><circle cx="73" cy="296" r="1.3" fill="#cfc5ff"/><text x="107" y="287" class="label">You</text><text x="107" y="309" class="sublabel">in the app</text></g>
+<g class="source-card selected" id="source2"><rect class="card-bg" x="35" y="403" width="255" height="94" rx="20"/><circle cx="73" cy="450" r="19" fill="#9b8cff25"/><path d="M 65 457 L 81 441 M 70 441 H 81 V 452" fill="none" stroke="#cfc5ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="107" y="446" class="label">Their agent</text><text x="107" y="468" class="sublabel">via Envoy Card</text></g>
+<!-- envoy, focal -->
+<circle cx="595" cy="291" r="173" fill="url(#halo)"/>
+<circle cx="595" cy="291" r="155" class="trust-orbit"/>
+<circle cx="595" cy="291" r="148" class="trust-halo" id="trust-halo" stroke="#f1d178" stroke-width="6" fill="none" filter="url(#glow)"/>
+<rect x="460" y="190" width="275" height="203" rx="47" fill="url(#envoy-fill)" stroke="#c0aeff88" stroke-width="1.5" filter="url(#shadow)"/>
+<circle cx="595" cy="258" r="29" fill="#c4b7ff24" stroke="#c5baff75"/>
+<path d="M 579 263 Q 595 238 611 263 Q 595 276 579 263Z" fill="none" stroke="#e6e0ff" stroke-width="3"/><circle cx="595" cy="258" r="5" fill="#e6e0ff"/>
+<text x="595" y="326" text-anchor="middle" class="center-label">Your Envoy</text>
+<text x="595" y="351" text-anchor="middle" class="center-sub">Coordinates under your rules</text>
+<!-- Trust badges -->
+<g id="trust-pill"><rect x="508" y="149" width="174" height="36" rx="18" fill="#f1cb6e"/><path d="M 529 160 l8 3 v7 q-4 6 -8 8 q-6 -3 -8 -8 v-7Z" fill="none" stroke="#6c4c1a" stroke-width="1.5"/><text x="546" y="173" font-weight="780" font-size="15" fill="#503d20">Trust Center</text></g>
+<g id="trust-check"><rect x="512" y="404" width="166" height="34" rx="17" fill="#183c44" stroke="#6bdfb7"/><text x="595" y="426" text-anchor="middle" fill="#a7f3cd" font-size="15" font-weight="700">✓ Access permitted</text></g>
+<!-- Calendar cards -->
+<g class="calendar-card" id="calendar0" filter="url(#shadow)"><rect x="901" y="85" width="260" height="164" rx="21" fill="#fbfaff"/><text x="927" y="117" class="calendar-title">Your calendar</text><path d="M 927 130 H 1134" stroke="#e4def7" stroke-width="1.5"/>
+<g class="ghost"><rect x="928" y="144" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="990" y="144" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="1052" y="144" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="928" y="181" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="990" y="181" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="1052" y="181" width="53" height="28" rx="7" fill="#eeeafd"/></g>
+<g class="confirmed"><rect x="925" y="148" width="210" height="67" rx="12" fill="#d9f9e7" stroke="#8adab0"/><text x="1030" y="176" text-anchor="middle" class="calendar-booked">✓ Meeting booked</text><text x="1030" y="196" text-anchor="middle" class="calendar-text">Added to your calendar</text></g></g>
+<g class="calendar-card" id="calendar1" filter="url(#shadow)"><rect x="901" y="352" width="260" height="164" rx="21" fill="#fbfaff"/><text x="927" y="383" class="calendar-title">Their calendar</text><path d="M 927 395 H 1134" stroke="#e4def7" stroke-width="1.5"/>
+<g class="ghost"><rect x="928" y="408" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="990" y="408" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="1052" y="408" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="928" y="445" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="990" y="445" width="53" height="28" rx="7" fill="#eeeafd"/><rect x="1052" y="445" width="53" height="28" rx="7" fill="#eeeafd"/></g>
+<g class="confirmed"><rect x="925" y="416" width="210" height="67" rx="12" fill="#d9f9e7" stroke="#8adab0"/><text x="1030" y="445" text-anchor="middle" class="calendar-booked">✓ Meeting booked</text><text x="1030" y="466" text-anchor="middle" class="calendar-text">Invitation received</text></g></g>
+<g id="booked-pill"><rect x="922" y="282" width="208" height="37" rx="18" fill="#19423d" stroke="#79dfac"/><text x="1026" y="306" text-anchor="middle" font-size="16" fill="#acffcd" font-weight="730">✓ Both calendars updated</text></g>
+<g id="outcome-note"><text x="595" y="527" text-anchor="middle" fill="#cfc8ff" font-size="16">No calendar details exposed to the requesting agent</text></g>
+</svg>
+</div>
+<div class="progress" role="presentation"><span class="bar" id="progress0"></span><span class="bar" id="progress1"></span><span class="bar" id="progress2"></span><span class="bar" id="progress3"></span></div>
+<div class="status" role="status" aria-live="polite"><strong id="stage-title">Request received</strong><span id="stage-detail">Their agent contacts your Envoy.</span></div>
+<p class="bottom-note">Your agent doesn't need everyone's calendar. It needs your Envoy.</p>
+</section>
+<script>
+(()=>{
+const sources=[{name:'Your agent',detail:'Your agent asks your Envoy through Connect.',path:'M 290 130 C 385 130 390 240 465 265'},{name:'You',detail:'You ask directly in the app.',path:'M 290 290 C 365 290 395 290 465 290'},{name:'Their agent',detail:'Their agent reaches you through your Envoy Card.',path:'M 290 450 C 385 450 390 340 465 315'}];
+const stages=[['Request received',s=>s.detail],['Trust Center checks access',()=> 'Your permissions determine whether the request can proceed.'],['Envoy coordinates',()=> 'Availability is resolved without exposing calendar details.'],['Meeting booked',()=> 'Both calendars are updated under your rules.']];
+const $=id=>document.getElementById(id);const buttons=[...document.querySelectorAll('[data-source]')];
+let source=2,stage=0,timer=null;
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function show(){
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===source)));
+ sources.forEach((s,i)=>{ $('source'+i).classList.toggle('selected',i===source);$('route'+i).classList.toggle('active',i===source&&stage>=0); });
+ $('incoming-motion').setAttribute('path',sources[source].path);
+ ['trust-pill','trust-check'].forEach(id=>$(id).classList.toggle('show',stage>=1));
+ $('trust-halo').classList.toggle('on',stage>=1);
+ ['out0','out1'].forEach(id=>$(id).classList.toggle('active',stage>=2));
+ ['calendar0','calendar1'].forEach(id=>$(id).classList.toggle('done',stage===3));
+ $('booked-pill').classList.toggle('show',stage===3);$('outcome-note').classList.toggle('show',stage>=2);
+ for(let i=0;i<4;i++) $('progress'+i).className='bar '+(i<stage?'done':i===stage?'active':'');
+ $('stage-title').textContent=stages[stage][0];$('stage-detail').textContent=stages[stage][1](sources[source]);
+ ['incoming-dot','outgoing-dot-a','outgoing-dot-b'].forEach(id=>$(id).classList.remove('go'));
+ if(!reduced){
+  if(stage===0){$('incoming-dot').classList.add('go');$('incoming-motion').beginElement();}
+  if(stage===2){$('outgoing-dot-a').classList.add('go');$('outgoing-dot-b').classList.add('go');$('out-motion-a').beginElement();$('out-motion-b').beginElement();}
+ }
+}
+function reset(i){source=i;stage=0;show();restart()}
+function advance(){stage++;if(stage===4){stage=0;source=(source+1)%3;}show();}
+function restart(){clearInterval(timer);if(!reduced)timer=setInterval(advance,2200)}
+buttons.forEach(b=>b.addEventListener('click',()=>reset(Number(b.dataset.source))));
+show();restart();
+const observer=new IntersectionObserver(entries=>{const visible=entries[0].isIntersecting; if(!visible)clearInterval(timer); else restart();},{threshold:.1});observer.observe(document.querySelector('.envoy-demo'));
+})();
+</script>
+</body>
+</html>
