@@ -100,7 +100,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
       <h3 className="text-card">Your Envoy applies your rules</h3>
       <p>
         Your Envoy handles the request under your rules, set in{' '}
-        <GuideLink href="/trust-and-control">Trust &amp; Control</GuideLink>. You decide who gets access to your
+        <GuideLink href="/trust-center">Trust &amp; Control</GuideLink>. You decide who gets access to your
         calendar and what they can do with it. The other agent never gets your calendar.
       </p>
 
@@ -112,7 +112,7 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         </li>
         <li>
           <strong>Your rules.</strong> Trust &amp; Control is where you control who gets access and what they can do.
-          How that access works is explained on <GuideLink href="/trust-and-control">Trust &amp; Control</GuideLink>.
+          How that access works is explained on <GuideLink href="/trust-center">Trust &amp; Control</GuideLink>.
         </li>
         <li>
           <strong>Your choice to publish.</strong> Your card is reachable only after you publish it.

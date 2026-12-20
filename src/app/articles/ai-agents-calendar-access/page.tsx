@@ -32,7 +32,7 @@ export default function AiAgentsCalendarAccessPage() {
       <p>
         Ask My Envoy is the trusted coordination layer between your agent and your network: your agent asks
         your Envoy, and your Envoy coordinates with each person through their{' '}
-        <GuideLink href="/trust-and-control">Trust Center</GuideLink>.
+        <GuideLink href="/trust-center">Trust Center</GuideLink>.
       </p>
       <p>
         Related:{' '}
@@ -115,7 +115,7 @@ export default function AiAgentsCalendarAccessPage() {
               <th className="py-3 pr-4 font-semibold text-ink-primary">What the other person has to do</th>
               <td className="py-3 pr-4">Share their availability some other way, such as a booking link or a poll</td>
               <td className="py-3">
-                Decide in their <GuideLink href="/trust-and-control">Trust Center</GuideLink> whom to approve. They
+                Decide in their <GuideLink href="/trust-center">Trust Center</GuideLink> whom to approve. They
                 don&apos;t need an Envoy of their own.
               </td>
             </tr>
@@ -157,7 +157,7 @@ export default function AiAgentsCalendarAccessPage() {
         </li>
         <li>
           The people you meet decide. Each person owns access in their{' '}
-          <GuideLink href="/trust-and-control">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
+          <GuideLink href="/trust-center">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
           need an Envoy of their own. Through the connector, an agent can read your network but can&apos;t change who
           can reach you.
         </li>

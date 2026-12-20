@@ -32,15 +32,13 @@ export default function ConnectPage() {
     <div>
       <section className="section-y bg-white">
         <Container>
-          <h1 className="page-title mb-10 text-center text-ink-primary">Connect your agent</h1>
+          <h1 className="page-title text-center text-ink-primary">Connect your agent</h1>
+          <p className="mx-auto mt-6 max-w-3xl text-center text-card text-ink-primary">Connect your agent in a few minutes.</p>
+          <p className="mx-auto mt-4 max-w-3xl text-center text-body text-copy-primary">
+            Add Ask My Envoy as a connector. Once the people in your network have established the trust connection, your agent can ask your Envoy to coordinate with them.
+          </p>
         </Container>
-        <Container className="grid items-start gap-10 lg:grid-cols-2">
-          <div>
-            <p className="text-card text-ink-primary">Connect your agent in a few minutes.</p>
-            <p className="mt-5 text-body text-copy-primary">
-              Add Ask My Envoy as a connector. Once the people in your network have established the trust connection, your agent can ask your Envoy to coordinate with them.
-            </p>
-          </div>
+        <Container className="mt-10">
           <div id="connector" className="card-dark">
             <p className="text-label font-semibold uppercase text-on-dark-muted">Connector address</p>
             <div className="mt-4"><MonoChip value={connectorAddress} /></div>
@@ -49,9 +47,7 @@ export default function ConnectPage() {
             </p>
             <p className="mt-3 text-label text-on-dark-muted">Setup took about three minutes in our test.</p>
           </div>
-        </Container>
-        <Container width="read">
-          <p className="mt-8 text-label text-copy-muted">Your agent → Your Envoy (Your rules) → Their Trust Center.</p>
+          <p className="mt-8 text-center text-label text-copy-muted">Your agent → Your Envoy (Your rules) → Their Trust Center.</p>
         </Container>
       </section>
 
@@ -109,14 +105,14 @@ export default function ConnectPage() {
             </div>
           </div>
           <p className="mt-8 text-center">
-            <Link href="/trust-and-control" className="font-semibold text-action-primary hover:underline">Read how Trust &amp; Control works →</Link>
+            <Link href="/trust-center" className="font-semibold text-action-primary hover:underline">Read how the Trust Center works →</Link>
           </p>
         </Container>
       </section>
 
       <section className="section-y section-standard bg-surface-soft">
         <Container width="read">
-          <h2 className="text-section text-center text-ink-primary">If something looks off</h2>
+          <h2 className="text-section text-center text-ink-primary">Frequently asked questions</h2>
           <div className="mt-7 w-full divide-y divide-line-default border-y border-line-default text-left">
             <div className="py-6">
               <h3 className="text-card text-ink-primary">I opened the address in my browser and saw code.</h3>
@@ -150,7 +146,7 @@ export default function ConnectPage() {
         </Container>
       </section>
 
-      <NextCard href="/envoy-card" title="Your Envoy card" line="Let other people's agents book you." />
+      <NextCard href="/envoy-card" title="Envoy Card" line="Your public invitation to connect and book a meeting." />
       <ClosingCta />
     </div>
   );

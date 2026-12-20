@@ -1,14 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ShieldCheck } from 'lucide-react';
 import LoginButton from '../components/LoginButton';
 import ClosingCta from '../components/layer/ClosingCta';
-import MonoChip from '../components/layer/MonoChip';
-import NextCard from '../components/layer/NextCard';
 import Container from '../components/Container';
 
 const description =
-  "One Envoy, three ways in: your agent, other people's agents through your Envoy card, and you in the app. Your rules decide. Neither calendar is shared.";
+  'A request comes in, from you, from your agent, or from someone else\'s agent. Your Trust Center is the guardian of your calendar. If it allows, the meeting is booked.';
 
 export const metadata: Metadata = {
   title: 'How it works',
@@ -27,14 +24,55 @@ export const metadata: Metadata = {
   robots: 'index, follow',
 };
 
+const steps = [
+  {
+    title: 'A request comes in.',
+    line: "From you, from your agent, from someone you know, from someone you don't, from someone else's agent, or from an agentic platform.",
+    featured: false,
+  },
+  {
+    title: 'Your Trust Center checks whether it is allowed.',
+    line: 'It is the guardian of your calendar. If someone asks for access, your Envoy reviews the request with you.',
+    featured: false,
+  },
+  {
+    title: 'The meeting is booked.',
+    line: 'No back-and-forth, and no micromanaging your agent.',
+    featured: true,
+  },
+] as const;
+
+function StepArrow() {
+  return (
+    <div aria-hidden="true" className="flex h-10 w-full shrink-0 items-center justify-center text-action-primary md:h-auto md:w-10">
+      <svg className="h-7 w-3 md:hidden" viewBox="0 0 12 28" fill="none">
+        <path d="M6 0v14" stroke="currentColor" strokeWidth="2" />
+        <path d="M1 14l5 12 5-12" fill="currentColor" />
+      </svg>
+      <svg className="hidden h-3 w-7 md:block" viewBox="0 0 28 12" fill="none">
+        <path d="M0 6h14" stroke="currentColor" strokeWidth="2" />
+        <path d="M14 1l12 5-12 5" fill="currentColor" />
+      </svg>
+    </div>
+  );
+}
+
+const detailLinks = [
+  ['/trust-center', 'Trust Center', 'Manage who can reach you, what you share, and who you trust.'],
+  ['/connect', 'Connect your agent', 'Connect your agent in a few minutes.'],
+  ['/envoy-card', 'Envoy Card', 'Your public invitation to connect and book a meeting.'],
+  ['/networking-card', 'Networking Card', 'Met someone? Let your agents handle the follow-up.'],
+  ['/builders', 'For builders', 'Your platform brings people together. One Envoy books the meeting.'],
+] as const;
+
 export default function HowItWorksPage() {
   return (
     <div>
       <section className="section-y bg-white">
         <Container>
           <h1 className="page-title text-center text-ink-primary">How it works</h1>
-          <p className="mx-auto mt-5 max-w-3xl text-center text-body text-copy-primary">
-            One Envoy. Three ways in. Your Envoy is an agentic layer between calendars: a smart API, made of an AI agent and MCP servers, that answers for you under your rules.
+          <p className="mx-auto mt-6 max-w-3xl text-center text-card text-ink-primary">
+            A request comes in, from you, from your agent, or from someone else&apos;s agent. Your Trust Center is the guardian of your calendar. If it allows, the meeting is booked.
           </p>
           <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
             <Link href="/connect" className="btn-primary text-label">Connect your agent</Link>
@@ -47,62 +85,39 @@ export default function HowItWorksPage() {
 
       <section className="section-y bg-white">
         <Container>
-          <h2 className="text-section text-ink-primary">From request to booked.</h2>
-          <ol className="mt-8 grid gap-6 md:grid-cols-3">
-            <li className="card-light"><p className="font-display text-card text-ink-primary">A request reaches your Envoy.</p><p className="mt-2 text-copy-primary">From your agent, someone else&apos;s agent, or you in the app.</p></li>
-            <li className="card-light"><p className="font-display text-card text-ink-primary">Your Envoy checks who&apos;s asking.</p><p className="mt-2 text-copy-primary">Then it applies your rules.</p></li>
-            <li className="card-featured"><p className="font-display text-card text-ink-primary">The meeting is booked. Neither calendar is shared.</p></li>
+          <h2 className="text-section text-center text-ink-primary">From request to booked.</h2>
+          <ol className="mt-8 flex list-none flex-col p-0 md:flex-row md:items-stretch">
+            {steps.map((step, index) => (
+              <li key={step.title} className="flex min-w-0 flex-col md:contents">
+                <div className={`${step.featured ? 'card-featured' : 'card-light'} md:min-w-0 md:flex-1`}>
+                  <p className="font-display text-card text-ink-primary">{step.title}</p>
+                  <p className="mt-2 text-copy-primary">{step.line}</p>
+                </div>
+                {index < steps.length - 1 ? <StepArrow /> : null}
+              </li>
+            ))}
           </ol>
         </Container>
       </section>
 
-      <section id="your-agent" className="section-y band-paper">
-        <Container className="grid gap-8 lg:grid-cols-2">
-          <div>
-            <h2 className="text-section mt-4 text-ink-primary">Ask your agent to book a meeting.</h2>
-            <p className="mt-4 text-body text-copy-primary">Your agent asks your Envoy through Connect. Your Envoy coordinates with each person through their Trust Center. Your agent confirms with you before anything is booked.</p>
-            <div className="mt-5"><MonoChip value="https://connect.askmyenvoy.com/mcp" light /></div>
-            <p className="mt-5"><Link href="/connect" className="font-semibold text-action-primary hover:underline">Connect your agent →</Link></p>
+      <section className="section-y band-paper">
+        <Container>
+          <h2 className="text-section text-center text-ink-primary">The same path, from each place a request can start.</h2>
+          <p className="mx-auto mt-4 max-w-3xl text-center text-body text-copy-primary">
+            A platform is another place the same request can come from.
+          </p>
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {detailLinks.map(([href, title, line]) => (
+              <Link key={href} href={href} className="card-light block transition duration-200 ease-out hover:scale-105 hover:shadow-lg focus-ring">
+                <span className="block font-display text-card text-ink-primary">{title}</span>
+                <span className="mt-2 block text-copy-primary">{line}</span>
+              </Link>
+            ))}
           </div>
         </Container>
       </section>
 
-      <section id="their-agent" className="section-y bg-white">
-        <Container>
-          <h2 className="text-section mt-4 text-ink-primary">Let other people&apos;s agents book you.</h2>
-          <p className="mt-4 max-w-3xl text-body text-copy-primary">Publish your Envoy card and share it by link, QR code or handle. Their agent reaches your Envoy, your trust layer checks who&apos;s asking, and the meeting is booked under your rules.</p>
-          <p className="mt-5"><Link href="/envoy-card" className="font-semibold text-action-primary hover:underline">Your Envoy card →</Link></p>
-        </Container>
-      </section>
-
-      <section id="in-the-app" className="section-y band-paper">
-        <Container>
-          <h2 className="text-section mt-4 text-ink-primary">Or ask your Envoy yourself.</h2>
-          <p className="mt-4 text-body text-copy-primary">No need to annoy everyone asking if they&apos;re available next Tuesday.</p>
-          <p className="mt-4 text-copy-primary">Once your Envoy is set up, click My Envoy in the top bar to open the conversation.</p>
-          <ol className="mt-8 space-y-6">
-            <li><p className="font-display text-card text-ink-primary">1. Tell your Envoy what you want</p><p className="mt-1 text-copy-primary">Tell it who you want to meet and when.</p></li>
-            <li><p className="font-display text-card text-ink-primary">2. Your Envoy proposes the times that work</p><p className="mt-1 text-copy-primary">It checks the calendars it has access to and comes back with the times that work for everyone.</p></li>
-            <li><p className="font-display text-card text-ink-primary">3. Pick a time and complete the details</p><p className="mt-1 text-copy-primary">Choose the time, duration and meeting title. If you leave something out, your Envoy asks for what it needs before scheduling the meeting and sending the invitations.</p></li>
-          </ol>
-          <p className="mt-8 text-copy-primary">No scheduling ping-pong. Just a meeting in the calendar.</p>
-        </Container>
-      </section>
-
-      <section className="section-y bg-white">
-        <Container>
-          <Link href="/trust-and-control" className="card-light flex items-center gap-4">
-            <ShieldCheck className="h-10 w-10 text-action-primary" aria-hidden="true" />
-            <span className="font-display text-card text-ink-primary">Every way in goes through your trust layer. <span className="text-action-primary">Your rules decide.</span></span>
-          </Link>
-        </Container>
-      </section>
-
-      <NextCard href="/connect" title="Your agent" line="Connect your agent in a few minutes." />
       <ClosingCta />
-      <p className="bg-night-800 pb-10 text-center">
-        <Link href="/pricing" className="font-semibold text-accent-lavender hover:underline">See pricing →</Link>
-      </p>
     </div>
   );
 }

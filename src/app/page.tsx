@@ -225,7 +225,7 @@ export default function Home() {
               </li>
             </ul>
             <p className="mt-6">
-              <Link href="/trust-and-control" className="font-semibold text-action-primary hover:underline">How Trust &amp; Control works →</Link>
+              <Link href="/trust-center" className="font-semibold text-action-primary hover:underline">How Trust &amp; Control works →</Link>
             </p>
           </div>
           <div className="card-light" aria-hidden="true">

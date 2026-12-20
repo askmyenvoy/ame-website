@@ -125,7 +125,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         <li>
           <strong>Your Envoy coordinates.</strong> Your agent asks your Envoy. Your Envoy coordinates with the people
           in your network who have established the trust connection, through each person&apos;s{' '}
-          <GuideLink href="/trust-and-control">Trust Center</GuideLink>, and offers free slots.
+          <GuideLink href="/trust-center">Trust Center</GuideLink>, and offers free slots.
         </li>
         <li>
           <strong>You choose and confirm.</strong> You pick a slot and confirm the slot and the title. Nothing is
@@ -147,7 +147,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
         <li>
           <strong>Free or busy only.</strong> Someone else&apos;s Envoy only sees whether you are free or busy for the
           requested period. It can&apos;t read your meeting titles, participants, descriptions or locations. See{' '}
-          <GuideLink href="/trust-and-control">How access works</GuideLink>.
+          <GuideLink href="/trust-center">How access works</GuideLink>.
         </li>
         <li>
           <strong>No Envoy needed.</strong> The people you meet don&apos;t need an Envoy of their own.

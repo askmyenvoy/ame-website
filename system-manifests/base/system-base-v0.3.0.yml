@@ -1,11 +1,24 @@
 system_version: v0.3.0
-date: 2026-12-18
+date: 2026-12-19
 components:
   frontend:
     askmyenvoy-website: v0.3.0
 
 notes: |
   Release Notes 0.3.0
+    - Removed Guides and Developer from the footer
+    - Restyled the Connect FAQ as an open list
+    - Moved `/developer` to `/builders`, redesigned the page as For builders, and redirected the old address
+    - Renamed the header label Developers to Builders
+    - Moved Learn to Articles, put every article under `/articles/`, and redirected `/guides` and the old article addresses
+    - Put Pricing before Articles in the header
+    - Revamped `/pricing` around Connect your calendar, Pay per booking, and For builders
+    - Kept unlimited bookings at €29 a month as an upgrade, explained in the pricing FAQ
+    - Renamed the Product menu to Envoy on desktop and mobile
+    - Set the Envoy menu to How it works, Trust Center, Connect your agent, Envoy Card, and Networking Card
+    - Renamed the Trust & Control page title to Trust Center and moved it from `/trust-and-control` to `/trust-center`, with a permanent redirect
+    - Added `/networking-card` with the title Networking Card and the lead "Met someone? Let your agents handle the follow-up."
+    - Updated internal links, the sitemap, and canonical URLs for the new Articles, Builders, Trust Center, and Networking Card addresses
 
   Release Notes 0.2.31
     - Redesigned the public site as one story and one look: the agentic layer between calendars

@@ -145,7 +145,7 @@ export default function CanChatgptScheduleMeetingsPage() {
         <li>Your own calendar still has to be connected to Ask My Envoy.</li>
         <li>
           The other person decides. Each person owns access in their{' '}
-          <GuideLink href="/trust-and-control">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
+          <GuideLink href="/trust-center">Trust Center</GuideLink> and decides whom to approve. They don&apos;t
           need an Envoy of their own.
         </li>
         <li>Your agent can see who is in your network. It cannot change who can reach you.</li>

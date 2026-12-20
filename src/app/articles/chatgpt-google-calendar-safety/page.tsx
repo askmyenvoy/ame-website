@@ -169,7 +169,7 @@ export default function ChatgptGoogleCalendarSafetyPage() {
       <p>
         The honest limit: your own calendar still has to be connected to Ask My Envoy. The people you meet don&apos;t
         hand their calendar to your agent. Each person owns access in their{' '}
-        <GuideLink href="/trust-and-control">Trust Center</GuideLink> and decides whom to approve. They don&apos;t need
+        <GuideLink href="/trust-center">Trust Center</GuideLink> and decides whom to approve. They don&apos;t need
         an Envoy of their own.
       </p>
       <p>You can also use your Envoy directly in the Ask My Envoy app. Same Envoy, same rules.</p>

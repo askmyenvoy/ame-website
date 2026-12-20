@@ -27,6 +27,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/trust-and-control',
+        destination: '/trust-center',
+        permanent: true,
+      },
+      {
         source: '/guides',
         destination: '/articles',
         permanent: true,
