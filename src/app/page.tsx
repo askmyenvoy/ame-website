@@ -13,7 +13,7 @@ import {
   User,
   UserSearch,
 } from 'lucide-react';
-import HeroDiagram from './components/layer/HeroDiagram';
+import EnvoyFlow from './components/layer/EnvoyFlow';
 import MonoChip from './components/layer/MonoChip';
 import Container from './components/Container';
 
@@ -67,7 +67,7 @@ export default function Home() {
             It quietly helps you with meetings. Your Trust Center guards your time.
           </p>
           <div className="mt-12">
-            <HeroDiagram />
+            <EnvoyFlow />
           </div>
         </Container>
       </section>
