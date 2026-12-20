@@ -23,7 +23,7 @@ This project is the public-facing Next.js application (content, SEO, and links i
 | UI | React 18, [Tailwind CSS](https://tailwindcss.com/) 3 |
 | Language | TypeScript |
 | Icons | Heroicons |
-| Runtime (containers) | Node 20 Alpine |
+| Runtime (containers) | Node 24 Alpine |
 | Tooling | ESLint, PostCSS, Autoprefixer |
 
 ## Prerequisites
@@ -34,7 +34,7 @@ This project is the public-facing Next.js application (content, SEO, and links i
 
 **Optional: run on the host**
 
-- Node.js 20+
+- Node.js 24
 - npm
 
 ## Configuration

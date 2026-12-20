@@ -1,5 +1,5 @@
 import "./globals.css";
-import { Inter, JetBrains_Mono, Montserrat } from "next/font/google";
+import localFont from "next/font/local";
 import { Metadata } from 'next';
 import { headers } from 'next/headers';
 import Header from './components/Header';
@@ -8,23 +8,23 @@ import ClsProbe from './components/ClsProbe';
 import SiteJsonLd from './components/SiteJsonLd';
 import { getWebsiteVersionLabel } from '@/lib/system-version';
 
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+const inter = localFont({
+  src: "./fonts/inter-latin.woff2",
+  weight: "400 600",
   variable: "--font-inter",
   display: "swap",
 });
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["600", "700"],
+const montserrat = localFont({
+  src: "./fonts/montserrat-latin.woff2",
+  weight: "600 700",
   variable: "--font-display",
   display: "swap",
 });
 
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["500"],
+const jetbrains = localFont({
+  src: "./fonts/jetbrains-mono-latin.woff2",
+  weight: "500",
   variable: "--font-mono",
   display: "swap",
 });

@@ -1,5 +1,5 @@
 # Development stage
-FROM node:20-alpine AS development
+FROM node:24-alpine AS development
 
 WORKDIR /app
 
@@ -19,7 +19,7 @@ ENV NODE_ENV=development
 CMD ["npm", "run", "dev"]
 
 # Build stage
-FROM node:20-alpine AS builder
+FROM node:24-alpine AS builder
 
 WORKDIR /app
 
@@ -38,7 +38,7 @@ COPY . .
 RUN npm run build
 
 # Production stage - ultra-optimized for size
-FROM node:20-alpine AS production
+FROM node:24-alpine AS production
 
 # Install only essential packages
 RUN apk add --no-cache dumb-init
