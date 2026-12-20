@@ -10,6 +10,10 @@ notes: |
     - Updated eslint-config-next to 15.5.31 to match Next.js
     - Moved the Docker image from Node.js 20 to Node.js 24
     - Updated the Node.js TypeScript types from 20 to 24
+    - Self-hosted the Inter, Montserrat, and JetBrains Mono fonts so the Docker build no longer depends on Google Fonts
+    - On `/articles/how-can-an-ai-agent-book-a-meeting-with-you`, replaced the three remaining Trust & Control labels with Trust Center
+    - Updated Tailwind CSS, PostCSS, Autoprefixer, TypeScript, and the React 18 type packages to their latest compatible versions
+    - Applied the remaining non-breaking security updates in the dependency tree
 
   Release Notes 0.3.4
     - Set the homepage title to "Your Envoy is the agentic trust layer between calendars."
