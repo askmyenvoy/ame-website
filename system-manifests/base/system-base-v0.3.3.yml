@@ -6,6 +6,16 @@ components:
 
 notes: |
   Release Notes 0.3.3
+    - Opened the mobile menu as a full panel under the header, with every item shown in full: title and line
+    - Reduced the Envoy menu to How it works and Trust Center on desktop and mobile
+    - On articles, placed On this page in a left column on screens 1024px and wider, and kept it sticky beside the article
+    - Ended Trust Center, Connect, Envoy Card, Networking Card, and How it works with one closing band: Choose where to start
+    - On Connect, moved No agent? Use your Envoy in the app into a light section in the page body
+    - Added a static Networking Card illustration on `/networking-card`
+    - Updated the Networking Card line to "Met someone? His agent reaches you to book the follow-up."
+    - Set the article ending line to "Your Envoy is the smart agentic layer between calendars. Agents book through it, under your rules."
+    - Replaced "smart API" with "smart agentic layer between calendars" in two articles and their descriptions
+    - On How it works, kept the opening title and lead, removed the two opening buttons, and removed the five-card section
 
   Release Notes 0.3.2
     - Added four progress bars and a step line under the homepage hero flow, kept in sync with the animation and the source buttons

@@ -16,10 +16,10 @@ import MonoChip from './components/layer/MonoChip';
 import StartChoice from './components/layer/StartChoice';
 import Container from './components/Container';
 
-const pageTitle = 'Ask My Envoy: the agentic layer between calendars';
+const pageTitle = 'Ask My Envoy: the agentic trust layer between calendars';
 const pageDescription =
-  'Your Envoy is the smart agentic layer between calendars. It quietly helps you with meetings. Your Trust Center guards your time.';
-const ogTitle = 'The agentic layer between calendars. | Ask My Envoy';
+  'Your Envoy is the agentic trust layer between calendars. It quietly helps you with meetings. Your Trust Center guards your time.';
+const ogTitle = 'The agentic trust layer between calendars. | Ask My Envoy';
 const ogDescription = 'The trusted coordination layer between your agent and your network.';
 
 export const metadata: Metadata = {
@@ -60,7 +60,7 @@ export default function Home() {
         <div className="dot-grid pointer-events-none absolute inset-0" aria-hidden="true" />
         <Container className="relative text-center">
           <h1 className="text-page mx-auto max-w-5xl text-white">
-            Your Envoy is the smart agentic layer between calendars.
+            Your Envoy is the agentic trust layer between calendars.
           </h1>
           <p className="mx-auto mt-5 max-w-3xl text-body text-on-dark-muted">
             It quietly helps you with meetings. Your Trust Center guards your time.

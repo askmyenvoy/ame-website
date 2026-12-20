@@ -8,12 +8,12 @@ import {
 
 const article = {
   headline: "How can someone's AI agent book a meeting with you?",
-  seoTitle: "How Someone's AI Agent Can Book a Meeting With You",
+  seoTitle: "How Someone's AI Agent Can Book a Meeting With You | Ask My Envoy",
   description:
     "Share your public Envoy card. Other people's agents can book a meeting with you through it, under your rules, without seeing your calendar.",
   canonical: 'https://askmyenvoy.com/articles/how-can-an-ai-agent-book-a-meeting-with-you',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-20',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -32,15 +32,15 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         meeting. If you use an AI agent yourself, you may soon hear from someone else&apos;s. The question is how that
         request should reach you.
       </p>
-      <p>Below is the wrong way and the right way, followed by how a public Envoy card works.</p>
+      <p>Below is how it usually works today, then the better way, followed by how a public Envoy card works.</p>
       <p>Ask My Envoy is the trusted coordination layer between your agent and your network.</p>
 
       <h2 className="text-section text-section">
-        The wrong way: handing out calendar access
+        How it usually works today: handing out calendar access
       </h2>
       <p>
         The obvious fix is to give the other person&apos;s agent access to your calendar, or to connect the two agents
-        straight to each other&apos;s calendars. It looks simple, and it is the wrong trade.
+        straight to each other&apos;s calendars. It looks simple, and it gives away more than a meeting needs.
       </p>
       <ul className="list-disc space-y-2 pl-5">
         <li>
@@ -57,21 +57,21 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         </li>
       </ul>
       <p>
-        Wiring agents straight to calendars also puts the burden on the wrong side. The person asking for a meeting
+        Wiring agents straight to calendars also puts the burden on the person being asked. The person asking for a meeting
         shouldn&apos;t need your calendar, and you shouldn&apos;t have to hand it to every agent that asks.
       </p>
 
-      <h2 className="text-section">The right way: an agentic layer in between</h2>
+      <h2 className="text-section">The better way: an agentic trust layer in between</h2>
       <p>
         The better setup puts something between the two calendars that speaks for you: your Envoy. The other agent
         talks to your Envoy, and your Envoy deals with your calendar. Your calendar stays where it is.
       </p>
       <p>
-        Your Envoy is the smart agentic layer between calendars, made of an AI agent and MCP servers, that
+        Your Envoy is the agentic trust layer between calendars, made of an AI agent and MCP servers, that
         answers for you under your rules.
       </p>
       <p>
-        Think of it as the smart agentic layer between two calendars. It isn&apos;t a plain endpoint. It&apos;s an AI agent with its
+        Think of it as the agentic trust layer between two calendars. It isn&apos;t a plain endpoint. It&apos;s an AI agent with its
         own MCP servers that understands the request, checks who&apos;s asking, and books only what your rules allow.
         Neither calendar is ever shared.
       </p>
