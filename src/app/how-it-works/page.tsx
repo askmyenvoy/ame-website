@@ -108,7 +108,7 @@ export default function HowItWorksPage() {
           </p>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {detailLinks.map(([href, title, line]) => (
-              <Link key={href} href={href} className="card-light block transition duration-200 ease-out hover:scale-105 hover:shadow-lg focus-ring">
+              <Link key={href} href={href} className="card-light block transition duration-200 ease-out hover:scale-[1.03] hover:shadow-lg focus-ring">
                 <span className="block font-display text-card text-ink-primary">{title}</span>
                 <span className="mt-2 block text-copy-primary">{line}</span>
               </Link>
