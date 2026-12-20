@@ -50,6 +50,7 @@ export function buildReferenceArticleMetadata(
   const imagePath = config.image ?? DEFAULT_OG_IMAGE;
   const imageAlt = config.imageAlt ?? DEFAULT_OG_IMAGE_ALT;
   const ogLocale = openGraphLocale(config.language);
+  const socialTitle = `${config.metaTitle} | Ask My Envoy`;
 
   const alternates = config.hreflang
     ? buildExplanationPageAlternates(config.hreflang.page, config.hreflang.locale)
@@ -62,7 +63,7 @@ export function buildReferenceArticleMetadata(
     openGraph: {
       type: 'article',
       url: config.canonical,
-      title: config.metaTitle,
+      title: socialTitle,
       description: config.description,
       locale: ogLocale,
       ...(config.hreflang
@@ -79,7 +80,7 @@ export function buildReferenceArticleMetadata(
     },
     twitter: {
       card: 'summary_large_image',
-      title: config.metaTitle,
+      title: socialTitle,
       description: config.description,
       images: [imagePath],
     },

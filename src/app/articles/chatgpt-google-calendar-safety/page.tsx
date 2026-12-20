@@ -11,10 +11,10 @@ const article = {
   headline: 'Is it safe to connect ChatGPT to Google Calendar?',
   seoTitle: 'Is ChatGPT safe with Google Calendar? | Ask My Envoy',
   description:
-    'Connecting ChatGPT to Google Calendar is mostly safe if you know what you grant. What it can read, what write access risks, and when to skip it.',
+    'Read access lets ChatGPT see your events, attendees, and meeting links. Write access can change events and reach other people\'s inboxes. What to check before you connect.',
   canonical: 'https://askmyenvoy.com/articles/chatgpt-google-calendar-safety',
   datePublished: '2026-12-06',
-  dateModified: '2026-12-06',
+  dateModified: '2026-12-20',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 

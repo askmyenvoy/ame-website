@@ -33,11 +33,11 @@ const staticPages: Array<{ path: string; lastModified: string }> = [
 const guideArticles: Array<{ path: string; lastModified: string }> = [
   { path: '/articles/ai-agents-calendar-access', lastModified: '2026-12-06' },
   { path: '/articles/can-chatgpt-schedule-meetings', lastModified: '2026-12-06' },
-  { path: '/articles/chatgpt-google-calendar-safety', lastModified: '2026-12-06' },
+  { path: '/articles/chatgpt-google-calendar-safety', lastModified: '2026-12-20' },
   { path: '/articles/google-calendar-mcp-for-scheduling', lastModified: '2026-12-06' },
   { path: '/articles/can-claude-send-calendar-invites', lastModified: '2026-12-16' },
-  { path: '/articles/agent-to-agent-meeting-scheduling', lastModified: '2026-12-16' },
-  { path: '/articles/how-can-an-ai-agent-book-a-meeting-with-you', lastModified: '2026-12-16' },
+  { path: '/articles/agent-to-agent-meeting-scheduling', lastModified: '2026-12-20' },
+  { path: '/articles/how-can-an-ai-agent-book-a-meeting-with-you', lastModified: '2026-12-20' },
 ];
 
 const pages = [

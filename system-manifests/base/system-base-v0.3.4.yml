@@ -6,6 +6,16 @@ components:
 
 notes: |
   Release Notes 0.3.4
+    - Set the homepage title to "Your Envoy is the agentic trust layer between calendars."
+    - Set the homepage page title to "Ask My Envoy: the agentic trust layer between calendars"
+    - Set the homepage description to "Your Envoy is the agentic trust layer between calendars. It quietly helps you with meetings. Your Trust Center guards your time."
+    - Set the homepage Open Graph and Twitter title to "The agentic trust layer between calendars. | Ask My Envoy"
+    - Set the article ending heading to "The agentic trust layer between calendars."
+    - Set the article ending line to "Your Envoy is the agentic trust layer between calendars. Agents book through it, under your rules."
+    - On `/articles/agent-to-agent-meeting-scheduling`, described calendar trading as how it usually works today, and set the description and Envoy wording to "the agentic trust layer"
+    - On `/articles/how-can-an-ai-agent-book-a-meeting-with-you`, described handing out calendar access as how it usually works today, set the better-way heading to "The better way: an agentic trust layer in between", and set the SEO title to "How Someone's AI Agent Can Book a Meeting With You | Ask My Envoy"
+    - Set the Open Graph and Twitter titles on `/articles/booking-links-and-meeting-coordination`, `/articles/cost-of-meeting-coordination`, and `/articles/meeting-coordination` to the page title followed by " | Ask My Envoy"
+    - Updated the last-modified dates for the two rewritten articles and for the ChatGPT Google Calendar safety article
 
   Release Notes 0.3.3
     - Opened the mobile menu as a full panel under the header, with every item shown in full: title and line

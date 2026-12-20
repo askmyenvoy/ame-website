@@ -61,6 +61,11 @@ export default function ConnectPage() {
           <p className="mx-auto mt-8 max-w-3xl text-center text-copy-primary">
             Other agents that support MCP connectors can use the same address. Some agents limit which connectors you can add.
           </p>
+          <p className="mt-8 text-center">
+            <Link href="/articles/google-calendar-mcp-for-scheduling" className="font-semibold text-action-primary hover:underline">
+              Using a Google Calendar MCP server? See what it does and what it doesn&apos;t →
+            </Link>
+          </p>
         </Container>
       </section>
 

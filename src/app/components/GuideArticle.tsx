@@ -126,8 +126,8 @@ export function GuideArticle({
         <div className="card-dark grid items-center gap-6 md:grid-cols-[180px_1fr]">
           <p className="font-display text-body text-white">Your Envoy</p>
           <div>
-            <p className="font-display text-card text-white">The agentic layer between calendars.</p>
-            <p className="mt-2 text-on-dark-muted">Your Envoy is the smart agentic layer between calendars. Agents book through it, under your rules.</p>
+            <p className="font-display text-card text-white">The agentic trust layer between calendars.</p>
+            <p className="mt-2 text-on-dark-muted">Your Envoy is the agentic trust layer between calendars. Agents book through it, under your rules.</p>
             <div className="mt-4 flex flex-col gap-3 sm:flex-row">
               <LoginButton className="!h-10 !rounded-xl">Get my Envoy</LoginButton>
               <Link href={secondary.href} className="btn-secondary-dark text-label !h-10">{secondary.label}</Link>

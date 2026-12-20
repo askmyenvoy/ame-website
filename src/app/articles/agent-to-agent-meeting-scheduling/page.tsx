@@ -11,10 +11,10 @@ const article = {
   headline: 'Can AI agents schedule meetings with each other?',
   seoTitle: 'Can AI agents schedule meetings with each other? | Ask My Envoy',
   description:
-    'Yes, if they trade calendars. The better way: an Envoy, the smart agentic layer between two calendars, so agents agree a time under your rules.',
+    'Yes, if they trade calendars. The better way: an Envoy, the agentic trust layer between two calendars, so agents agree a time under your rules.',
   canonical: 'https://askmyenvoy.com/articles/agent-to-agent-meeting-scheduling',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-20',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -25,13 +25,13 @@ export default function AgentToAgentMeetingSchedulingPage() {
     <GuideArticle config={article}>
       <p>
         <strong>Short answer:</strong> Technically, yes, if you give each other&apos;s agents access to your calendars.
-        That&apos;s the wrong way: every agent you deal with ends up holding a calendar. The right way is an Envoy in
+        That&apos;s how it usually works today, and every agent you deal with ends up holding a calendar. The better way is an Envoy in
         between. Your agent asks your Envoy, and someone else&apos;s agent books a meeting with you through your public
-        Envoy card. Your Envoy is the smart agentic layer between calendars, made of an AI agent and MCP servers,
+        Envoy card. Your Envoy is the agentic trust layer between calendars, made of an AI agent and MCP servers,
         that answers for you under your rules.
       </p>
       <p>
-        Think of it as the smart agentic layer between two calendars. It isn&apos;t a plain endpoint. It&apos;s an AI agent with its
+        Think of it as the agentic trust layer between two calendars. It isn&apos;t a plain endpoint. It&apos;s an AI agent with its
         own MCP servers that understands the request, checks who&apos;s asking, and books only what your rules allow.
         Neither calendar is ever shared.
       </p>
@@ -55,7 +55,7 @@ export default function AgentToAgentMeetingSchedulingPage() {
       </p>
       <p>
         So your agent sees your calendar, and the other person&apos;s agent sees theirs. Giving each agent the other
-        person&apos;s calendar would close that gap, and that is the wrong way: every agent you deal with ends up
+        person&apos;s calendar would close that gap, and that is how it usually works today: every agent you deal with ends up
         holding a calendar.
       </p>
       <p>
@@ -63,9 +63,9 @@ export default function AgentToAgentMeetingSchedulingPage() {
         account doesn&apos;t include … finding times when other people are free.&quot;
       </p>
 
-      <h3 className="text-card">Trading calendars is the wrong way</h3>
+      <h3 className="text-card">Trading calendars is how it usually works today</h3>
       <p>
-        The wrong way is for two agents to hand each other their calendars. Each person would be exposing far more than
+        The usual way is for two agents to hand each other their calendars. Each person would be exposing far more than
         a time. Calendars hold attendee names, email addresses, locations and meeting links. For what a connection can
         read, see{' '}
         <GuideLink href="/articles/chatgpt-google-calendar-safety">
