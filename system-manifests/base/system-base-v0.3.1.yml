@@ -6,7 +6,18 @@ components:
 
 notes: |
   Release Notes 0.3.1
-
+    - Redesigned the homepage as one shorter story: hero, Why it exists, What an Envoy is, Ways to reach your Envoy, Trust Center, For builders, and a closing choice
+    - Set the homepage title to "Your Envoy is the smart agentic layer between calendars." and the lead to "It quietly helps you with meetings. Your Trust Center guards your time."
+    - Replaced the homepage hero diagram with an animated flow: a request starts from your agent, you in the app, or their agent, Trust Center checks access, then both calendars are booked
+    - Let visitors choose where the request starts, and pause the animation when it is off screen or when reduced motion is on
+    - Centered Why it exists, retitled the two cards, and put that section on a white background
+    - Gave What an Envoy is a light background
+    - Centered the Ways to reach your Envoy heading
+    - Replaced the Trust Center illustration with a three-step check: who's asking, on your trusted list, then they can book or they send a request
+    - Removed the homepage feature strip, the three booking steps, and the articles cards
+    - Shortened For builders on the homepage to one heading, one line, and a link
+    - Replaced the homepage closing band with three starting points: Connect your agent, For builders, and Get your Envoy
+    - Updated the homepage description
 
   Release Notes 0.3.0
     - Removed Guides and Developer from the footer
