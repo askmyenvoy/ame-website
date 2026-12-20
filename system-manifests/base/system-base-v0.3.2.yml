@@ -6,6 +6,13 @@ components:
 
 notes: |
   Release Notes 0.3.2
+    - Added four progress bars and a step line under the homepage hero flow, kept in sync with the animation and the source buttons
+    - On screens up to 680px wide, stacked the hero flow vertically so every card stays visible: sources on top, Your Envoy in the middle, and both calendars side by side
+    - Made the header logo smaller on mobile
+    - Removed the For builders link from What an Envoy is on the homepage
+    - Made the homepage closing cards bump forward 3% on hover
+    - Softened the How it works card hover from 5% to 3%
+    - Fixed a production build error in the hero flow
 
   Release Notes 0.3.1
     - Redesigned the homepage as one shorter story: hero, Why it exists, What an Envoy is, Ways to reach your Envoy, Trust Center, For builders, and a closing choice

@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState, type RefObject } from 'react';
 
+
 const sources = [
   {
     name: 'Your agent',
@@ -234,7 +235,7 @@ const verticalLayout: FlowLayout = {
   note: { x: 280, y: 930 },
 };
 
-type MotionRef = RefObject<SVGAnimateMotionElement | null>;
+type MotionRef = RefObject<SVGAnimateMotionElement>;
 
 type DiagramProps = {
   layout: FlowLayout;
