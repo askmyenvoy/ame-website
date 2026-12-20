@@ -318,6 +318,9 @@
   width: 100%;
   overflow-x: auto;
 }
+.envoy-flow-stage-vertical {
+  display: none;
+}
 .envoy-flow-progress {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -439,7 +442,7 @@
   stroke-width: 2;
   stroke-dasharray: 7 11;
   opacity: 0.22;
-  transform-origin: 595px 291px;
+  transform-origin: center;
   animation: envoy-flow-orbit 38s linear infinite;
 }
 @keyframes envoy-flow-orbit {
@@ -481,8 +484,15 @@
     padding: 8px 10px;
     font-size: 12px;
   }
-  .envoy-flow svg {
-    min-width: 720px;
+  .envoy-flow-stage-horizontal {
+    display: none;
+  }
+  .envoy-flow-stage-vertical {
+    display: block;
+    overflow-x: visible;
+  }
+  .envoy-flow-stage-vertical svg {
+    min-width: 0;
   }
   .envoy-flow-progress {
     max-width: none;

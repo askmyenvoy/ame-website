@@ -248,7 +248,7 @@ export default function Home() {
                 <Link
                   key={card.href}
                   href={card.href}
-                  className="block rounded-[20px] border border-accent-lavender/40 bg-night-card p-6 transition hover:-translate-y-0.5 focus-ring md:p-8"
+                  className="block rounded-[20px] border border-accent-lavender/40 bg-night-card p-6 transition duration-200 ease-out hover:scale-[1.03] focus-ring md:p-8"
                 >
                   <Icon className="h-6 w-6 text-accent-lavender" aria-hidden="true" />
                   <p className="mt-4 font-display text-card font-semibold text-white">{card.title}</p>
