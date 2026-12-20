@@ -111,11 +111,15 @@ export function GuideArticle({
           </p>
         </Container>
       </section>
-      <Container width="read" className="grid gap-8">
-        <ArticleToc targetId="guide-body" label="On this page" />
-        <article id="guide-body" className="article-prose text-body text-copy-primary">
-          {children}
-        </article>
+      <Container width="read" className="lg:!max-w-[1120px]">
+        <div className="grid gap-8 lg:grid-cols-[240px_minmax(0,1fr)] lg:items-start lg:gap-12">
+          <div className="lg:sticky lg:top-24">
+            <ArticleToc targetId="guide-body" label="On this page" />
+          </div>
+          <article id="guide-body" className="article-prose min-w-0 text-body text-copy-primary">
+            {children}
+          </article>
+        </div>
       </Container>
       <section className="section-y">
         <Container>
@@ -123,7 +127,7 @@ export function GuideArticle({
           <p className="font-display text-body text-white">Your Envoy</p>
           <div>
             <p className="font-display text-card text-white">The agentic layer between calendars.</p>
-            <p className="mt-2 text-on-dark-muted">Your Envoy is a smart API between calendars. Agents book through it, under your rules.</p>
+            <p className="mt-2 text-on-dark-muted">Your Envoy is the smart agentic layer between calendars. Agents book through it, under your rules.</p>
             <div className="mt-4 flex flex-col gap-3 sm:flex-row">
               <LoginButton className="!h-10 !rounded-xl">Get my Envoy</LoginButton>
               <Link href={secondary.href} className="btn-secondary-dark text-label !h-10">{secondary.label}</Link>

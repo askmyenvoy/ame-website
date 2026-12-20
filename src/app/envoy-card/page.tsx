@@ -2,8 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { EyeOff, ShieldCheck } from 'lucide-react';
 import LoginButton from '../components/LoginButton';
-import ClosingCta from '../components/layer/ClosingCta';
-import NextCard from '../components/layer/NextCard';
+import StartChoice from '../components/layer/StartChoice';
 import Container from '../components/Container';
 
 const description = 'Your public invitation to connect and book a meeting.';
@@ -148,8 +147,7 @@ export default function EnvoyCardPage() {
         </Container>
       </section>
 
-      <NextCard href="/networking-card" title="Networking Card" line="Met someone? Let your agents handle the follow-up." />
-      <ClosingCta />
+      <StartChoice />
     </div>
   );
 }

@@ -4,7 +4,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState } from 'react';
-import { Bot, ChevronDown, Handshake, Menu, QrCode, ShieldCheck, Workflow, X } from 'lucide-react';
+import { createPortal } from 'react-dom';
+import { ChevronDown, Menu, ShieldCheck, Workflow, X } from 'lucide-react';
 import LoginButton from './LoginButton';
 import Container from './Container';
 
@@ -12,7 +13,7 @@ const productItems = [
   {
     href: '/how-it-works',
     title: 'How it works',
-    line: 'One Envoy, three ways in.',
+    line: 'A request comes in. If your Trust Center allows it, the meeting is booked.',
     icon: Workflow,
   },
   {
@@ -21,42 +22,43 @@ const productItems = [
     line: 'Manage who can reach you, what you share, and who you trust.',
     icon: ShieldCheck,
   },
-  {
-    href: '/connect',
-    title: 'Connect your agent',
-    line: 'Connect your agent in a few minutes.',
-    icon: Bot,
-  },
-  {
-    href: '/envoy-card',
-    title: 'Envoy Card',
-    line: 'Your public invitation to connect and book a meeting.',
-    icon: QrCode,
-  },
-  {
-    href: '/networking-card',
-    title: 'Networking Card',
-    line: 'Met someone? Let your agents handle the follow-up.',
-    icon: Handshake,
-  },
 ] as const;
 
-const productPaths = productItems.map((item) => item.href);
+const productPaths = ['/how-it-works', '/trust-center', '/connect', '/envoy-card', '/networking-card'];
 
-function isActivePath(pathname: string, href: string) {
-  return pathname === href;
-}
+const moreItems = [
+  {
+    href: '/builders',
+    title: 'Builders',
+    line: 'Your platform brings people together. One Envoy books the meeting.',
+  },
+  {
+    href: '/pricing',
+    title: 'Pricing',
+    line: 'Connect your calendar for free, or get your Envoy and pay per booking.',
+  },
+  {
+    href: '/articles',
+    title: 'Articles',
+    line: 'Plain answers about AI agents and calendars.',
+  },
+] as const;
 
 export default function Header() {
   const pathname = usePathname();
   const [productOpen, setProductOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const panelId = useId();
   const mobileId = useId();
   const productRef = useRef<HTMLDivElement>(null);
   const mobileRef = useRef<HTMLDivElement>(null);
-  const productActive = productPaths.includes(pathname as (typeof productPaths)[number]);
+  const productActive = productPaths.includes(pathname);
   const articlesActive = pathname === '/articles' || pathname.startsWith('/articles/');
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   useEffect(() => {
     setProductOpen(false);
@@ -114,6 +116,54 @@ export default function Header() {
       active ? 'text-white underline decoration-accent-lavender decoration-2 underline-offset-8' : 'text-on-dark-muted hover:text-white'
     }`;
 
+  const mobileMenu =
+    mounted && mobileOpen
+      ? createPortal(
+          <div
+            id={mobileId}
+            ref={mobileRef}
+            className="fixed inset-x-0 bottom-0 top-[72px] z-40 overflow-y-auto bg-night-800 px-5 py-6 lg:hidden"
+          >
+            <p className="eyebrow text-on-dark-muted">Envoy</p>
+            <div className="mt-3 space-y-2">
+              {productItems.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="block rounded-2xl px-2 py-3 focus-ring"
+                  onClick={() => setMobileOpen(false)}
+                >
+                  <span className="block font-semibold text-white">{item.title}</span>
+                  <span className="mt-1 block text-label text-on-dark-muted">{item.line}</span>
+                </Link>
+              ))}
+            </div>
+            <div className="mt-4 space-y-1 border-t border-white/10 pt-4">
+              {moreItems.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="block rounded-2xl px-2 py-3 focus-ring"
+                  onClick={() => setMobileOpen(false)}
+                >
+                  <span className="block font-semibold text-white">{item.title}</span>
+                  <span className="mt-1 block text-label text-on-dark-muted">{item.line}</span>
+                </Link>
+              ))}
+              <LoginButton
+                variant="text"
+                className="!flex !h-auto !w-full !flex-col !items-start !justify-start !rounded-2xl !px-2 !py-3 !text-left"
+                onClick={() => setMobileOpen(false)}
+              >
+                <span className="block font-semibold text-white">Sign in</span>
+                <span className="mt-1 block text-label text-on-dark-muted">Open Ask My Envoy in the app.</span>
+              </LoginButton>
+            </div>
+          </div>,
+          document.body,
+        )
+      : null;
+
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-night-800/95 text-white backdrop-blur-md">
       <Container className="flex h-[72px] items-center justify-between gap-4">
@@ -150,9 +200,9 @@ export default function Header() {
             {productOpen ? (
               <div
                 id={panelId}
-                className="absolute left-0 top-full z-50 w-[560px] rounded-[20px] border border-white/15 bg-night-800 p-4 shadow-lg"
+                className="absolute left-0 top-full z-50 w-[380px] rounded-[20px] border border-white/15 bg-night-800 p-4 shadow-lg"
               >
-                <div className="grid grid-cols-2 gap-2">
+                <div className="grid gap-2">
                   {productItems.map((item) => {
                     const Icon = item.icon;
                     return (
@@ -171,14 +221,6 @@ export default function Header() {
                       </Link>
                     );
                   })}
-                </div>
-                <div className="mt-3 flex items-center justify-between gap-4 border-t border-white/10 px-2 pt-3">
-                  <Link href="/getting-started" className="text-label font-semibold text-accent-lavender hover:underline focus-ring">
-                    Get started →
-                  </Link>
-                  <p className="text-right text-label text-on-dark-muted">
-                    Your agent doesn&apos;t need everyone&apos;s calendar. It needs your Envoy.
-                  </p>
                 </div>
               </div>
             ) : null}
@@ -210,32 +252,7 @@ export default function Header() {
           </button>
         </div>
       </Container>
-
-      {mobileOpen ? (
-        <div
-          id={mobileId}
-          ref={mobileRef}
-          className="fixed inset-0 top-[72px] z-40 overflow-y-auto bg-night-800 px-5 py-6 lg:hidden"
-        >
-          <p className="eyebrow text-on-dark-muted">Envoy</p>
-          <div className="mt-3 space-y-2">
-            {productItems.map((item) => (
-              <Link key={item.href} href={item.href} className="block rounded-2xl px-2 py-3 focus-ring" onClick={() => setMobileOpen(false)}>
-                <span className="block font-semibold text-white">{item.title}</span>
-                <span className="mt-1 block text-label text-on-dark-muted">{item.line}</span>
-              </Link>
-            ))}
-          </div>
-          <div className="mt-4 space-y-1 border-t border-white/10 pt-4">
-            <Link href="/builders" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Builders</Link>
-            <Link href="/pricing" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Pricing</Link>
-            <Link href="/articles" className="block py-3 text-body text-white focus-ring" onClick={() => setMobileOpen(false)}>Articles</Link>
-            <LoginButton variant="text" className="!px-0 !py-3 !text-body !text-on-dark-muted" onClick={() => setMobileOpen(false)}>
-              Sign in
-            </LoginButton>
-          </div>
-        </div>
-      ) : null}
+      {mobileMenu}
     </header>
   );
 }

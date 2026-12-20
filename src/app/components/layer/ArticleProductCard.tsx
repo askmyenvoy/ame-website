@@ -21,7 +21,7 @@ export default function ArticleProductCard({
         <p className="mt-2 text-on-dark-muted">
           {french
             ? 'Votre Envoy est une API intelligente entre les agendas. Les agents réservent à travers lui, selon vos règles.'
-            : 'Your Envoy is a smart API between calendars. Agents book through it, under your rules.'}
+            : 'Your Envoy is the smart agentic layer between calendars. Agents book through it, under your rules.'}
         </p>
         <div className="mt-4 flex flex-col gap-3 sm:flex-row">
           <LoginButton className="!h-10 !rounded-xl">Get my Envoy</LoginButton>

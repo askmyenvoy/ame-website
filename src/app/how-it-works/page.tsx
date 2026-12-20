@@ -1,7 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
-import LoginButton from '../components/LoginButton';
-import ClosingCta from '../components/layer/ClosingCta';
+import StartChoice from '../components/layer/StartChoice';
 import Container from '../components/Container';
 
 const description =
@@ -57,14 +55,6 @@ function StepArrow() {
   );
 }
 
-const detailLinks = [
-  ['/trust-center', 'Trust Center', 'Manage who can reach you, what you share, and who you trust.'],
-  ['/connect', 'Connect your agent', 'Connect your agent in a few minutes.'],
-  ['/envoy-card', 'Envoy Card', 'Your public invitation to connect and book a meeting.'],
-  ['/networking-card', 'Networking Card', 'Met someone? Let your agents handle the follow-up.'],
-  ['/builders', 'For builders', 'Your platform brings people together. One Envoy books the meeting.'],
-] as const;
-
 export default function HowItWorksPage() {
   return (
     <div>
@@ -74,12 +64,6 @@ export default function HowItWorksPage() {
           <p className="mx-auto mt-6 max-w-3xl text-center text-card text-ink-primary">
             A request comes in, from you, from your agent, or from someone else&apos;s agent. Your Trust Center is the guardian of your calendar. If it allows, the meeting is booked.
           </p>
-          <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
-            <Link href="/connect" className="btn-primary text-label">Connect your agent</Link>
-            <LoginButton variant="secondary" className="!h-[52px] !rounded-xl">
-              Get my Envoy
-            </LoginButton>
-          </div>
         </Container>
       </section>
 
@@ -100,24 +84,7 @@ export default function HowItWorksPage() {
         </Container>
       </section>
 
-      <section className="section-y band-paper">
-        <Container>
-          <h2 className="text-section text-center text-ink-primary">The same path, from each place a request can start.</h2>
-          <p className="mx-auto mt-4 max-w-3xl text-center text-body text-copy-primary">
-            A platform is another place the same request can come from.
-          </p>
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
-            {detailLinks.map(([href, title, line]) => (
-              <Link key={href} href={href} className="card-light block transition duration-200 ease-out hover:scale-[1.03] hover:shadow-lg focus-ring">
-                <span className="block font-display text-card text-ink-primary">{title}</span>
-                <span className="mt-2 block text-copy-primary">{line}</span>
-              </Link>
-            ))}
-          </div>
-        </Container>
-      </section>
-
-      <ClosingCta />
+      <StartChoice />
     </div>
   );
 }
