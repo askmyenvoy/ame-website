@@ -104,11 +104,6 @@ export default function Home() {
             <p className="mt-6 text-body text-copy-primary">
               Your Envoy stands between your agent, other people&apos;s agents, and your calendar. It takes the meeting request, and it does not hand your calendar to anyone.
             </p>
-            <p className="mt-6">
-              <Link href="/builders" className="font-semibold text-action-primary hover:underline focus-ring">
-                For builders →
-              </Link>
-            </p>
           </div>
           <div className="space-y-4 lg:col-span-3">
             {[

@@ -121,10 +121,6 @@ export default function EnvoyFlow({ className = '' }: EnvoyFlowProps) {
         ))}
       </div>
 
-      <p className="sr-only" aria-live="polite">
-        {stages[stage].title}. {stages[stage].detail(activeSource)}
-      </p>
-
       <div className="envoy-flow-stage mt-3">
       <svg
         viewBox="0 0 1200 585"
@@ -342,6 +338,19 @@ export default function EnvoyFlow({ className = '' }: EnvoyFlowProps) {
         </g>
       </svg>
       </div>
+
+      <div className="envoy-flow-progress" role="presentation">
+        {stages.map((item, index) => (
+          <span
+            key={item.title}
+            className={`envoy-flow-bar ${index < stage ? 'is-done' : index === stage ? 'is-active' : ''}`}
+          />
+        ))}
+      </div>
+      <p className="envoy-flow-status" aria-live="polite">
+        <strong>{stages[stage].title}</strong>
+        <span>{stages[stage].detail(activeSource)}</span>
+      </p>
     </div>
   );
 }

@@ -318,6 +318,43 @@
   width: 100%;
   overflow-x: auto;
 }
+.envoy-flow-progress {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+  width: 100%;
+  max-width: 600px;
+  margin: 16px auto 9px;
+}
+.envoy-flow-bar {
+  height: 3px;
+  border-radius: 4px;
+  background: #ffffff2c;
+}
+.envoy-flow-bar.is-active {
+  background: #b7a7ff;
+}
+.envoy-flow-bar.is-done {
+  background: #7ce2ae;
+}
+.envoy-flow-status {
+  display: flex;
+  min-height: 57px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+.envoy-flow-status strong {
+  color: theme('colors.on-dark.DEFAULT');
+  font-size: 15px;
+  font-weight: 700;
+}
+.envoy-flow-status span {
+  color: theme('colors.on-dark.muted');
+  font-size: 14px;
+}
 .envoy-flow svg {
   display: block;
   width: 100%;
@@ -446,6 +483,16 @@
   }
   .envoy-flow svg {
     min-width: 720px;
+  }
+  .envoy-flow-progress {
+    max-width: none;
+  }
+  .envoy-flow-status {
+    padding: 0 4px;
+  }
+  .envoy-flow-status strong,
+  .envoy-flow-status span {
+    font-size: 12px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

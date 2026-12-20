@@ -123,7 +123,7 @@ export default function Header() {
             alt=""
             width={1000}
             height={179}
-            className="h-8 w-auto sm:h-9"
+            className="h-6 w-auto sm:h-9"
             priority
           />
         </Link>
