@@ -135,7 +135,7 @@ export default function GettingStartedPage() {
                 </h2>
                 <div className="text-body text-copy-primary max-w-xl stack-sm">
                   <p>
-                    Open the menu, then go to <code className="rounded bg-surface-soft px-1.5 py-0.5 font-mono text-label text-ink-primary">My Space -&gt; Trust Center</code>.
+                    Open the menu, then go to <code className="rounded bg-surface-soft px-1.5 py-0.5 font-mono text-label text-ink-primary">My Space → Trust Center</code>.
                   </p>
                   <p>
                     By default, only invited contacts can access your availability. If someone wants their Envoy to coordinate meetings with you, they send you an access request and you decide whether to approve it.

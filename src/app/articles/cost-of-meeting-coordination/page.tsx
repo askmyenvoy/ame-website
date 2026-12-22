@@ -106,9 +106,9 @@ export default function CostOfMeetingCoordinationPage() {
               work. It is to delegate that work again, this time to an AI agent.
             </p>
             <p>
-              With Ask My Envoy, the user expresses the intent in natural language: who they want
-              to meet and when they would like the meeting to happen. The Envoy then handles the
-              coordination using the calendars and permissions available to it.
+              With Ask My Envoy, your agent says who you want to meet and when you would like the
+              meeting to happen. Your Envoy then handles the coordination using the calendars and
+              permissions available to it, under your rules.
             </p>
             <p>
               Instead of sending an availability request and creating a task for every participant,

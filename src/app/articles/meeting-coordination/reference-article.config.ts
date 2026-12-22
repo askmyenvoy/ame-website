@@ -8,6 +8,6 @@ export const referenceArticle = {
     "What is meeting coordination? It's the work that turns an intention to meet into a confirmed meeting. Scheduling is only its last step.",
   canonical: explanationPages.meetingCoordination.en.url,
   datePublished: '2026-09-02',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-22',
   language: 'en',
 } satisfies ReferenceArticleConfig;

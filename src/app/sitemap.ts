@@ -15,15 +15,15 @@ const referenceArticlePages = referenceArticleSitemapEntries([
 ]);
 
 const staticPages: Array<{ path: string; lastModified: string }> = [
-  { path: '/', lastModified: '2026-12-06' },
+  { path: '/', lastModified: '2026-12-22' },
   { path: '/connect', lastModified: '2026-12-06' },
   { path: '/envoy-card', lastModified: '2026-12-17' },
-  { path: '/networking-card', lastModified: '2026-12-19' },
+  { path: '/networking-card', lastModified: '2026-12-22' },
   { path: '/how-it-works', lastModified: '2026-09-03' },
   { path: '/trust-center', lastModified: '2026-12-19' },
   { path: '/pricing', lastModified: '2026-12-06' },
-  { path: '/getting-started', lastModified: '2026-09-03' },
-  { path: '/about', lastModified: '2026-09-03' },
+  { path: '/getting-started', lastModified: '2026-12-22' },
+  { path: '/about', lastModified: '2026-12-22' },
   { path: '/articles', lastModified: '2026-12-16' },
   { path: '/milestones', lastModified: '2026-12-06' },
   { path: '/privacy', lastModified: '2026-08-30' },
