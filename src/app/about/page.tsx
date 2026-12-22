@@ -52,7 +52,7 @@ export default function AboutPage() {
               <div className="relative w-full max-w-md aspect-square rounded-full overflow-hidden">
                 <Image
                   src="/assets/ECh_800x800.jpg"
-                  alt="Eric Chevallet, Founder & CEO of Envoy"
+                  alt="Eric Chevallet, Founder & CEO of Ask My Envoy"
                   fill
                   className="object-cover"
                 />
@@ -84,13 +84,13 @@ export default function AboutPage() {
                   </p>
                   
                   <p>
-                    Now, the guy handling scheduling for me is my Envoy. What about you?
+                    Now, my agent asks my Envoy to handle the scheduling. What about yours?
                   </p>
                 </div>
 
                 <div className="flow-2xs pt-2">
                   <p className="text-label font-bold text-copy-primary">Eric Chevallet</p>
-                  <p className="text-label text-copy-primary">Founder & CEO, Envoy</p>
+                  <p className="text-label text-copy-primary">Founder & CEO, Ask My Envoy</p>
                 </div>
               </div>
             </div>

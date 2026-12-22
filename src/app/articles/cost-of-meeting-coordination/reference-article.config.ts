@@ -8,6 +8,6 @@ export const referenceArticle = {
     'Meeting coordination looks simple because the work is fragmented across people and time. See how calendar checks, interruptions and delays create hidden costs.',
   canonical: explanationPages.costOfMeetingCoordination.en.url,
   datePublished: '2026-09-03',
-  dateModified: '2026-09-03',
+  dateModified: '2026-12-22',
   language: 'en',
 } satisfies ReferenceArticleConfig;

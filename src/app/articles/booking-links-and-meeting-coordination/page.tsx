@@ -319,9 +319,9 @@ export default function BookingLinksVsMeetingCoordinationPage() {
             </p>
             <p>One model optimizes a process. The other works toward an objective.</p>
             <p>
-              Ask My Envoy is designed for the second. An Envoy is an AI agent that takes meeting
-              coordination off your plate. You tell it what meeting you are trying to make happen, and
-              it handles the coordination required to get there.
+              Ask My Envoy is designed for the second. Your agent tells your Envoy what meeting you
+              are trying to make happen, and your Envoy handles the coordination required to get
+              there, under your rules.
             </p>
             <p>
               Booking links made predefined scheduling processes easier to automate. Meeting

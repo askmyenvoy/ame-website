@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import StartChoice from '../components/layer/StartChoice';
 import Container from '../components/Container';
 
-const description = 'Met someone? His agent reaches you to book the follow-up.';
+const description = 'Met someone? Their agent reaches you to book the follow-up.';
 
 export const metadata: Metadata = {
   title: 'Networking Card',
@@ -42,7 +42,7 @@ function NetworkingCardPreview() {
           <div className="mt-5 rounded-[20px] border border-line-default bg-surface-soft p-4 text-left">
             <p className="font-display text-label font-semibold text-ink-primary">Meet via my Envoy</p>
             <p className="mt-2 text-label text-copy-primary">
-              Copy this into your AI agent to find a time with my Envoy. No calendar shared, no back-and-forth.
+              Copy this into your agent to find a time with my Envoy. No calendar shared, no back-and-forth.
             </p>
             <p className="mt-4 rounded-xl bg-action-primary px-3 py-2 text-center text-label font-semibold text-white">
               Copy prompt for your agent
@@ -69,7 +69,7 @@ export default function NetworkingCardPage() {
         <Container>
           <h1 className="page-title text-center text-ink-primary">Networking Card</h1>
           <p className="mx-auto mt-6 max-w-3xl text-center text-card text-ink-primary">
-            Met someone? His agent reaches you to book the follow-up.
+            Met someone? Their agent reaches you to book the follow-up.
           </p>
         </Container>
       </section>
@@ -79,7 +79,7 @@ export default function NetworkingCardPage() {
           <div>
             <h2 className="text-section text-ink-primary">Made for the moment you meet.</h2>
             <p className="mt-6 max-w-xl text-body text-copy-primary">
-              You met someone and want a follow-up. His agent reaches you, and your Envoy books the meeting.
+              You met someone and want a follow-up. Their agent reaches you, and your Envoy books the meeting.
             </p>
           </div>
           <NetworkingCardPreview />

@@ -18,7 +18,7 @@ import Container from './components/Container';
 
 const pageTitle = 'Ask My Envoy: the agentic trust layer between calendars';
 const pageDescription =
-  'Your Envoy is the agentic trust layer between calendars. It quietly helps you with meetings. Your Trust Center guards your time.';
+  "Your Envoy is the agentic trust layer between calendars. Your agent doesn't need everyone's calendar. It needs your Envoy. Your Trust Center guards your time.";
 const ogTitle = 'The agentic trust layer between calendars. | Ask My Envoy';
 const ogDescription = 'The trusted coordination layer between your agent and your network.';
 
@@ -63,7 +63,7 @@ export default function Home() {
             Your Envoy is the agentic trust layer between calendars.
           </h1>
           <p className="mx-auto mt-5 max-w-3xl text-body text-on-dark-muted">
-            It quietly helps you with meetings. Your Trust Center guards your time.
+            Your agent doesn&apos;t need everyone&apos;s calendar. It needs your Envoy. Your Trust Center guards your time.
           </p>
           <div className="mt-12">
             <EnvoyFlow />
@@ -141,7 +141,7 @@ export default function Home() {
             <article className="card-light flex flex-col">
               <Handshake className="h-6 w-6 text-action-primary" aria-hidden="true" />
               <h3 className="text-card mt-4 text-ink-primary">Networking Card</h3>
-              <p className="mt-3 text-copy-primary">Met someone? His agent reaches you to book the follow-up.</p>
+              <p className="mt-3 text-copy-primary">Met someone? Their agent reaches you to book the follow-up.</p>
               <Link href="/networking-card" className="mt-auto pt-5 font-semibold text-action-primary hover:underline">Networking Card →</Link>
             </article>
           </div>

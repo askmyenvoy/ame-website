@@ -394,7 +394,7 @@ export default function MeetingCoordinationPage() {
             <CoordinationNestedLayersDiagram
               diagramId="coordination-layers-concept"
               svgTitle="The relationship between meeting coordination, meeting scheduling and calendar data"
-              svgDesc="Nested circles show meeting coordination as the outer layer, meeting scheduling inside it, and calendar data at the centre."
+              svgDesc="Nested circles show meeting coordination as the outer layer, meeting scheduling inside it, and calendar data at the center."
               figureCaption="The relationship between meeting coordination, meeting scheduling and calendar data"
             />
 
