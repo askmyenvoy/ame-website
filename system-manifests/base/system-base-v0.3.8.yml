@@ -6,6 +6,15 @@ components:
 
 notes: |
   Release Notes 0.3.8
+    - On `/articles/meeting-coordination`, set the title to "Meeting Coordination: Meaning vs. Scheduling | Ask My Envoy" and the description to "Meeting coordination covers aligning people, gathering hidden availability, and handling changes. See how it differs from scheduling and booking links."
+    - On `/articles/meeting-coordination`, added a Related block linking to the cost, booking-links, and agent-booking articles, and set the closing button to Connect your agent
+    - On `/articles/chatgpt-google-calendar-safety`, set the description to "Read access exposes your events, attendees, and meeting links. Write access can alter events and email guests. Here is what to check before connecting."
+    - On `/articles/chatgpt-google-calendar-safety`, linked Can Claude send calendar invites from the safety section, and added the agent-booking article to Related
+    - On `/articles/agent-to-agent-meeting-scheduling` and `/articles/ai-agents-calendar-access`, added the agent-booking article to Related
+    - On `/connect`, replaced the closing card that pointed back to Connect with a Trust Center card
+    - On `/articles/cost-of-meeting-coordination` and `/articles/booking-links-and-meeting-coordination`, set the closing button to Connect your agent
+    - Set the homepage canonical URL to `https://askmyenvoy.com/`
+    - Updated the last-modified dates for Connect and the articles changed in this release
 
   Release Notes 0.3.7
     - Added a permanent redirect from `/docs` and `/docs/` to `/builders`

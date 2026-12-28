@@ -14,7 +14,7 @@ const article = {
     'Yes, if they trade calendars. The better way: an Envoy, the agentic trust layer between two calendars, so agents agree a time under your rules.',
   canonical: 'https://askmyenvoy.com/articles/agent-to-agent-meeting-scheduling',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-20',
+  dateModified: '2026-12-27',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -216,6 +216,10 @@ export default function AgentToAgentMeetingSchedulingPage() {
         </GuideLink>
         {' · '}
         <GuideLink href="/articles/can-claude-send-calendar-invites">Can Claude send calendar invites?</GuideLink>
+        {' · '}
+        <GuideLink href="/articles/how-can-an-ai-agent-book-a-meeting-with-you">
+          How can someone&apos;s AI agent book a meeting with you?
+        </GuideLink>
       </p>
 
       <GuideSources

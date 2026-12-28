@@ -330,7 +330,7 @@ export default function BookingLinksVsMeetingCoordinationPage() {
           </article>
         </Container>
       </section>
-      <ArticleProductCard secondaryHref="/how-it-works" secondaryLabel="How it works" />
+      <ArticleProductCard secondaryHref="/connect" secondaryLabel="Connect your agent" />
     </div>
   );
 }

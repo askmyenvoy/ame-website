@@ -495,10 +495,30 @@ export default function MeetingCoordinationPage() {
               but the coordination workflow across organizational boundaries did not. Ask My Envoy changes
               that status quo.
             </p>
+            <p>
+              Related:{' '}
+              <Link href="/articles/cost-of-meeting-coordination" className="text-action-primary hover:underline">
+                The hidden cost of meeting coordination
+              </Link>
+              {' · '}
+              <Link
+                href="/articles/booking-links-and-meeting-coordination"
+                className="text-action-primary hover:underline"
+              >
+                Why booking links fall short for meeting coordination
+              </Link>
+              {' · '}
+              <Link
+                href="/articles/how-can-an-ai-agent-book-a-meeting-with-you"
+                className="text-action-primary hover:underline"
+              >
+                How can someone&apos;s AI agent book a meeting with you?
+              </Link>
+            </p>
           </article>
         </Container>
       </section>
-      <ArticleProductCard secondaryHref="/how-it-works" secondaryLabel="How it works" />
+      <ArticleProductCard secondaryHref="/connect" secondaryLabel="Connect your agent" />
     </div>
   );
 }

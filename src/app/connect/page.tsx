@@ -150,7 +150,7 @@ export default function ConnectPage() {
         </Container>
       </section>
 
-      <StartChoice />
+      <StartChoice currentPath="/connect" />
     </div>
   );
 }

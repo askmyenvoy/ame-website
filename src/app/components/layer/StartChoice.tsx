@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Blocks, Bot, User } from 'lucide-react';
+import { Blocks, Bot, ShieldCheck, User } from 'lucide-react';
 import Container from '../Container';
 
 const cards = [
@@ -26,7 +26,19 @@ const cards = [
   },
 ] as const;
 
-export default function StartChoice() {
+const trustCenterCard = {
+  href: '/trust-center',
+  icon: ShieldCheck,
+  title: 'Trust Center',
+  line: 'Manage who can reach you, what you share, and who you trust.',
+  link: 'Trust Center →',
+} as const;
+
+export default function StartChoice({ currentPath }: { currentPath?: string }) {
+  const visibleCards = cards.map((card) =>
+    currentPath === '/connect' && card.href === '/connect' ? trustCenterCard : card,
+  );
+
   return (
     <section className="section-y band-dark">
       <Container className="text-center">
@@ -35,7 +47,7 @@ export default function StartChoice() {
           The trusted coordination layer between your agent and your network.
         </p>
         <div className="mt-10 grid gap-6 text-left md:grid-cols-3">
-          {cards.map((card) => {
+          {visibleCards.map((card) => {
             const Icon = card.icon;
             return (
               <Link

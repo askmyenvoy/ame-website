@@ -11,10 +11,10 @@ const article = {
   headline: 'Is it safe to connect ChatGPT to Google Calendar?',
   seoTitle: 'Is ChatGPT safe with Google Calendar? | Ask My Envoy',
   description:
-    'Read access lets ChatGPT see your events, attendees, and meeting links. Write access can change events and reach other people\'s inboxes. What to check before you connect.',
+    'Read access exposes your events, attendees, and meeting links. Write access can alter events and email guests. Here is what to check before connecting.',
   canonical: 'https://askmyenvoy.com/articles/chatgpt-google-calendar-safety',
   datePublished: '2026-12-06',
-  dateModified: '2026-12-20',
+  dateModified: '2026-12-27',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -86,7 +86,8 @@ export default function ChatgptGoogleCalendarSafetyPage() {
         </li>
         <li>
           Write access has consequences for other people. An event with guests is not private to you. A wrong time or
-          a wrong invitee goes to someone else&apos;s inbox.
+          a wrong invitee goes to someone else&apos;s inbox. For what Claude can send, see{' '}
+          <GuideLink href="/articles/can-claude-send-calendar-invites">Can Claude send calendar invites?</GuideLink>
         </li>
         <li>
           Calendar content can carry instructions. Google&apos;s documentation for its own Calendar MCP server warns
@@ -185,6 +186,10 @@ export default function ChatgptGoogleCalendarSafetyPage() {
         {' · '}
         <GuideLink href="/articles/google-calendar-mcp-for-scheduling">
           Google Calendar MCP for scheduling: what it does and what it doesn&apos;t
+        </GuideLink>
+        {' · '}
+        <GuideLink href="/articles/how-can-an-ai-agent-book-a-meeting-with-you">
+          How can someone&apos;s AI agent book a meeting with you?
         </GuideLink>
       </p>
 

@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Ask My Envoy' }],
   robots: 'index, follow',
   alternates: {
-    canonical: 'https://askmyenvoy.com',
+    canonical: 'https://askmyenvoy.com/',
   },
   openGraph: {
     type: 'website',
