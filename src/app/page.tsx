@@ -25,7 +25,9 @@ const ogDescription = 'The trusted coordination layer between your agent and you
 export const metadata: Metadata = {
   title: { absolute: pageTitle },
   description: pageDescription,
-  alternates: { canonical: 'https://askmyenvoy.com/' },
+  // Next.js strips the trailing slash from homepage canonical metadata, so the
+  // matching sitemap URL is set with an explicit <link> in the page instead.
+  alternates: { canonical: null },
   openGraph: {
     title: ogTitle,
     description: ogDescription,
@@ -56,6 +58,7 @@ const connector = 'https://connect.askmyenvoy.com/mcp';
 export default function Home() {
   return (
     <div>
+      <link rel="canonical" href="https://askmyenvoy.com/" />
       <section className="section-y band-dark relative overflow-hidden">
         <div className="dot-grid pointer-events-none absolute inset-0" aria-hidden="true" />
         <Container className="relative text-center">

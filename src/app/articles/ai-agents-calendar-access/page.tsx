@@ -14,7 +14,7 @@ const article = {
     "You don't have to give every AI agent your calendar. Connect it once to a trusted layer, and let your agents ask your Envoy. Here's how it works.",
   canonical: 'https://askmyenvoy.com/articles/ai-agents-calendar-access',
   datePublished: '2026-12-06',
-  dateModified: '2026-12-06',
+  dateModified: '2026-12-27',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -46,6 +46,10 @@ export default function AiAgentsCalendarAccessPage() {
         {' · '}
         <GuideLink href="/articles/google-calendar-mcp-for-scheduling">
           Google Calendar MCP for scheduling: what it does and what it doesn&apos;t
+        </GuideLink>
+        {' · '}
+        <GuideLink href="/articles/how-can-an-ai-agent-book-a-meeting-with-you">
+          How can someone&apos;s AI agent book a meeting with you?
         </GuideLink>
       </p>
 
