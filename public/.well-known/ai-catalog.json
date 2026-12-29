@@ -1,0 +1,19 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Ask My Envoy",
+    "identifier": "askmyenvoy.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:askmyenvoy.com:mcp:meeting-scheduling-coordination",
+      "type": "application/mcp-server-card+json",
+      "url": "https://mcp.askmyenvoy.com/mcp/server-card"
+    },
+    {
+      "identifier": "urn:air:askmyenvoy.com:mcp:connect",
+      "type": "application/mcp-server-card+json",
+      "url": "https://connect.askmyenvoy.com/mcp/server-card"
+    }
+  ]
+}
