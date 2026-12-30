@@ -14,7 +14,7 @@ const article = {
     'Read access exposes your events, attendees, and meeting links. Write access can alter events and email guests. Here is what to check before connecting.',
   canonical: 'https://askmyenvoy.com/articles/chatgpt-google-calendar-safety',
   datePublished: '2026-12-06',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-29',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -152,7 +152,9 @@ export default function ChatgptGoogleCalendarSafetyPage() {
         connect your own calendar to Ask My Envoy once. Then you connect your agent to Ask My Envoy&apos;s{' '}
         <GuideLink href="/connect">connector</GuideLink> at <GuideCode>https://connect.askmyenvoy.com/mcp</GuideCode>.
         Your agent talks to your own Envoy and acts only on that Envoy, within the permissions you allowed. Ask My
-        Envoy connects through an MCP connector. Whether you can add one depends on the agent you use.
+        Envoy connects through an MCP connector. Whether you can add one depends on the agent you use. For an
+        explanation and the setup steps, read{' '}
+        <GuideLink href="/articles/what-is-an-mcp-connector">What is an MCP connector?</GuideLink>.
       </p>
       <p>Your agent doesn&apos;t need everyone&apos;s calendar. It needs your Envoy. What that changes:</p>
       <ul className="list-disc space-y-2 pl-5">

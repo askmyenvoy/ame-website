@@ -17,6 +17,7 @@ export type GuideArticleConfig = {
   datePublished: string;
   dateModified: string;
   authorName: string;
+  structuredData?: Record<string, unknown>;
 };
 
 const linkClass = 'text-action-primary underline hover:text-action-hover';
@@ -29,6 +30,7 @@ const secondaryByPath: Record<string, { href: string; label: string }> = {
   '/articles/google-calendar-mcp-for-scheduling': { href: '/connect', label: 'Connect your agent' },
   '/articles/can-chatgpt-schedule-meetings': { href: '/connect', label: 'Connect your agent' },
   '/articles/can-claude-send-calendar-invites': { href: '/connect', label: 'Connect your agent' },
+  '/articles/what-is-an-mcp-connector': { href: '/connect', label: 'Connect your agent' },
 };
 
 function formatGuideDate(isoDate: string): string {
@@ -95,7 +97,14 @@ export function GuideArticle({
 
   return (
     <div className="min-h-screen bg-white">
-      <ReferenceArticleJsonLd config={toReferenceConfig(config)} />
+      {config.structuredData ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(config.structuredData) }}
+        />
+      ) : (
+        <ReferenceArticleJsonLd config={toReferenceConfig(config)} />
+      )}
       <section className="section-y bg-white">
         <Container>
           <p className="text-label text-copy-muted">
@@ -105,9 +114,10 @@ export function GuideArticle({
           </p>
           <h1 className="page-title mt-4 max-w-4xl text-ink-primary">{config.headline}</h1>
           <p className="mt-4 text-label text-copy-muted">
-            <ReadingMeta targetId="guide-body" />
-            {' · '}
-            Updated {formatGuideDate(config.dateModified)}
+            <ReadingMeta
+              targetId="guide-body"
+              suffix={`Updated ${formatGuideDate(config.dateModified)}`}
+            />
           </p>
         </Container>
       </section>

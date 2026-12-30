@@ -14,7 +14,7 @@ const article = {
     'ChatGPT can add meetings to your own calendar. Agreeing a time with someone else takes more. What works today, and what your agent needs.',
   canonical: 'https://askmyenvoy.com/articles/can-chatgpt-schedule-meetings',
   datePublished: '2026-12-06',
-  dateModified: '2026-12-06',
+  dateModified: '2026-12-29',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -130,7 +130,9 @@ export default function CanChatgptScheduleMeetingsPage() {
         Your agent talks to your own Envoy and acts only on that Envoy, within the permissions you allowed. Ask My
         Envoy connects through an MCP connector. Whether you can add one depends on the agent you use. Your agent
         doesn&apos;t need everyone&apos;s calendar. It needs your Envoy. Your Envoy coordinates with the people in your
-        network who have established the trust connection.
+        network who have established the trust connection. See{' '}
+        <GuideLink href="/articles/what-is-an-mcp-connector">what an MCP connector is</GuideLink> and follow the{' '}
+        <GuideLink href="/articles/what-is-an-mcp-connector#chatgpt">steps for adding Ask My Envoy to ChatGPT</GuideLink>.
       </p>
       <p>When you ask it to schedule something, the flow is:</p>
       <ol className="list-decimal space-y-2 pl-5">

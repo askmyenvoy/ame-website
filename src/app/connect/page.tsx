@@ -44,6 +44,9 @@ export default function ConnectPage() {
             <p className="mt-4 text-label text-on-dark-muted">
               Paste this address into your agent as a connector. It isn&apos;t a web page: if you open it in a browser you&apos;ll see a short line of technical text, and that&apos;s expected.
             </p>
+            <p className="mt-3 text-label text-on-dark-muted">
+              Learn <Link href="/articles/what-is-an-mcp-connector" className="underline hover:text-white">what an MCP connector is</Link> and how to add one to your AI app.
+            </p>
             <p className="mt-3 text-label text-on-dark-muted">Setup took about three minutes in our test.</p>
           </div>
           <p className="mt-8 text-center text-label text-copy-muted">Your agent → Your Envoy (Your rules) → Their Trust Center.</p>
@@ -121,6 +124,7 @@ export default function ConnectPage() {
             <div className="py-6">
               <h3 className="text-card text-ink-primary">I opened the address in my browser and saw code.</h3>
               <p className="text-body mt-2 text-copy-primary">That&apos;s expected. The address is for your agent, not for a browser. Add it to your agent as a connector instead of opening it.</p>
+              <p className="text-body mt-2 text-copy-primary">Read <Link href="/articles/what-is-an-mcp-connector" className="font-semibold text-action-primary hover:underline">what an MCP connector is and why it doesn&apos;t open in a browser</Link>.</p>
             </div>
             <div className="py-6">
               <h3 className="text-card text-ink-primary">My agent won&apos;t let me add a connector.</h3>

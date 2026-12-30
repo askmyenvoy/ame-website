@@ -14,7 +14,7 @@ const article = {
     "You don't have to give every AI agent your calendar. Connect it once to a trusted layer, and let your agents ask your Envoy. Here's how it works.",
   canonical: 'https://askmyenvoy.com/articles/ai-agents-calendar-access',
   datePublished: '2026-12-06',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-29',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -152,7 +152,11 @@ export default function AiAgentsCalendarAccessPage() {
           <GuideCode>https://connect.askmyenvoy.com/mcp</GuideCode>. A connected agent talks to your own Envoy and
           acts only on that Envoy, within the permissions you allowed. Ask My Envoy connects through an MCP
           connector. Whether you can add one depends on the agent you use. Your Envoy coordinates with people in
-          your network who have established the trust connection.
+          your network who have established the trust connection. Read{' '}
+          <GuideLink href="/articles/what-is-an-mcp-connector">
+            what it means to add a connector to an AI agent
+          </GuideLink>
+          .
         </li>
         <li>
           Booking stays your decision. Your agent asks who the meeting is with, how long, and which day or part of
