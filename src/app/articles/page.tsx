@@ -71,6 +71,11 @@ const englishGuides = [
     summary: 'What works for your own calendar, and what agreeing a time with others takes.',
   },
   {
+    href: '/articles/what-is-an-mcp-connector',
+    title: 'What is an MCP connector, and how do you add one?',
+    summary: 'Why a connector address is meant for your AI agent, how connectors work, and how to add one.',
+  },
+  {
     href: '/articles/agent-to-agent-meeting-scheduling',
     title: 'Can AI agents schedule meetings with each other?',
     summary:
@@ -107,7 +112,7 @@ export default function GuidesPage() {
         <Container>
           <h1 className="page-title mb-10 text-center text-ink-primary">Articles</h1>
           <div className="grid gap-6 md:grid-cols-2">
-            {englishGuides.slice(5, 7).map((guide) => (
+            {englishGuides.slice(6, 8).map((guide) => (
               <Link key={guide.href} href={guide.href} className="card-light block">
                 <h2 className="font-display text-card text-ink-primary">{guide.title}</h2>
                 <p className="mt-3 text-copy-primary">{guide.summary}</p>
@@ -116,7 +121,7 @@ export default function GuidesPage() {
             ))}
           </div>
           <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {[...englishGuides.slice(0, 5), ...englishGuides.slice(7)].map((guide) => (
+            {[...englishGuides.slice(0, 6), ...englishGuides.slice(8)].map((guide) => (
               <Link key={guide.href} href={guide.href} className="card-light block">
                 <h2 className="font-display text-card text-ink-primary">{guide.title}</h2>
                 <p className="mt-3 text-copy-primary">{guide.summary}</p>

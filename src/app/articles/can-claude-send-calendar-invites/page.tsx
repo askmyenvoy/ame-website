@@ -14,7 +14,7 @@ const article = {
     'Claude can put meetings on your own calendar in some setups. Agreeing a time with someone else takes more. What works today, and what your agent needs.',
   canonical: 'https://askmyenvoy.com/articles/can-claude-send-calendar-invites',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-29',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -109,7 +109,10 @@ export default function CanClaudeSendCalendarInvitesPage() {
         <GuideCode>https://connect.askmyenvoy.com/mcp</GuideCode>. Your agent talks to your own Envoy and acts only on
         that Envoy, within the permissions you allowed. Ask My Envoy connects through an MCP connector. Whether you can
         add one depends on the agent you use. Your agent doesn&apos;t need everyone&apos;s calendar. It needs your
-        Envoy. Your Envoy coordinates with the people in your network who have established the trust connection.
+        Envoy. Your Envoy coordinates with the people in your network who have established the trust connection. To
+        learn what adding a connector means, read{' '}
+        <GuideLink href="/articles/what-is-an-mcp-connector">What is an MCP connector?</GuideLink>, or follow the{' '}
+        <GuideLink href="/articles/what-is-an-mcp-connector#claude">steps for adding Ask My Envoy to Claude</GuideLink>.
       </p>
       <p>When you ask it to schedule something, the flow is:</p>
       <ol className="list-decimal space-y-2 pl-5">

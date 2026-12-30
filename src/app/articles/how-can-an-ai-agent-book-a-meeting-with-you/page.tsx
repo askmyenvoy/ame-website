@@ -13,7 +13,7 @@ const article = {
     "Share your public Envoy card. Other people's agents can book a meeting with you through it, under your rules, without seeing your calendar.",
   canonical: 'https://askmyenvoy.com/articles/how-can-an-ai-agent-book-a-meeting-with-you',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-20',
+  dateModified: '2026-12-29',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -125,7 +125,11 @@ export default function HowCanAnAiAgentBookAMeetingWithYouPage() {
         agent works from the other direction: it connects to your own Envoy through{' '}
         <GuideLink href="/connect">Connect your agent</GuideLink>, at{' '}
         <GuideCode>https://connect.askmyenvoy.com/mcp</GuideCode>, and you sign in. Ask My Envoy connects through an MCP
-        connector. Whether you can add one depends on the agent you use.
+        connector. Whether you can add one depends on the agent you use. Read{' '}
+        <GuideLink href="/articles/what-is-an-mcp-connector">
+          what it means to add a connector to an AI agent
+        </GuideLink>
+        .
       </p>
       <p>Your agent doesn&apos;t need everyone&apos;s calendar. It needs your Envoy.</p>
       <p>

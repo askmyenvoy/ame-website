@@ -2,7 +2,15 @@
 
 import { useEffect, useState } from 'react';
 
-export function ReadingMeta({ targetId, french = false }: { targetId: string; french?: boolean }) {
+export function ReadingMeta({
+  targetId,
+  french = false,
+  suffix,
+}: {
+  targetId: string;
+  french?: boolean;
+  suffix?: string;
+}) {
   const [label, setLabel] = useState('');
 
   useEffect(() => {
@@ -13,8 +21,8 @@ export function ReadingMeta({ targetId, french = false }: { targetId: string; fr
     setLabel(french ? `${mins} min de lecture` : `${mins} min read`);
   }, [targetId, french]);
 
-  if (!label) return null;
-  return <span>{label}</span>;
+  if (!label) return suffix ? <span>{suffix}</span> : null;
+  return <span>{suffix ? `${label} · ${suffix}` : label}</span>;
 }
 
 export function ArticleToc({ targetId, label }: { targetId: string; label: string }) {

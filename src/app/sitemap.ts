@@ -16,7 +16,7 @@ const referenceArticlePages = referenceArticleSitemapEntries([
 
 const staticPages: Array<{ path: string; lastModified: string }> = [
   { path: '/', lastModified: '2026-12-22' },
-  { path: '/connect', lastModified: '2026-12-27' },
+  { path: '/connect', lastModified: '2026-12-29' },
   { path: '/envoy-card', lastModified: '2026-12-17' },
   { path: '/networking-card', lastModified: '2026-12-22' },
   { path: '/how-it-works', lastModified: '2026-09-03' },
@@ -24,20 +24,21 @@ const staticPages: Array<{ path: string; lastModified: string }> = [
   { path: '/pricing', lastModified: '2026-12-06' },
   { path: '/getting-started', lastModified: '2026-12-22' },
   { path: '/about', lastModified: '2026-12-22' },
-  { path: '/articles', lastModified: '2026-12-16' },
+  { path: '/articles', lastModified: '2026-12-29' },
   { path: '/milestones', lastModified: '2026-12-06' },
   { path: '/privacy', lastModified: '2026-08-30' },
   { path: '/terms', lastModified: '2026-10-19' },
 ];
 
 const guideArticles: Array<{ path: string; lastModified: string }> = [
-  { path: '/articles/ai-agents-calendar-access', lastModified: '2026-12-27' },
-  { path: '/articles/can-chatgpt-schedule-meetings', lastModified: '2026-12-06' },
-  { path: '/articles/chatgpt-google-calendar-safety', lastModified: '2026-12-27' },
-  { path: '/articles/google-calendar-mcp-for-scheduling', lastModified: '2026-12-06' },
-  { path: '/articles/can-claude-send-calendar-invites', lastModified: '2026-12-16' },
+  { path: '/articles/ai-agents-calendar-access', lastModified: '2026-12-29' },
+  { path: '/articles/can-chatgpt-schedule-meetings', lastModified: '2026-12-29' },
+  { path: '/articles/chatgpt-google-calendar-safety', lastModified: '2026-12-29' },
+  { path: '/articles/google-calendar-mcp-for-scheduling', lastModified: '2026-12-29' },
+  { path: '/articles/can-claude-send-calendar-invites', lastModified: '2026-12-29' },
+  { path: '/articles/what-is-an-mcp-connector', lastModified: '2026-12-29' },
   { path: '/articles/agent-to-agent-meeting-scheduling', lastModified: '2026-12-27' },
-  { path: '/articles/how-can-an-ai-agent-book-a-meeting-with-you', lastModified: '2026-12-27' },
+  { path: '/articles/how-can-an-ai-agent-book-a-meeting-with-you', lastModified: '2026-12-29' },
 ];
 
 const pages = [

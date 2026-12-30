@@ -14,7 +14,7 @@ const article = {
     "A Google Calendar MCP lets an AI agent read and edit your events. It doesn't coordinate a meeting with other people. Here's the difference and the fix.",
   canonical: 'https://askmyenvoy.com/articles/google-calendar-mcp-for-scheduling',
   datePublished: '2026-12-06',
-  dateModified: '2026-12-06',
+  dateModified: '2026-12-29',
   authorName: 'Eric Chevallet',
 } satisfies GuideArticleConfig;
 
@@ -199,7 +199,11 @@ export default function GoogleCalendarMcpForSchedulingPage() {
         <li>Your Envoy coordinates only with people who have established the trust connection.</li>
       </ul>
       <p>
-        For setup steps, see <GuideLink href="/connect">Connect</GuideLink>.
+        For setup steps, see <GuideLink href="/connect">Connect</GuideLink>. For a general explanation, read{' '}
+        <GuideLink href="/articles/what-is-an-mcp-connector">
+          what an MCP connector is and how to add one
+        </GuideLink>
+        .
       </p>
       <p>
         Related:{' '}
